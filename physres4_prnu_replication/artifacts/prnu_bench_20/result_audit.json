@@ -1,0 +1,49 @@
+{
+  "audit_scope": "independent post-run recomputation from pair scores and spatial rows",
+  "audited_at_utc": "2026-08-13T23:15:33.188928+00:00",
+  "audited_counts": {
+    "bootstrap_rows": 40000,
+    "conditions": 7,
+    "gallery_targets": 20,
+    "methods": 3,
+    "pair_scores": 33600,
+    "provenance_rows": 560,
+    "queries": 80,
+    "query_metrics": 1680,
+    "sensors": 20,
+    "spatial_rows": 1920
+  },
+  "checks_passed": 1575,
+  "hashes": {
+    "audit_script_sha256": "15e26b2d935ca229b752695d7e12cc9daf241fd70a9c9c83efa6a8760c9eb654",
+    "frozen_weights_sha256": "f86e0d592445bc1151bdaba2628c15861b76ed25b7fc6651e70ee2c3bdd45199",
+    "locked_config_sha256": "66a68aaa6761e6b0837d3b657a1ca9f4dedd1def6f0fc5e113e5561314f3cfcc",
+    "manifest_sha256": "9f264387655e9f895195e703e2bba1ce9a06dfa1fae4a4fc9e492a5a7c66f84e",
+    "runner_sha256": "cc15b02ce212b2504de028b65810c6e72de476b3cfba8aec2f2cbaaa6d376777",
+    "summary_sha256": "139a9e38e479db1dc0f0afd754a63f4ae13c2b978ba87b2ffe4d9351afe296e9"
+  },
+  "protocol_id": "PHYSRES4-PRNUBENCH-R1",
+  "status": "PASS",
+  "verified_decisions": {
+    "empirical_cutoff": "NO-GO-ARM-A",
+    "gaussian_weighting": "NO-GO-ARM-A"
+  },
+  "verified_gates": {
+    "empirical_cutoff": {
+      "aligned_shift_ci_low_gt_zero": false,
+      "clean_delta_ge_minus_0p01": false,
+      "minimum_20_sensors": true,
+      "no_stress_condition_delta_below_minus_0p05": false,
+      "stress_delta_ci_low_gt_zero": false,
+      "stress_delta_ge_0p05": false
+    },
+    "gaussian_weighting": {
+      "aligned_shift_ci_low_gt_zero": true,
+      "clean_delta_ge_minus_0p01": false,
+      "minimum_20_sensors": true,
+      "no_stress_condition_delta_below_minus_0p05": false,
+      "stress_delta_ci_low_gt_zero": false,
+      "stress_delta_ge_0p05": false
+    }
+  }
+}

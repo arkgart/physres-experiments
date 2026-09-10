@@ -1,0 +1,117 @@
+{
+  "title": "PHYSRES-1 multimodal authenticity hybrid pilot",
+  "seed": 20260812,
+  "claim_levels": {
+    "empirical": "CHI device/EXIF/pixel evidence and Olivetti still-face identity",
+    "mechanism": "real Ed25519 operations over a toy manifest schema",
+    "hybrid": "event fusion of empirical marginal scores; modalities were not jointly captured",
+    "simulated": "presence/PAD sensitivity only"
+  },
+  "camera_data": {
+    "images": 620,
+    "devices": 10,
+    "prior_prnu_split_half_median": 0.7115628317077639,
+    "prior_batch_pair_auc": 0.9825
+  },
+  "fingerprint": {
+    "bits_per_hash": 255,
+    "bank_size": 3,
+    "calibration_threshold": 22,
+    "test_pair_auc": 0.9981460970464134,
+    "test_same_device_pair_auc": 0.9790773809523808,
+    "test_transform_tpr": 0.8791666666666667,
+    "test_distinct_asset_fpr": 0.003481012658227848,
+    "test_same_device_distinct_asset_fpr": 0.039285714285714285,
+    "test_cross_device_distinct_asset_fpr": 0.0,
+    "test_strict_top1": 0.9625,
+    "test_tie_inclusive_top1": 0.9791666666666666,
+    "transformed_exact_hash_match_rate": 0.0
+  },
+  "metadata": {
+    "image_count": 620,
+    "unique_make": 1,
+    "unique_model": 1,
+    "unique_iso": 1,
+    "unique_exposure": 1,
+    "maker_commitment_coverage": 0.8,
+    "devices_with_commitment": 8,
+    "unchanged_metadata_wrong_claim_detection": 1.0,
+    "transplanted_metadata_wrong_claim_detection": 0.0,
+    "warning": "EXIF/MakerNote is unsigned and capture-session confounded in CHI"
+  },
+  "face_identity": {
+    "samples": 400,
+    "identities": 40,
+    "enrollment_images_per_identity": 5,
+    "calibration_images_per_identity": 2,
+    "test_images_per_identity": 3,
+    "selected_components": 80,
+    "selected_whiten": true,
+    "calibration_pair_auc": 0.9962900641025642,
+    "test_pair_auc": 0.997094017094017,
+    "test_closest_impostor_auc": 0.9484722222222223,
+    "test_rank1_accuracy": 0.925,
+    "replay_detection_auc_from_identity_score": 0.5
+  },
+  "provenance": {
+    "test_assets": 80,
+    "cases": 9,
+    "cryptographic_algorithm": "Ed25519",
+    "ordinary_attack_mean_detection": 1.0,
+    "compromised_signer_detection": 0.0,
+    "unsigned_legacy_inconclusive_rate": 1.0,
+    "scope": "binding-mechanism simulation; not C2PA conformance or hardware attestation"
+  },
+  "fusion": {
+    "calibration_events": 720,
+    "test_events": 960,
+    "test_lineages": 80,
+    "attack_families": 9,
+    "outer_folds": 5,
+    "held_devices_per_fold": 2,
+    "primary_model": "relationship_fusion",
+    "primary_auc": 0.9072685185185185,
+    "additive_auc": 0.8836805555555556,
+    "prnu_only_auc": 0.6424652777777777,
+    "primary_tpr_at_calibrated_5pct_fpr": 0.6291666666666667,
+    "primary_realized_fpr": 0.04583333333333333,
+    "primary_worst_fold_fpr": 0.16666666666666666,
+    "primary_worst_family_tpr": 0.0875,
+    "primary_worst_detectable_family_tpr": 0.1625,
+    "primary_full_stack_replay_tpr": 0.0875,
+    "loao_worst_tpr": 0.0,
+    "relationship_minus_additive_auc_ci95": [
+      0.0177081886574074,
+      0.0283020109953704
+    ],
+    "scope": "five-fold camera-held-out fusion-model stress test using empirical marginals; held cameras retain their enrolled PRNU verifier and calibration normalizer; not a joint capture corpus"
+  },
+  "presence_sensitivity": {
+    "status": "SIMULATED sensitivity only",
+    "presentation_families": [
+      "full_stack_replay",
+      "stale_replay"
+    ],
+    "best_assumed_auc": 0.97,
+    "at_assumed_auc_0p97_overall_tpr": 0.7013888888888888,
+    "at_assumed_auc_0p97_realized_fpr": 0.05,
+    "at_assumed_auc_0p97_full_stack_replay_tpr": 0.725,
+    "at_assumed_auc_0p97_worst_family_tpr": 0.175
+  },
+  "bottom_line": "Hard binding and fresh challenges perfectly caught their modeled tamper/replay cases; batch PRNU and still-face identity added complementary evidence. A full-stack replay with valid provenance and genuine-looking still evidence remained observationally indistinguishable without a real liveness/depth/temporal channel.",
+  "hashes": {
+    "input_manifest_sha256": "074b611b1fa57f0feca8e2f11e7de1005d7627615051a4794321929fa2f2dfba",
+    "feature_cache_sha256": "9ca7e72f802fae492db7345852fd01ef6419c1947839579454c091cde427c584",
+    "face_dataset_sha256": "9954cbb68b429530aaf28667d77b2e4c39ae4e4502bfaa8a100f25778a5572f2",
+    "real_scores_sha256": "fae4e287d99421b6f9ecd2909bfca127ee26da2390ed80e6a5926f42b64d2a44",
+    "exact_scores_sha256": "db61260ee0771bfcf3e81a4f0a66084e3c6fc0bdf05350a3db1a53dd9b3ec734",
+    "pair_scores_sha256": "0e194e02eac46ebd0d64bd0836ecd2a1d3102ee7c8f7ba32a5b2650ece544d06",
+    "script_sha256": "1e76e134384756ae5b10d5099b7e570475754c57258e4a3ecc0dfa03e19f0bf9"
+  },
+  "environment": {
+    "python": "3.14.0",
+    "platform": "macOS-26.1-arm64-arm-64bit-Mach-O",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3"
+  }
+}

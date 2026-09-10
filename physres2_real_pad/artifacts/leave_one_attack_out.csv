@@ -1,0 +1,3 @@
+held_out_family,n_live,n_attack,AUC,BPCER,held_family_TPR,worst_fold_TPR
+print,24,113,0.9343657817109144,0.0,0.8849557522123894,0.8
+screen_replay,30,30,0.44111111111111106,0.03333333333333333,0.1,0.0

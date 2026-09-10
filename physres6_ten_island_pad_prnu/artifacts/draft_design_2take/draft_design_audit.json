@@ -1,0 +1,29 @@
+{
+  "class_order_permutations_observed": 6,
+  "design_status": "DRAFT_NOT_FROZEN",
+  "expected_total_rows": 4800,
+  "fold_map_file_sha256": "c10a4d490e03465f1e9cf25269f780862d1dd53412027f028d30c8b354db3c7d",
+  "fold_validation": {
+    "fold_map_sha256": "a889bd09dacac714373fdead0110affb44f2ee1a9ab5832929e3367360534d0e",
+    "inner_folds_per_outer": 4,
+    "inner_validation_islands_per_fold": 2,
+    "outer_folds": 5,
+    "outer_test_islands_per_fold": 2,
+    "status": "PASS",
+    "zero_island_overlap": true
+  },
+  "generator_version": "physres6-design-1.0.0",
+  "jsonl_file_sha256": "e96aed5335b83c54da6320e9d8c0ec5c7c04bb37388547139712b8b0027124ed",
+  "matched_source_prompt_cells": 400,
+  "operator_balance": "PASS",
+  "randomization_seed": 20260821,
+  "rows_per_island": 480,
+  "schedule_sha256": "fd9d59f3f5b3a86ce4d649d5a0f7eca77940f7b425f952785253576827618d97",
+  "status": "PASS",
+  "takes_per_cell": 2,
+  "total_rows": 4800,
+  "unique_attempt_ids": true,
+  "unique_clip_ids": true,
+  "unique_schedule_order_ids": true,
+  "unique_scheduled_cell_ids": true
+}

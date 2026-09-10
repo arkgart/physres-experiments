@@ -1,0 +1,35 @@
+{
+  "analysis_status": "retrospective_exploratory_after_prior_data_inspection",
+  "best_pre_specified_noncontrol_AUC": 0.9429250891795482,
+  "best_pre_specified_noncontrol_AUC_ci": [
+    0.8925692274305556,
+    0.985969387755102
+  ],
+  "best_pre_specified_noncontrol_display_name": "Unordered 16-frame PAD",
+  "best_pre_specified_noncontrol_model": "pad_unordered16",
+  "claim_boundary": "Retrospective same-session paired replay discrimination only; not cross-session camera authentication, general unseen-attack PAD, or liveness.",
+  "evaluation_units": {
+    "live_clips": 29,
+    "outer_folds": 5,
+    "physical_replay_clips": 29,
+    "recorder_components": 25,
+    "source_pairs": 29,
+    "total_clips": 58
+  },
+  "fold_identity_audit_role_crossing_model_labels": 7,
+  "primary_delta_fusion_AUC": 0.0011890606420926764,
+  "primary_delta_fusion_AUC_ci": [
+    -0.026063100137174167,
+    0.025555555555555554
+  ],
+  "primary_delta_fusion_supported": false,
+  "primary_delta_order_AUC": 0.015457788347205792,
+  "primary_delta_order_AUC_ci": [
+    -0.003826530612244916,
+    0.03686087990487508
+  ],
+  "primary_delta_order_supported": false,
+  "selfie_declared_device_mismatch_source": "U_0001e96803--62429a307e1d23128a3b43cd",
+  "zero_lag_posthoc_AUC": 0.8810939357907253,
+  "zero_lag_posthoc_pair_wins": 25
+}

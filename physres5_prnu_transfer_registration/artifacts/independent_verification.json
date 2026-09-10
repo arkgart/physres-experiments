@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "status": "PASS",
+  "verified_at_utc": "2026-08-20T06:21:48.480973+00:00",
+  "verifier_independence": {
+    "experiment_module_imported": false,
+    "ranks_metrics_selections_bootstrap_and_gates_recomputed": true
+  },
+  "protocol_id": "PHYSRES5-PRNU-TRANSFER-REG-R1",
+  "authenticated_inputs": {
+    "development_devices": 20,
+    "sealed_test_devices": 20,
+    "device_overlap": 0,
+    "development_payload_files_sha256_verified": 180,
+    "sealed_test_payload_files_sha256_verified": 180,
+    "development_manifest_sha256": "7b6b08fc099b16df03c0a6984ccad4057a07098a9c77aee8078324f188431fdf",
+    "sealed_test_manifest_sha256": "8a3fe4197620fb420f9f89787df4965e6f1b4ba03391103df6d5a06a84aa656a",
+    "frozen_dev_choices_sha256": "28c9226f7866c86ff8d7382d2665aad0455bb37aa37006e5d26a7dd95abf428c",
+    "sealed_test_open_receipt_sha256": "c992a28f0f4ca1f10ca59115130cd034a927278fdd5be047982e976ca74dc59b"
+  },
+  "chronology": {
+    "development_payload_verified_at_utc": "2026-08-20T05:32:43.217893+00:00",
+    "sealed_test_opened_at_utc": "2026-08-20T05:54:01.130782+00:00",
+    "sealed_test_payload_verified_at_utc": "2026-08-20T05:55:59.868072+00:00",
+    "hash_anchored_order_valid": true
+  },
+  "completeness": {
+    "queries_per_cohort": 80,
+    "gallery_devices": 20,
+    "method_pair_scores_per_cohort": 67200,
+    "registration_pair_scores_per_cohort": 17600,
+    "nonfinite_numeric_values": 0,
+    "exact_score_tie_groups": 0
+  },
+  "development_selection": {
+    "adaptive_candidate": "webcam_empirical_cutoff",
+    "crop80_factor": 0.8,
+    "scale50_factor": 0.5
+  },
+  "sealed_test_key_outcomes": {
+    "classic_ncc_clean_rank1": 0.6875,
+    "classic_ncc_stress_rank1": 0.5208333333333333,
+    "selected_adaptive_clean_rank1": 0.925,
+    "selected_adaptive_stress_rank1": 0.6583333333333333,
+    "bootstrap": {
+      "adaptive_stress": {
+        "estimate": 0.1375,
+        "lo95": 0.09375,
+        "hi95": 0.18541666666666667
+      },
+      "adaptive_clean": {
+        "estimate": 0.2375,
+        "lo95": 0.15,
+        "hi95": 0.325
+      },
+      "adaptive_jpeg70": {
+        "estimate": 0.1375,
+        "lo95": 0.05,
+        "hi95": 0.2375
+      },
+      "adaptive_jpeg30": {
+        "estimate": 0.1875,
+        "lo95": 0.0875,
+        "hi95": 0.2875
+      },
+      "adaptive_h264_crf23": {
+        "estimate": 0.1625,
+        "lo95": 0.0875,
+        "hi95": 0.2375
+      },
+      "adaptive_h264_crf35": {
+        "estimate": 0.2125,
+        "lo95": 0.1,
+        "hi95": 0.325
+      },
+      "adaptive_crop80": {
+        "estimate": 0.0125,
+        "lo95": -0.0875,
+        "hi95": 0.1125
+      },
+      "adaptive_scale50": {
+        "estimate": 0.1125,
+        "lo95": 0.05,
+        "hi95": 0.1875
+      },
+      "registration_crop80": {
+        "estimate": 0.275,
+        "lo95": 0.15,
+        "hi95": 0.40031249999997276
+      },
+      "registration_scale50": {
+        "estimate": -0.05,
+        "lo95": -0.125,
+        "hi95": 0.025
+      }
+    },
+    "crop_gap_diagnostic": {
+      "clean_same_support_rank1": 0.5875,
+      "raw_crop_same_support_rank1": 0.075,
+      "registered_crop_same_support_rank1": 0.35,
+      "gap_closure_defined": true,
+      "fraction_clean_to_raw_crop_gap_closed": 0.5365853658536583
+    },
+    "decision_gates": {
+      "adaptive_promotion": {
+        "selected_method": "webcam_empirical_cutoff",
+        "stress_delta_ge_0p05": true,
+        "stress_delta_ci_low_gt_zero": true,
+        "clean_delta_ge_minus_0p01": true,
+        "no_stress_condition_delta_below_minus_0p05": true,
+        "minimum_20_devices": true,
+        "all_required_gates_pass": true
+      },
+      "crop_registration": {
+        "selected_factor": 0.8,
+        "rank1_delta_ge_0p20": true,
+        "rank1_delta_ci_low_gt_zero": true,
+        "fraction_clean_to_raw_gap_closed_ge_0p50": true,
+        "minimum_20_devices": true,
+        "all_required_gates_pass": true
+      },
+      "scale_matched_operator": {
+        "selected_factor": 0.5,
+        "noninferiority_ci_low_ge_minus_0p025": false,
+        "improvement_ci_low_gt_zero": false,
+        "minimum_20_devices": true,
+        "noninferiority_pass": false,
+        "improvement_supported": false
+      }
+    }
+  },
+  "test_summary_sha256": "7534803e473c316a91ee39d2d2349851b327c0c25429ab19b08a816f6d32b261",
+  "verifier_script_sha256": "9548037729708abadad1f910e94e20c2cbe8a2d64034d54def83b6a3ec0f077f"
+}

@@ -1,0 +1,95 @@
+{
+  "analysis_unit": "same_model_physical_pair",
+  "bootstrap_replicates": 20000,
+  "data_origin": "SYNTHETIC_SOFTWARE_TEST_ONLY",
+  "estimates": {
+    "auc_registered": 1.0,
+    "auc_shift": 0.47930555555555554,
+    "auc_unregistered": 0.8844444444444445,
+    "delta_auc_registered_shift": 0.5206944444444445,
+    "delta_auc_registered_unregistered": 0.11555555555555552,
+    "delta_margin_registered_shift": 0.07766998976753019,
+    "margin_registered": 0.07726236813599234,
+    "margin_shift": -0.0004076216315378408,
+    "margin_unregistered": 0.018246369256350075
+  },
+  "exact_sign_flip_registered_margin": {
+    "assignments": 1024,
+    "two_sided_p": 0.001953125,
+    "units_nonzero": 10
+  },
+  "exact_sign_flip_registered_minus_shift_margin": {
+    "assignments": 1024,
+    "two_sided_p": 0.001953125,
+    "units_nonzero": 10
+  },
+  "pair_registered_margins": {
+    "TST-P01": 0.07966519483784809,
+    "TST-P02": 0.07204883159812084,
+    "TST-P03": 0.07845373252474167,
+    "TST-P04": 0.07520199656199383,
+    "TST-P05": 0.08057606370248999,
+    "TST-P06": 0.07370578830566642,
+    "TST-P07": 0.07147451945313507,
+    "TST-P08": 0.0818329353002745,
+    "TST-P09": 0.07797033933707134,
+    "TST-P10": 0.08169427973858168
+  },
+  "pairs": 10,
+  "percentile_95_intervals": {
+    "auc_registered": [
+      1.0,
+      1.0
+    ],
+    "auc_shift": [
+      0.36916666666666664,
+      0.6043055555555555
+    ],
+    "auc_unregistered": [
+      0.8193055555555555,
+      0.9376388888888889
+    ],
+    "delta_auc_registered_shift": [
+      0.39569444444444446,
+      0.6308333333333334
+    ],
+    "delta_auc_registered_unregistered": [
+      0.06236111111111109,
+      0.1806944444444445
+    ],
+    "delta_margin_registered_shift": [
+      0.07389521795777651,
+      0.08149461149116564
+    ],
+    "margin_registered": [
+      0.07492780659240503,
+      0.07948301222956405
+    ],
+    "margin_shift": [
+      -0.002436228618242769,
+      0.0018997826443343572
+    ],
+    "margin_unregistered": [
+      0.014567256623035112,
+      0.022227254560057533
+    ]
+  },
+  "primary_trials": 180,
+  "promotion": {
+    "criteria": {
+      "registered_auc_at_least_0_80": true,
+      "registered_auc_lower_above_chance": true,
+      "registered_margin_lower_above_zero": true,
+      "registered_minus_shift_auc_lower_above_zero": true,
+      "registered_minus_shift_margin_lower_above_zero": true
+    },
+    "prnu_scorer_promoted": true,
+    "registration_claim_criteria": {
+      "delta_auc_at_least_0_03": true,
+      "delta_auc_lower_above_zero": true
+    },
+    "registration_improvement_supported": true
+  },
+  "split": "sealed_test",
+  "status": "PASS_SYNTHETIC_ANALYSIS_SELF_TEST"
+}

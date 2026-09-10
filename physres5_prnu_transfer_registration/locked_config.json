@@ -1,0 +1,137 @@
+{
+  "protocol_id": "PHYSRES5-PRNU-TRANSFER-REG-R1",
+  "protocol_status": "LOCKED_BEFORE_DEVELOPMENT_PIXEL_DOWNLOAD_AND_BEFORE_SEALED_TEST_SCORING",
+  "lock_timestamp_local": "2026-08-17T22:43:06-04:00",
+  "seed": 20260818,
+  "study_status": "RESULTS_AWARE_FOLLOWON_WITH_FRESH_PIXEL_SEALED_TEST",
+  "outcome_awareness": "The PHYSRES4 20-device outcomes were known before this protocol. They motivated the mismatch diagnosis and candidate families. The sealed-test device IDs below have not appeared in any prior local pixel payload or score table, and their pixels remain undownloaded until development choices are frozen.",
+  "dataset": {
+    "id": "unibuc-cs/PRNU",
+    "revision": "3cd515c8e989c9f7b1f2c8b8af232a6f341714dd",
+    "license": "CC-BY-SA-4.0",
+    "support_metadata_sha256": "654a3a3f40f8b95783f684b9c9d63f55ccf997182c76cfa7e994881116d406d7",
+    "support_test_devices_sha256": "e4b606dd2eec2a5f6825071eb87e656a0f7c1680c54f7d7c84ac67dbb565d9c0",
+    "device_model": "Hama C-400",
+    "device_type": "web camera",
+    "development_devices": [
+      "camera_12", "camera_14", "camera_17", "camera_18", "camera_20",
+      "camera_24", "camera_28", "camera_29", "camera_31", "camera_34",
+      "camera_36", "camera_39", "camera_40", "camera_50", "camera_51",
+      "camera_53", "camera_54", "camera_55", "camera_58", "camera_60"
+    ],
+    "sealed_test_devices": [
+      "camera_37", "camera_38", "camera_41", "camera_42", "camera_43",
+      "camera_44", "camera_45", "camera_46", "camera_47", "camera_48",
+      "camera_49", "camera_52", "camera_56", "camera_57", "camera_59",
+      "camera_61", "camera_63", "camera_64", "camera_66", "camera_67"
+    ],
+    "selection_rule": "For each cohort, take the lowest numeric eligible Hama C-400 webcam IDs. Development devices are outside the official test_devices.npy list. Sealed-test devices are in that list but exclude the 20 PHYSRES4 devices and pilot cameras 19 and 21.",
+    "reference_files_per_device": 5,
+    "query_files_per_device": 4,
+    "reference_rule": "first five lexicographically sorted existing PNG files in view_1 at the pinned revision",
+    "query_rule": "first four lexicographically sorted existing PNG files in view_2 at the pinned revision",
+    "claim_boundary": "Fresh Hama-C-400-to-Hama-C-400 distinct-view transfer. Public metadata do not establish a dated independent-session interval. No untouched Trust Tyro test webcam remains in this partition."
+  },
+  "development_outer_folds": {
+    "fold_1": ["camera_12", "camera_24", "camera_36", "camera_53"],
+    "fold_2": ["camera_14", "camera_28", "camera_39", "camera_54"],
+    "fold_3": ["camera_17", "camera_29", "camera_40", "camera_55"],
+    "fold_4": ["camera_18", "camera_31", "camera_50", "camera_58"],
+    "fold_5": ["camera_20", "camera_34", "camera_51", "camera_60"]
+  },
+  "analysis_canvas": {
+    "height": 1080,
+    "width": 1920,
+    "mode": "RGB",
+    "rule": "native full frame; fail closed on any other resolution or mode"
+  },
+  "prnu_extraction": {
+    "implementation": "/Users/rick/Downloads/physres1_pilot/vendor/prnu-python/prnu/functions.py",
+    "fingerprint_estimator": "extract_multiple_aligned",
+    "reference_images": 5,
+    "wavelet": "db4",
+    "levels": 4,
+    "sigma": 5.0,
+    "processes": 1,
+    "radial_bands": 20,
+    "epsilon": 1e-20
+  },
+  "conditions": {
+    "clean": {"kind": "original PNG"},
+    "jpeg70": {"kind": "real JPEG encode/decode", "quality": 70, "subsampling": 2},
+    "jpeg30": {"kind": "real JPEG encode/decode", "quality": 30, "subsampling": 2},
+    "h264_crf23": {"kind": "real FFmpeg/libx264 intra-coded MP4 encode/decode", "crf": 23, "preset": "medium", "pix_fmt": "yuv420p", "frames": 2, "gop": 1, "bf": 0},
+    "h264_crf35": {"kind": "real FFmpeg/libx264 intra-coded MP4 encode/decode", "crf": 35, "preset": "medium", "pix_fmt": "yuv420p", "frames": 2, "gop": 1, "bf": 0},
+    "crop80": {"kind": "center crop to 80 percent of each axis then Lanczos resize to 1920x1080"},
+    "scale50": {"kind": "Lanczos downsample to 50 percent then Lanczos restore to 1920x1080"}
+  },
+  "weight_transfer": {
+    "primary_baseline": "classic_centered_spatial_ncc",
+    "legacy_controls": ["legacy_chi_empirical_cutoff", "legacy_chi_gaussian"],
+    "development_candidates": ["uniform_band_sum", "webcam_empirical_cutoff", "webcam_gaussian"],
+    "feature_definition": "20 individually normalized radial-band NCC values from the same 1920x1080 extractor and real condition transform",
+    "outer_fold_fit_rule": "Fit using training-device queries crossed only with training-device fingerprints; score held-out-device queries against the complete 20-device development gallery.",
+    "final_fit_rule": "After OOF reporting and candidate selection, refit each candidate once on all development devices and freeze before sealed-test pixel download.",
+    "candidate_selection": {
+      "metric_order": ["device_macro_stress_rank1", "device_macro_clean_rank1", "device_macro_stress_mrr"],
+      "fixed_tie_order": ["uniform_band_sum", "webcam_gaussian", "webcam_empirical_cutoff"],
+      "stress_conditions": ["jpeg70", "jpeg30", "h264_crf23", "h264_crf35", "crop80", "scale50"]
+    },
+    "legacy_mismatch_hypothesis": "Prior CHI weights used a manual 512x512 Nikon-D90 fingerprint path and JPEG proxies for H.264, whereas evaluation used five-image extract_multiple_aligned 1920x1080 webcams and real libx264."
+  },
+  "shared_registration": {
+    "primary_scorer": "classic_centered_spatial_ncc",
+    "evidence_rule": "Leave query residual and intensity untouched; transform every enrolled fingerprint identically into query coordinates.",
+    "common_support_border_pixels": 64,
+    "crop80_candidate_retained_fractions": [0.7, 0.75, 0.8, 0.85, 0.9, 1.0],
+    "scale50_candidate_matched_downsample_fractions": [0.35, 0.5, 0.65, 0.8, 1.0],
+    "development_selection": "Maximize development device-macro rank1, then MRR, then choose closest to identity, then the numerically smaller factor.",
+    "test_rule": "Apply the single frozen factor for a condition to every sealed-test query and every gallery fingerprint; never optimize a transform by target or test outcome.",
+    "metadata_manipulation_checks": {"crop80": 0.8, "scale50": 0.5},
+    "terminology": "crop80 is inverse-coordinate registration; scale50 has identity geometry and its transformed-fingerprint arm is a matched forward operator, not inversion."
+  },
+  "bootstrap": {
+    "replicates": 20000,
+    "cluster": "physical_device",
+    "paired_across_methods": true,
+    "seed": 20260818,
+    "interval": "percentile_95"
+  },
+  "decision_gates": {
+    "adaptive_promotion": {
+      "stress_rank1_delta_at_least": 0.05,
+      "stress_rank1_delta_ci_low_greater_than": 0.0,
+      "clean_rank1_delta_at_least": -0.01,
+      "no_single_stress_condition_delta_below": -0.05
+    },
+    "crop_registration": {
+      "rank1_delta_at_least": 0.2,
+      "rank1_delta_ci_low_greater_than": 0.0,
+      "fraction_clean_to_raw_crop_gap_closed_at_least": 0.5
+    },
+    "scale_matched_operator": {
+      "rank1_delta_ci_low_at_least": -0.025,
+      "claim_improvement_only_if_ci_low_greater_than": 0.0
+    },
+    "minimum_valid_devices": 20
+  },
+  "vision_arm": {
+    "status": "RUN_ONLY_IF_OFFICIAL_PAYLOAD_SERVER_IS_REACHABLE_AND_MEDIA_TERMS_ARE_CLEAR",
+    "candidate_manifest": "/Users/rick/Downloads/physres4_prnu_replication/vision_20_device_subset_urls.csv",
+    "devices": "D01-D20",
+    "per_device": "five flat-image references, four natural-image checks, one matched indoor-panrot native/YouTube/WhatsApp triplet",
+    "download_cap_bytes": 8589934592,
+    "required_preflight": "record Content-Length, ETag, Last-Modified, resolved URL and media terms before download",
+    "claim_boundary": "VISION can test native/platform video and device-level stabilization strata, but not controlled low light, dated independent sessions, subjects/operators, or PAD fusion."
+  },
+  "anti_leakage": [
+    "Sealed-test pixels are not downloaded until development weights and registration choices are serialized.",
+    "No sealed-test score, transform, threshold, exclusion, weight, or crop is used for fitting or selection.",
+    "Every held-out development fold excludes that device's queries and target fingerprint from weight fitting.",
+    "Every query is scored against its cohort's complete 20-device gallery.",
+    "All derivatives of a base query remain clustered by physical device.",
+    "Classic centered spatial NCC remains primary regardless of adaptive development performance.",
+    "Every method, device, query, condition, failure, and exact tie remains in the report.",
+    "Inputs, code, frozen choices, and result artifacts are checksum-pinned."
+  ]
+}

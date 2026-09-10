@@ -1,0 +1,109 @@
+protocol_version: PHYSRES8-PROSPECTIVE-R1
+registration_version: PHYSRES8-REGISTRATION-R1
+extractor_version: PHYSRES8-EXTRACTOR-R1
+random_seed: 20260825
+
+cohorts:
+  development:
+    split: dev
+    target_cameras: 10
+    same_model_pairs: 5
+    pair_exclusive_displays: 2
+    pair_exclusive_subjects: 3
+  sealed_test:
+    split: sealed_test
+    target_cameras: 20
+    same_model_pairs: 10
+    pair_exclusive_displays: 2
+    pair_exclusive_subjects: 3
+    seen_model_pairs: 5
+    unseen_model_pairs: 5
+
+session_rules:
+  labels: [A, B]
+  minimum_separation_hours: 168
+  maximum_separation_hours: 336
+  require_power_cycle: true
+  require_different_operator: true
+  require_different_location: true
+  require_different_lighting_profile: true
+
+enrollment:
+  flat_field_stills_acquired: 50
+  flat_field_stills_used: 40
+  natural_stills_secondary: 20
+  image_mode: native
+  primary_format: native_jpeg
+  acquisition_integrity_qc:
+    minimum_mean_luma: 0.16
+    maximum_mean_luma: 0.94
+    minimum_luma_std: 0.001
+    maximum_luma_std: 0.25
+    maximum_clipped_fraction: 0.25
+    selection: first_40_passing_in_planned_order
+
+registration:
+  target_asset: assets/PHYSRES8_four_color_registration_target.svg
+  session_a_replicates_per_stabilization_mode: 3
+  session_b_drift_replicates_per_stabilization_mode: 3
+  stabilization_modes: [EIS_OFF, EIS_ON]
+  calibration_video_seconds: 6
+  transform: orientation_preserving_similarity
+  roi_size_px: 320
+  roi_border_px: 16
+  maximum_fiducial_rms_px: 3.0
+  minimum_roi_overlap_fraction: 0.95
+  maximum_absolute_rotation_degrees: 3.0
+  minimum_scale: 0.10
+  maximum_scale: 1.25
+  session_b_updates_primary_transform: false
+
+probes:
+  subjects_per_pair: 3
+  lighting_classes: [NORMAL_500_LUX, LOW_5_LUX]
+  stabilization_modes: [EIS_OFF, EIS_ON]
+  duration_seconds: 12
+  nominal_width_px: 1920
+  nominal_height_px: 1080
+  nominal_fps: 30
+  native_codec: H264
+  live_clips_per_camera: 12
+  replay_displays_per_pair: 2
+  replay_clips_per_camera: 24
+  primary_condition:
+    lighting_class: NORMAL_500_LUX
+    stabilization_mode: EIS_OFF
+    representation: native
+
+scoring:
+  primary_score: registered_zero_lag_ncc
+  score_direction: higher_is_same_device
+  temporal_aggregation: fisher_z_mean_over_16_fixed_frames
+  fixed_frame_times_seconds: [2.0, 2.5, 3.0, 3.5, 4.0, 4.5, 5.0, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0, 8.5, 9.0, 9.5]
+  fixed_nonwrapping_shift_yx: [73, 101]
+  prohibited_primary_operations:
+    - probe_specific_registration
+    - prnu_guided_alignment
+    - shift_search
+    - scale_search
+    - rotation_search
+    - pce_peak_search
+    - best_frame_selection
+    - test_set_threshold_selection
+
+inference:
+  unit: same_model_physical_pair
+  bootstrap_replicates: 20000
+  exact_sign_flip_units: 10
+  promotion:
+    registered_auc_minimum: 0.80
+    auc_lower_95_must_exceed: 0.50
+    paired_margin_lower_95_must_exceed: 0.0
+    registered_minus_shift_lower_95_must_exceed: 0.0
+    registration_delta_auc_minimum: 0.03
+    registration_delta_auc_lower_95_must_exceed: 0.0
+
+status_policy:
+  template_status: AWAITING_PHYSICAL_CAPTURE
+  registration_failure_primary_score: development_frozen_floor
+  all_sealed_pairs_remain_in_denominator: true

@@ -1,0 +1,5861 @@
+{
+  "blockers": [
+    "complete live HEAD/range sweep was not run",
+    "240 media sizes are unknown; the 8 GiB cap is fail-closed",
+    "media-use terms remain ambiguous and require documented human review"
+  ],
+  "generated_at_utc": "2026-08-20T06:18:35.165095+00:00",
+  "inputs": {
+    "locked_config_path": "/Users/rick/Downloads/physres5_prnu_transfer_registration/locked_config.json",
+    "locked_config_sha256": "c02b41a66cf5b26edc27f4f469792cda7a3361268c86cde972e23490e89aaa0d",
+    "locked_manifest_sha256": "8cb5e751ff5822534b37a12bc7c1bccb2af2f8366176278039a4aec0aa8e5dca",
+    "locked_official_host": "lesc.dinfo.unifi.it",
+    "manifest_path": "/Users/rick/Downloads/physres4_prnu_replication/vision_20_device_subset_urls.csv",
+    "manifest_rows": 240,
+    "manifest_sha256": "8cb5e751ff5822534b37a12bc7c1bccb2af2f8366176278039a4aec0aa8e5dca"
+  },
+  "media": [
+    {
+      "assessment": {
+        "content_range_total": null,
+        "content_type_matches_role": null,
+        "effective_content_length": null,
+        "head_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "HEAD did not return a successful/redirection-resolved status",
+          "Content-Range is absent",
+          "full media size is unknown"
+        ],
+        "range_honored": false,
+        "range_ignored": false,
+        "resolved_host_changed": false,
+        "resolved_scheme_changed": false,
+        "size_conflict": false
+      },
+      "device": "D01_Samsung_GalaxyS3Mini",
+      "filename": "D01_I_flat_0001.jpg",
+      "head": {
+        "attempted": true,
+        "body_read_bytes": 0,
+        "body_saved": false,
+        "error": "URLError: <urlopen error timed out>",
+        "headers": {},
+        "reason": null,
+        "request_headers": {},
+        "request_method": "HEAD",
+        "resolved_url": null,
+        "status": null
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": true,
+        "body_read_bytes": 0,
+        "body_saved": false,
+        "error": "URLError: <urlopen error timed out>",
+        "headers": {},
+        "reason": null,
+        "request_headers": {
+          "Range": "bytes=0-0"
+        },
+        "request_method": "GET",
+        "resolved_url": null,
+        "status": null
+      },
+      "role": "image_reference_flat",
+      "row_number": 2,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D01_Samsung_GalaxyS3Mini/images/flat/D01_I_flat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D01_Samsung_GalaxyS3Mini",
+      "filename": "D01_I_flat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 3,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D01_Samsung_GalaxyS3Mini/images/flat/D01_I_flat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D01_Samsung_GalaxyS3Mini",
+      "filename": "D01_I_flat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 4,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D01_Samsung_GalaxyS3Mini/images/flat/D01_I_flat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D01_Samsung_GalaxyS3Mini",
+      "filename": "D01_I_flat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 5,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D01_Samsung_GalaxyS3Mini/images/flat/D01_I_flat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D01_Samsung_GalaxyS3Mini",
+      "filename": "D01_I_flat_0005.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 6,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D01_Samsung_GalaxyS3Mini/images/flat/D01_I_flat_0005.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D01_Samsung_GalaxyS3Mini",
+      "filename": "D01_I_nat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 7,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D01_Samsung_GalaxyS3Mini/images/nat/D01_I_nat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D01_Samsung_GalaxyS3Mini",
+      "filename": "D01_I_nat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 8,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D01_Samsung_GalaxyS3Mini/images/nat/D01_I_nat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D01_Samsung_GalaxyS3Mini",
+      "filename": "D01_I_nat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 9,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D01_Samsung_GalaxyS3Mini/images/nat/D01_I_nat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D01_Samsung_GalaxyS3Mini",
+      "filename": "D01_I_nat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 10,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D01_Samsung_GalaxyS3Mini/images/nat/D01_I_nat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D01_Samsung_GalaxyS3Mini",
+      "filename": "D01_V_indoor_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_native_indoor_panrot",
+      "row_number": 11,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D01_Samsung_GalaxyS3Mini/videos/indoor/D01_V_indoor_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D01_Samsung_GalaxyS3Mini",
+      "filename": "D01_V_indoorWA_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_whatsapp_indoor_panrot",
+      "row_number": 12,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D01_Samsung_GalaxyS3Mini/videos/indoorWA/D01_V_indoorWA_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D01_Samsung_GalaxyS3Mini",
+      "filename": "D01_V_indoorYT_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_youtube_indoor_panrot",
+      "row_number": 13,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D01_Samsung_GalaxyS3Mini/videos/indoorYT/D01_V_indoorYT_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D02_Apple_iPhone4s",
+      "filename": "D02_I_flat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 14,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D02_Apple_iPhone4s/images/flat/D02_I_flat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D02_Apple_iPhone4s",
+      "filename": "D02_I_flat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 15,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D02_Apple_iPhone4s/images/flat/D02_I_flat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D02_Apple_iPhone4s",
+      "filename": "D02_I_flat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 16,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D02_Apple_iPhone4s/images/flat/D02_I_flat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D02_Apple_iPhone4s",
+      "filename": "D02_I_flat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 17,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D02_Apple_iPhone4s/images/flat/D02_I_flat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D02_Apple_iPhone4s",
+      "filename": "D02_I_flat_0005.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 18,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D02_Apple_iPhone4s/images/flat/D02_I_flat_0005.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D02_Apple_iPhone4s",
+      "filename": "D02_I_nat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 19,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D02_Apple_iPhone4s/images/nat/D02_I_nat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D02_Apple_iPhone4s",
+      "filename": "D02_I_nat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 20,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D02_Apple_iPhone4s/images/nat/D02_I_nat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D02_Apple_iPhone4s",
+      "filename": "D02_I_nat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 21,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D02_Apple_iPhone4s/images/nat/D02_I_nat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D02_Apple_iPhone4s",
+      "filename": "D02_I_nat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 22,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D02_Apple_iPhone4s/images/nat/D02_I_nat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D02_Apple_iPhone4s",
+      "filename": "D02_V_indoor_panrot_0001.mov",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_native_indoor_panrot",
+      "row_number": 23,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D02_Apple_iPhone4s/videos/indoor/D02_V_indoor_panrot_0001.mov"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D02_Apple_iPhone4s",
+      "filename": "D02_V_indoorWA_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_whatsapp_indoor_panrot",
+      "row_number": 24,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D02_Apple_iPhone4s/videos/indoorWA/D02_V_indoorWA_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D02_Apple_iPhone4s",
+      "filename": "D02_V_indoorYT_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_youtube_indoor_panrot",
+      "row_number": 25,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D02_Apple_iPhone4s/videos/indoorYT/D02_V_indoorYT_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D03_Huawei_P9",
+      "filename": "D03_I_flat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 26,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D03_Huawei_P9/images/flat/D03_I_flat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D03_Huawei_P9",
+      "filename": "D03_I_flat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 27,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D03_Huawei_P9/images/flat/D03_I_flat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D03_Huawei_P9",
+      "filename": "D03_I_flat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 28,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D03_Huawei_P9/images/flat/D03_I_flat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D03_Huawei_P9",
+      "filename": "D03_I_flat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 29,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D03_Huawei_P9/images/flat/D03_I_flat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D03_Huawei_P9",
+      "filename": "D03_I_flat_0005.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 30,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D03_Huawei_P9/images/flat/D03_I_flat_0005.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D03_Huawei_P9",
+      "filename": "D03_I_nat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 31,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D03_Huawei_P9/images/nat/D03_I_nat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D03_Huawei_P9",
+      "filename": "D03_I_nat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 32,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D03_Huawei_P9/images/nat/D03_I_nat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D03_Huawei_P9",
+      "filename": "D03_I_nat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 33,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D03_Huawei_P9/images/nat/D03_I_nat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D03_Huawei_P9",
+      "filename": "D03_I_nat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 34,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D03_Huawei_P9/images/nat/D03_I_nat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D03_Huawei_P9",
+      "filename": "D03_V_indoor_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_native_indoor_panrot",
+      "row_number": 35,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D03_Huawei_P9/videos/indoor/D03_V_indoor_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D03_Huawei_P9",
+      "filename": "D03_V_indoorWA_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_whatsapp_indoor_panrot",
+      "row_number": 36,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D03_Huawei_P9/videos/indoorWA/D03_V_indoorWA_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D03_Huawei_P9",
+      "filename": "D03_V_indoorYT_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_youtube_indoor_panrot",
+      "row_number": 37,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D03_Huawei_P9/videos/indoorYT/D03_V_indoorYT_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D04_LG_D290",
+      "filename": "D04_I_flat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 38,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D04_LG_D290/images/flat/D04_I_flat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D04_LG_D290",
+      "filename": "D04_I_flat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 39,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D04_LG_D290/images/flat/D04_I_flat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D04_LG_D290",
+      "filename": "D04_I_flat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 40,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D04_LG_D290/images/flat/D04_I_flat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D04_LG_D290",
+      "filename": "D04_I_flat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 41,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D04_LG_D290/images/flat/D04_I_flat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D04_LG_D290",
+      "filename": "D04_I_flat_0005.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 42,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D04_LG_D290/images/flat/D04_I_flat_0005.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D04_LG_D290",
+      "filename": "D04_I_nat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 43,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D04_LG_D290/images/nat/D04_I_nat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D04_LG_D290",
+      "filename": "D04_I_nat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 44,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D04_LG_D290/images/nat/D04_I_nat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D04_LG_D290",
+      "filename": "D04_I_nat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 45,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D04_LG_D290/images/nat/D04_I_nat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D04_LG_D290",
+      "filename": "D04_I_nat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 46,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D04_LG_D290/images/nat/D04_I_nat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D04_LG_D290",
+      "filename": "D04_V_indoor_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_native_indoor_panrot",
+      "row_number": 47,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D04_LG_D290/videos/indoor/D04_V_indoor_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D04_LG_D290",
+      "filename": "D04_V_indoorWA_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_whatsapp_indoor_panrot",
+      "row_number": 48,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D04_LG_D290/videos/indoorWA/D04_V_indoorWA_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D04_LG_D290",
+      "filename": "D04_V_indoorYT_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_youtube_indoor_panrot",
+      "row_number": 49,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D04_LG_D290/videos/indoorYT/D04_V_indoorYT_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D05_Apple_iPhone5c",
+      "filename": "D05_I_flat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 50,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D05_Apple_iPhone5c",
+      "filename": "D05_I_flat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 51,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D05_Apple_iPhone5c",
+      "filename": "D05_I_flat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 52,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D05_Apple_iPhone5c",
+      "filename": "D05_I_flat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 53,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D05_Apple_iPhone5c",
+      "filename": "D05_I_flat_0005.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 54,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0005.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D05_Apple_iPhone5c",
+      "filename": "D05_I_nat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 55,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/nat/D05_I_nat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D05_Apple_iPhone5c",
+      "filename": "D05_I_nat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 56,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/nat/D05_I_nat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D05_Apple_iPhone5c",
+      "filename": "D05_I_nat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 57,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/nat/D05_I_nat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D05_Apple_iPhone5c",
+      "filename": "D05_I_nat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 58,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/nat/D05_I_nat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D05_Apple_iPhone5c",
+      "filename": "D05_V_indoor_panrot_0001.mov",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_native_indoor_panrot",
+      "row_number": 59,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/videos/indoor/D05_V_indoor_panrot_0001.mov"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D05_Apple_iPhone5c",
+      "filename": "D05_V_indoorWA_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_whatsapp_indoor_panrot",
+      "row_number": 60,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/videos/indoorWA/D05_V_indoorWA_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D05_Apple_iPhone5c",
+      "filename": "D05_V_indoorYT_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_youtube_indoor_panrot",
+      "row_number": 61,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/videos/indoorYT/D05_V_indoorYT_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D06_Apple_iPhone6",
+      "filename": "D06_I_flat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 62,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D06_Apple_iPhone6/images/flat/D06_I_flat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D06_Apple_iPhone6",
+      "filename": "D06_I_flat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 63,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D06_Apple_iPhone6/images/flat/D06_I_flat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D06_Apple_iPhone6",
+      "filename": "D06_I_flat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 64,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D06_Apple_iPhone6/images/flat/D06_I_flat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D06_Apple_iPhone6",
+      "filename": "D06_I_flat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 65,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D06_Apple_iPhone6/images/flat/D06_I_flat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D06_Apple_iPhone6",
+      "filename": "D06_I_flat_0005.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 66,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D06_Apple_iPhone6/images/flat/D06_I_flat_0005.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D06_Apple_iPhone6",
+      "filename": "D06_I_nat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 67,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D06_Apple_iPhone6/images/nat/D06_I_nat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D06_Apple_iPhone6",
+      "filename": "D06_I_nat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 68,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D06_Apple_iPhone6/images/nat/D06_I_nat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D06_Apple_iPhone6",
+      "filename": "D06_I_nat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 69,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D06_Apple_iPhone6/images/nat/D06_I_nat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D06_Apple_iPhone6",
+      "filename": "D06_I_nat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 70,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D06_Apple_iPhone6/images/nat/D06_I_nat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D06_Apple_iPhone6",
+      "filename": "D06_V_indoor_panrot_0001.mov",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_native_indoor_panrot",
+      "row_number": 71,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D06_Apple_iPhone6/videos/indoor/D06_V_indoor_panrot_0001.mov"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D06_Apple_iPhone6",
+      "filename": "D06_V_indoorWA_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_whatsapp_indoor_panrot",
+      "row_number": 72,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D06_Apple_iPhone6/videos/indoorWA/D06_V_indoorWA_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D06_Apple_iPhone6",
+      "filename": "D06_V_indoorYT_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_youtube_indoor_panrot",
+      "row_number": 73,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D06_Apple_iPhone6/videos/indoorYT/D06_V_indoorYT_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D07_Lenovo_P70A",
+      "filename": "D07_I_flat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 74,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D07_Lenovo_P70A/images/flat/D07_I_flat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D07_Lenovo_P70A",
+      "filename": "D07_I_flat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 75,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D07_Lenovo_P70A/images/flat/D07_I_flat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D07_Lenovo_P70A",
+      "filename": "D07_I_flat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 76,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D07_Lenovo_P70A/images/flat/D07_I_flat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D07_Lenovo_P70A",
+      "filename": "D07_I_flat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 77,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D07_Lenovo_P70A/images/flat/D07_I_flat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D07_Lenovo_P70A",
+      "filename": "D07_I_flat_0005.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 78,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D07_Lenovo_P70A/images/flat/D07_I_flat_0005.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D07_Lenovo_P70A",
+      "filename": "D07_I_nat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 79,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D07_Lenovo_P70A/images/nat/D07_I_nat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D07_Lenovo_P70A",
+      "filename": "D07_I_nat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 80,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D07_Lenovo_P70A/images/nat/D07_I_nat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D07_Lenovo_P70A",
+      "filename": "D07_I_nat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 81,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D07_Lenovo_P70A/images/nat/D07_I_nat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D07_Lenovo_P70A",
+      "filename": "D07_I_nat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 82,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D07_Lenovo_P70A/images/nat/D07_I_nat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D07_Lenovo_P70A",
+      "filename": "D07_V_indoor_panrot_0001.3gp",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_native_indoor_panrot",
+      "row_number": 83,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D07_Lenovo_P70A/videos/indoor/D07_V_indoor_panrot_0001.3gp"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D07_Lenovo_P70A",
+      "filename": "D07_V_indoorWA_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_whatsapp_indoor_panrot",
+      "row_number": 84,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D07_Lenovo_P70A/videos/indoorWA/D07_V_indoorWA_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D07_Lenovo_P70A",
+      "filename": "D07_V_indoorYT_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_youtube_indoor_panrot",
+      "row_number": 85,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D07_Lenovo_P70A/videos/indoorYT/D07_V_indoorYT_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D08_Samsung_GalaxyTab3",
+      "filename": "D08_I_flat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 86,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D08_Samsung_GalaxyTab3/images/flat/D08_I_flat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D08_Samsung_GalaxyTab3",
+      "filename": "D08_I_flat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 87,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D08_Samsung_GalaxyTab3/images/flat/D08_I_flat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D08_Samsung_GalaxyTab3",
+      "filename": "D08_I_flat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 88,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D08_Samsung_GalaxyTab3/images/flat/D08_I_flat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D08_Samsung_GalaxyTab3",
+      "filename": "D08_I_flat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 89,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D08_Samsung_GalaxyTab3/images/flat/D08_I_flat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D08_Samsung_GalaxyTab3",
+      "filename": "D08_I_flat_0005.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 90,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D08_Samsung_GalaxyTab3/images/flat/D08_I_flat_0005.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D08_Samsung_GalaxyTab3",
+      "filename": "D08_I_nat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 91,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D08_Samsung_GalaxyTab3/images/nat/D08_I_nat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D08_Samsung_GalaxyTab3",
+      "filename": "D08_I_nat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 92,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D08_Samsung_GalaxyTab3/images/nat/D08_I_nat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D08_Samsung_GalaxyTab3",
+      "filename": "D08_I_nat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 93,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D08_Samsung_GalaxyTab3/images/nat/D08_I_nat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D08_Samsung_GalaxyTab3",
+      "filename": "D08_I_nat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 94,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D08_Samsung_GalaxyTab3/images/nat/D08_I_nat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D08_Samsung_GalaxyTab3",
+      "filename": "D08_V_indoor_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_native_indoor_panrot",
+      "row_number": 95,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D08_Samsung_GalaxyTab3/videos/indoor/D08_V_indoor_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D08_Samsung_GalaxyTab3",
+      "filename": "D08_V_indoorWA_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_whatsapp_indoor_panrot",
+      "row_number": 96,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D08_Samsung_GalaxyTab3/videos/indoorWA/D08_V_indoorWA_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D08_Samsung_GalaxyTab3",
+      "filename": "D08_V_indoorYT_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_youtube_indoor_panrot",
+      "row_number": 97,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D08_Samsung_GalaxyTab3/videos/indoorYT/D08_V_indoorYT_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D09_Apple_iPhone4",
+      "filename": "D09_I_flat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 98,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D09_Apple_iPhone4/images/flat/D09_I_flat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D09_Apple_iPhone4",
+      "filename": "D09_I_flat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 99,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D09_Apple_iPhone4/images/flat/D09_I_flat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D09_Apple_iPhone4",
+      "filename": "D09_I_flat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 100,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D09_Apple_iPhone4/images/flat/D09_I_flat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D09_Apple_iPhone4",
+      "filename": "D09_I_flat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 101,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D09_Apple_iPhone4/images/flat/D09_I_flat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D09_Apple_iPhone4",
+      "filename": "D09_I_flat_0005.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 102,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D09_Apple_iPhone4/images/flat/D09_I_flat_0005.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D09_Apple_iPhone4",
+      "filename": "D09_I_nat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 103,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D09_Apple_iPhone4/images/nat/D09_I_nat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D09_Apple_iPhone4",
+      "filename": "D09_I_nat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 104,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D09_Apple_iPhone4/images/nat/D09_I_nat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D09_Apple_iPhone4",
+      "filename": "D09_I_nat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 105,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D09_Apple_iPhone4/images/nat/D09_I_nat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D09_Apple_iPhone4",
+      "filename": "D09_I_nat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 106,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D09_Apple_iPhone4/images/nat/D09_I_nat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D09_Apple_iPhone4",
+      "filename": "D09_V_indoor_panrot_0001.mov",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_native_indoor_panrot",
+      "row_number": 107,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D09_Apple_iPhone4/videos/indoor/D09_V_indoor_panrot_0001.mov"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D09_Apple_iPhone4",
+      "filename": "D09_V_indoorWA_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_whatsapp_indoor_panrot",
+      "row_number": 108,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D09_Apple_iPhone4/videos/indoorWA/D09_V_indoorWA_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D09_Apple_iPhone4",
+      "filename": "D09_V_indoorYT_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_youtube_indoor_panrot",
+      "row_number": 109,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D09_Apple_iPhone4/videos/indoorYT/D09_V_indoorYT_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D10_Apple_iPhone4s",
+      "filename": "D10_I_flat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 110,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D10_Apple_iPhone4s/images/flat/D10_I_flat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D10_Apple_iPhone4s",
+      "filename": "D10_I_flat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 111,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D10_Apple_iPhone4s/images/flat/D10_I_flat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D10_Apple_iPhone4s",
+      "filename": "D10_I_flat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 112,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D10_Apple_iPhone4s/images/flat/D10_I_flat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D10_Apple_iPhone4s",
+      "filename": "D10_I_flat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 113,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D10_Apple_iPhone4s/images/flat/D10_I_flat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D10_Apple_iPhone4s",
+      "filename": "D10_I_flat_0005.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 114,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D10_Apple_iPhone4s/images/flat/D10_I_flat_0005.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D10_Apple_iPhone4s",
+      "filename": "D10_I_nat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 115,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D10_Apple_iPhone4s/images/nat/D10_I_nat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D10_Apple_iPhone4s",
+      "filename": "D10_I_nat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 116,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D10_Apple_iPhone4s/images/nat/D10_I_nat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D10_Apple_iPhone4s",
+      "filename": "D10_I_nat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 117,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D10_Apple_iPhone4s/images/nat/D10_I_nat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D10_Apple_iPhone4s",
+      "filename": "D10_I_nat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 118,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D10_Apple_iPhone4s/images/nat/D10_I_nat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D10_Apple_iPhone4s",
+      "filename": "D10_V_indoor_panrot_0001.mov",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_native_indoor_panrot",
+      "row_number": 119,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D10_Apple_iPhone4s/videos/indoor/D10_V_indoor_panrot_0001.mov"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D10_Apple_iPhone4s",
+      "filename": "D10_V_indoorWA_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_whatsapp_indoor_panrot",
+      "row_number": 120,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D10_Apple_iPhone4s/videos/indoorWA/D10_V_indoorWA_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D10_Apple_iPhone4s",
+      "filename": "D10_V_indoorYT_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_youtube_indoor_panrot",
+      "row_number": 121,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D10_Apple_iPhone4s/videos/indoorYT/D10_V_indoorYT_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D11_Samsung_GalaxyS3",
+      "filename": "D11_I_flat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 122,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D11_Samsung_GalaxyS3/images/flat/D11_I_flat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D11_Samsung_GalaxyS3",
+      "filename": "D11_I_flat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 123,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D11_Samsung_GalaxyS3/images/flat/D11_I_flat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D11_Samsung_GalaxyS3",
+      "filename": "D11_I_flat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 124,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D11_Samsung_GalaxyS3/images/flat/D11_I_flat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D11_Samsung_GalaxyS3",
+      "filename": "D11_I_flat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 125,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D11_Samsung_GalaxyS3/images/flat/D11_I_flat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D11_Samsung_GalaxyS3",
+      "filename": "D11_I_flat_0005.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 126,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D11_Samsung_GalaxyS3/images/flat/D11_I_flat_0005.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D11_Samsung_GalaxyS3",
+      "filename": "D11_I_nat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 127,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D11_Samsung_GalaxyS3/images/nat/D11_I_nat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D11_Samsung_GalaxyS3",
+      "filename": "D11_I_nat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 128,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D11_Samsung_GalaxyS3/images/nat/D11_I_nat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D11_Samsung_GalaxyS3",
+      "filename": "D11_I_nat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 129,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D11_Samsung_GalaxyS3/images/nat/D11_I_nat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D11_Samsung_GalaxyS3",
+      "filename": "D11_I_nat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 130,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D11_Samsung_GalaxyS3/images/nat/D11_I_nat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D11_Samsung_GalaxyS3",
+      "filename": "D11_V_indoor_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_native_indoor_panrot",
+      "row_number": 131,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D11_Samsung_GalaxyS3/videos/indoor/D11_V_indoor_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D11_Samsung_GalaxyS3",
+      "filename": "D11_V_indoorWA_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_whatsapp_indoor_panrot",
+      "row_number": 132,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D11_Samsung_GalaxyS3/videos/indoorWA/D11_V_indoorWA_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D11_Samsung_GalaxyS3",
+      "filename": "D11_V_indoorYT_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_youtube_indoor_panrot",
+      "row_number": 133,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D11_Samsung_GalaxyS3/videos/indoorYT/D11_V_indoorYT_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D12_Sony_XperiaZ1Compact",
+      "filename": "D12_I_flat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 134,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D12_Sony_XperiaZ1Compact/images/flat/D12_I_flat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D12_Sony_XperiaZ1Compact",
+      "filename": "D12_I_flat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 135,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D12_Sony_XperiaZ1Compact/images/flat/D12_I_flat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D12_Sony_XperiaZ1Compact",
+      "filename": "D12_I_flat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 136,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D12_Sony_XperiaZ1Compact/images/flat/D12_I_flat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D12_Sony_XperiaZ1Compact",
+      "filename": "D12_I_flat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 137,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D12_Sony_XperiaZ1Compact/images/flat/D12_I_flat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D12_Sony_XperiaZ1Compact",
+      "filename": "D12_I_flat_0005.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 138,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D12_Sony_XperiaZ1Compact/images/flat/D12_I_flat_0005.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D12_Sony_XperiaZ1Compact",
+      "filename": "D12_I_nat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 139,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D12_Sony_XperiaZ1Compact/images/nat/D12_I_nat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D12_Sony_XperiaZ1Compact",
+      "filename": "D12_I_nat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 140,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D12_Sony_XperiaZ1Compact/images/nat/D12_I_nat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D12_Sony_XperiaZ1Compact",
+      "filename": "D12_I_nat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 141,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D12_Sony_XperiaZ1Compact/images/nat/D12_I_nat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D12_Sony_XperiaZ1Compact",
+      "filename": "D12_I_nat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 142,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D12_Sony_XperiaZ1Compact/images/nat/D12_I_nat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D12_Sony_XperiaZ1Compact",
+      "filename": "D12_V_indoor_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_native_indoor_panrot",
+      "row_number": 143,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D12_Sony_XperiaZ1Compact/videos/indoor/D12_V_indoor_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D12_Sony_XperiaZ1Compact",
+      "filename": "D12_V_indoorWA_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_whatsapp_indoor_panrot",
+      "row_number": 144,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D12_Sony_XperiaZ1Compact/videos/indoorWA/D12_V_indoorWA_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D12_Sony_XperiaZ1Compact",
+      "filename": "D12_V_indoorYT_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_youtube_indoor_panrot",
+      "row_number": 145,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D12_Sony_XperiaZ1Compact/videos/indoorYT/D12_V_indoorYT_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D13_Apple_iPad2",
+      "filename": "D13_I_flat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 146,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D13_Apple_iPad2/images/flat/D13_I_flat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D13_Apple_iPad2",
+      "filename": "D13_I_flat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 147,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D13_Apple_iPad2/images/flat/D13_I_flat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D13_Apple_iPad2",
+      "filename": "D13_I_flat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 148,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D13_Apple_iPad2/images/flat/D13_I_flat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D13_Apple_iPad2",
+      "filename": "D13_I_flat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 149,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D13_Apple_iPad2/images/flat/D13_I_flat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D13_Apple_iPad2",
+      "filename": "D13_I_flat_0005.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 150,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D13_Apple_iPad2/images/flat/D13_I_flat_0005.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D13_Apple_iPad2",
+      "filename": "D13_I_nat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 151,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D13_Apple_iPad2/images/nat/D13_I_nat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D13_Apple_iPad2",
+      "filename": "D13_I_nat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 152,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D13_Apple_iPad2/images/nat/D13_I_nat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D13_Apple_iPad2",
+      "filename": "D13_I_nat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 153,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D13_Apple_iPad2/images/nat/D13_I_nat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D13_Apple_iPad2",
+      "filename": "D13_I_nat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 154,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D13_Apple_iPad2/images/nat/D13_I_nat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D13_Apple_iPad2",
+      "filename": "D13_V_indoor_panrot_0001.mov",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_native_indoor_panrot",
+      "row_number": 155,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D13_Apple_iPad2/videos/indoor/D13_V_indoor_panrot_0001.mov"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D13_Apple_iPad2",
+      "filename": "D13_V_indoorWA_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_whatsapp_indoor_panrot",
+      "row_number": 156,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D13_Apple_iPad2/videos/indoorWA/D13_V_indoorWA_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D13_Apple_iPad2",
+      "filename": "D13_V_indoorYT_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_youtube_indoor_panrot",
+      "row_number": 157,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D13_Apple_iPad2/videos/indoorYT/D13_V_indoorYT_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D14_Apple_iPhone5c",
+      "filename": "D14_I_flat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 158,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D14_Apple_iPhone5c",
+      "filename": "D14_I_flat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 159,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D14_Apple_iPhone5c",
+      "filename": "D14_I_flat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 160,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D14_Apple_iPhone5c",
+      "filename": "D14_I_flat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 161,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D14_Apple_iPhone5c",
+      "filename": "D14_I_flat_0005.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 162,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0005.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D14_Apple_iPhone5c",
+      "filename": "D14_I_nat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 163,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/nat/D14_I_nat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D14_Apple_iPhone5c",
+      "filename": "D14_I_nat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 164,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/nat/D14_I_nat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D14_Apple_iPhone5c",
+      "filename": "D14_I_nat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 165,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/nat/D14_I_nat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D14_Apple_iPhone5c",
+      "filename": "D14_I_nat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 166,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/nat/D14_I_nat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D14_Apple_iPhone5c",
+      "filename": "D14_V_indoor_panrot_0001.mov",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_native_indoor_panrot",
+      "row_number": 167,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/videos/indoor/D14_V_indoor_panrot_0001.mov"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D14_Apple_iPhone5c",
+      "filename": "D14_V_indoorWA_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_whatsapp_indoor_panrot",
+      "row_number": 168,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/videos/indoorWA/D14_V_indoorWA_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D14_Apple_iPhone5c",
+      "filename": "D14_V_indoorYT_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_youtube_indoor_panrot",
+      "row_number": 169,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/videos/indoorYT/D14_V_indoorYT_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D15_Apple_iPhone6",
+      "filename": "D15_I_flat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 170,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D15_Apple_iPhone6",
+      "filename": "D15_I_flat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 171,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D15_Apple_iPhone6",
+      "filename": "D15_I_flat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 172,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D15_Apple_iPhone6",
+      "filename": "D15_I_flat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 173,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D15_Apple_iPhone6",
+      "filename": "D15_I_flat_0005.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 174,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0005.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D15_Apple_iPhone6",
+      "filename": "D15_I_nat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 175,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/nat/D15_I_nat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D15_Apple_iPhone6",
+      "filename": "D15_I_nat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 176,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/nat/D15_I_nat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D15_Apple_iPhone6",
+      "filename": "D15_I_nat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 177,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/nat/D15_I_nat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D15_Apple_iPhone6",
+      "filename": "D15_I_nat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 178,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/nat/D15_I_nat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D15_Apple_iPhone6",
+      "filename": "D15_V_indoor_panrot_0001.mov",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_native_indoor_panrot",
+      "row_number": 179,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/videos/indoor/D15_V_indoor_panrot_0001.mov"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D15_Apple_iPhone6",
+      "filename": "D15_V_indoorWA_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_whatsapp_indoor_panrot",
+      "row_number": 180,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/videos/indoorWA/D15_V_indoorWA_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D15_Apple_iPhone6",
+      "filename": "D15_V_indoorYT_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_youtube_indoor_panrot",
+      "row_number": 181,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/videos/indoorYT/D15_V_indoorYT_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D16_Huawei_P9Lite",
+      "filename": "D16_I_flat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 182,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D16_Huawei_P9Lite/images/flat/D16_I_flat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D16_Huawei_P9Lite",
+      "filename": "D16_I_flat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 183,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D16_Huawei_P9Lite/images/flat/D16_I_flat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D16_Huawei_P9Lite",
+      "filename": "D16_I_flat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 184,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D16_Huawei_P9Lite/images/flat/D16_I_flat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D16_Huawei_P9Lite",
+      "filename": "D16_I_flat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 185,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D16_Huawei_P9Lite/images/flat/D16_I_flat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D16_Huawei_P9Lite",
+      "filename": "D16_I_flat_0005.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 186,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D16_Huawei_P9Lite/images/flat/D16_I_flat_0005.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D16_Huawei_P9Lite",
+      "filename": "D16_I_nat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 187,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D16_Huawei_P9Lite/images/nat/D16_I_nat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D16_Huawei_P9Lite",
+      "filename": "D16_I_nat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 188,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D16_Huawei_P9Lite/images/nat/D16_I_nat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D16_Huawei_P9Lite",
+      "filename": "D16_I_nat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 189,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D16_Huawei_P9Lite/images/nat/D16_I_nat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D16_Huawei_P9Lite",
+      "filename": "D16_I_nat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 190,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D16_Huawei_P9Lite/images/nat/D16_I_nat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D16_Huawei_P9Lite",
+      "filename": "D16_V_indoor_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_native_indoor_panrot",
+      "row_number": 191,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D16_Huawei_P9Lite/videos/indoor/D16_V_indoor_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D16_Huawei_P9Lite",
+      "filename": "D16_V_indoorWA_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_whatsapp_indoor_panrot",
+      "row_number": 192,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D16_Huawei_P9Lite/videos/indoorWA/D16_V_indoorWA_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D16_Huawei_P9Lite",
+      "filename": "D16_V_indoorYT_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_youtube_indoor_panrot",
+      "row_number": 193,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D16_Huawei_P9Lite/videos/indoorYT/D16_V_indoorYT_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D17_Microsoft_Lumia640LTE",
+      "filename": "D17_I_flat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 194,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D17_Microsoft_Lumia640LTE/images/flat/D17_I_flat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D17_Microsoft_Lumia640LTE",
+      "filename": "D17_I_flat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 195,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D17_Microsoft_Lumia640LTE/images/flat/D17_I_flat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D17_Microsoft_Lumia640LTE",
+      "filename": "D17_I_flat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 196,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D17_Microsoft_Lumia640LTE/images/flat/D17_I_flat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D17_Microsoft_Lumia640LTE",
+      "filename": "D17_I_flat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 197,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D17_Microsoft_Lumia640LTE/images/flat/D17_I_flat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D17_Microsoft_Lumia640LTE",
+      "filename": "D17_I_flat_0005.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 198,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D17_Microsoft_Lumia640LTE/images/flat/D17_I_flat_0005.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D17_Microsoft_Lumia640LTE",
+      "filename": "D17_I_nat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 199,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D17_Microsoft_Lumia640LTE/images/nat/D17_I_nat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D17_Microsoft_Lumia640LTE",
+      "filename": "D17_I_nat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 200,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D17_Microsoft_Lumia640LTE/images/nat/D17_I_nat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D17_Microsoft_Lumia640LTE",
+      "filename": "D17_I_nat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 201,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D17_Microsoft_Lumia640LTE/images/nat/D17_I_nat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D17_Microsoft_Lumia640LTE",
+      "filename": "D17_I_nat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 202,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D17_Microsoft_Lumia640LTE/images/nat/D17_I_nat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D17_Microsoft_Lumia640LTE",
+      "filename": "D17_V_indoor_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_native_indoor_panrot",
+      "row_number": 203,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D17_Microsoft_Lumia640LTE/videos/indoor/D17_V_indoor_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D17_Microsoft_Lumia640LTE",
+      "filename": "D17_V_indoorWA_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_whatsapp_indoor_panrot",
+      "row_number": 204,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D17_Microsoft_Lumia640LTE/videos/indoorWA/D17_V_indoorWA_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D17_Microsoft_Lumia640LTE",
+      "filename": "D17_V_indoorYT_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_youtube_indoor_panrot",
+      "row_number": 205,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D17_Microsoft_Lumia640LTE/videos/indoorYT/D17_V_indoorYT_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D18_Apple_iPhone5c",
+      "filename": "D18_I_flat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 206,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D18_Apple_iPhone5c/images/flat/D18_I_flat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D18_Apple_iPhone5c",
+      "filename": "D18_I_flat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 207,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D18_Apple_iPhone5c/images/flat/D18_I_flat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D18_Apple_iPhone5c",
+      "filename": "D18_I_flat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 208,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D18_Apple_iPhone5c/images/flat/D18_I_flat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D18_Apple_iPhone5c",
+      "filename": "D18_I_flat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 209,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D18_Apple_iPhone5c/images/flat/D18_I_flat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D18_Apple_iPhone5c",
+      "filename": "D18_I_flat_0005.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 210,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D18_Apple_iPhone5c/images/flat/D18_I_flat_0005.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D18_Apple_iPhone5c",
+      "filename": "D18_I_nat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 211,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D18_Apple_iPhone5c/images/nat/D18_I_nat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D18_Apple_iPhone5c",
+      "filename": "D18_I_nat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 212,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D18_Apple_iPhone5c/images/nat/D18_I_nat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D18_Apple_iPhone5c",
+      "filename": "D18_I_nat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 213,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D18_Apple_iPhone5c/images/nat/D18_I_nat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D18_Apple_iPhone5c",
+      "filename": "D18_I_nat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 214,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D18_Apple_iPhone5c/images/nat/D18_I_nat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D18_Apple_iPhone5c",
+      "filename": "D18_V_indoor_panrot_0001.mov",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_native_indoor_panrot",
+      "row_number": 215,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D18_Apple_iPhone5c/videos/indoor/D18_V_indoor_panrot_0001.mov"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D18_Apple_iPhone5c",
+      "filename": "D18_V_indoorWA_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_whatsapp_indoor_panrot",
+      "row_number": 216,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D18_Apple_iPhone5c/videos/indoorWA/D18_V_indoorWA_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D18_Apple_iPhone5c",
+      "filename": "D18_V_indoorYT_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_youtube_indoor_panrot",
+      "row_number": 217,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D18_Apple_iPhone5c/videos/indoorYT/D18_V_indoorYT_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D19_Apple_iPhone6Plus",
+      "filename": "D19_I_flat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 218,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D19_Apple_iPhone6Plus/images/flat/D19_I_flat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D19_Apple_iPhone6Plus",
+      "filename": "D19_I_flat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 219,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D19_Apple_iPhone6Plus/images/flat/D19_I_flat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D19_Apple_iPhone6Plus",
+      "filename": "D19_I_flat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 220,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D19_Apple_iPhone6Plus/images/flat/D19_I_flat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D19_Apple_iPhone6Plus",
+      "filename": "D19_I_flat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 221,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D19_Apple_iPhone6Plus/images/flat/D19_I_flat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D19_Apple_iPhone6Plus",
+      "filename": "D19_I_flat_0005.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 222,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D19_Apple_iPhone6Plus/images/flat/D19_I_flat_0005.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D19_Apple_iPhone6Plus",
+      "filename": "D19_I_nat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 223,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D19_Apple_iPhone6Plus/images/nat/D19_I_nat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D19_Apple_iPhone6Plus",
+      "filename": "D19_I_nat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 224,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D19_Apple_iPhone6Plus/images/nat/D19_I_nat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D19_Apple_iPhone6Plus",
+      "filename": "D19_I_nat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 225,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D19_Apple_iPhone6Plus/images/nat/D19_I_nat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D19_Apple_iPhone6Plus",
+      "filename": "D19_I_nat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 226,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D19_Apple_iPhone6Plus/images/nat/D19_I_nat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D19_Apple_iPhone6Plus",
+      "filename": "D19_V_indoor_panrot_0001.mov",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_native_indoor_panrot",
+      "row_number": 227,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D19_Apple_iPhone6Plus/videos/indoor/D19_V_indoor_panrot_0001.mov"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D19_Apple_iPhone6Plus",
+      "filename": "D19_V_indoorWA_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_whatsapp_indoor_panrot",
+      "row_number": 228,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D19_Apple_iPhone6Plus/videos/indoorWA/D19_V_indoorWA_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D19_Apple_iPhone6Plus",
+      "filename": "D19_V_indoorYT_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_youtube_indoor_panrot",
+      "row_number": 229,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D19_Apple_iPhone6Plus/videos/indoorYT/D19_V_indoorYT_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D20_Apple_iPadMini",
+      "filename": "D20_I_flat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 230,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D20_Apple_iPadMini",
+      "filename": "D20_I_flat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 231,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D20_Apple_iPadMini",
+      "filename": "D20_I_flat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 232,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D20_Apple_iPadMini",
+      "filename": "D20_I_flat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 233,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D20_Apple_iPadMini",
+      "filename": "D20_I_flat_0005.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_reference_flat",
+      "row_number": 234,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0005.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D20_Apple_iPadMini",
+      "filename": "D20_I_nat_0001.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 235,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/nat/D20_I_nat_0001.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D20_Apple_iPadMini",
+      "filename": "D20_I_nat_0002.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 236,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/nat/D20_I_nat_0002.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D20_Apple_iPadMini",
+      "filename": "D20_I_nat_0003.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 237,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/nat/D20_I_nat_0003.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D20_Apple_iPadMini",
+      "filename": "D20_I_nat_0004.jpg",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "image_query_natural",
+      "row_number": 238,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/nat/D20_I_nat_0004.jpg"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D20_Apple_iPadMini",
+      "filename": "D20_V_indoor_panrot_0001.mov",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_native_indoor_panrot",
+      "row_number": 239,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/videos/indoor/D20_V_indoor_panrot_0001.mov"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D20_Apple_iPadMini",
+      "filename": "D20_V_indoorWA_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_whatsapp_indoor_panrot",
+      "row_number": 240,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/videos/indoorWA/D20_V_indoorWA_panrot_0001.mp4"
+    },
+    {
+      "assessment": {
+        "effective_content_length": null,
+        "preflight_ok": false,
+        "problems": [
+          "official-host sentinel was unreachable; sweep aborted"
+        ],
+        "range_honored": false,
+        "range_ignored": false
+      },
+      "device": "D20_Apple_iPadMini",
+      "filename": "D20_V_indoorYT_panrot_0001.mp4",
+      "head": {
+        "attempted": false
+      },
+      "manifest_bytes": null,
+      "manifest_sha256": "not_published_in_official_manifest",
+      "range_probe": {
+        "attempted": false
+      },
+      "role": "video_youtube_indoor_panrot",
+      "row_number": 241,
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/videos/indoorYT/D20_V_indoorYT_panrot_0001.mp4"
+    }
+  ],
+  "mode": "LIVE_HEADERS_ONLY_PREFLIGHT",
+  "protocol_id": "PHYSRES5-PRNU-TRANSFER-REG-R1",
+  "safety_invariant": {
+    "media_download_feature_present": false,
+    "media_payloads_written": 0,
+    "media_response_body_bytes_read": 0,
+    "note": "GET Range responses are closed after headers; response.read is never called."
+  },
+  "schema_version": 1,
+  "summary": {
+    "decision": "PREFLIGHT_RECORD_ONLY__DOWNLOAD_BLOCKED",
+    "download_authorized": false,
+    "head_success_count": 0,
+    "known_projected_payload_bytes": 0,
+    "known_size_count": 0,
+    "known_total_exceeds_cap": false,
+    "live_probe_complete": false,
+    "locked_cap_bytes": 8589934592,
+    "manifest_rows": 240,
+    "preflight_ok_count": 0,
+    "projected_payload_within_locked_cap": false,
+    "range_honored_count": 0,
+    "range_ignored_count": 0,
+    "remaining_bytes_if_all_sizes_known": null,
+    "unknown_size_count": 240
+  },
+  "terms": {
+    "human_resolution_required": [
+      "Archive or checksum the exact terms text that applies to these payload URLs.",
+      "Record reviewer, review time, permitted research uses, retention rules, and redistribution limits.",
+      "Obtain any required institutional/privacy approval before acquiring face-containing media."
+    ],
+    "manifest_has_explicit_license_or_terms_field": false,
+    "reasons": [
+      "The locked CSV supplies URLs but no explicit media-use license or terms field.",
+      "A reachable landing page and citation request are not themselves a media-use grant.",
+      "HEAD metadata cannot establish permission to download, retain, process, or redistribute media."
+    ],
+    "status": "AMBIGUOUS_REQUIRES_HUMAN_REVIEW",
+    "terms_clear": false,
+    "terms_page_head": {
+      "attempted": true,
+      "body_read_bytes": 0,
+      "body_saved": false,
+      "error": "URLError: <urlopen error timed out>",
+      "headers": {},
+      "reason": null,
+      "request_headers": {},
+      "request_method": "HEAD",
+      "resolved_url": null,
+      "status": null
+    },
+    "terms_page_requested_url": "https://lesc.dinfo.unifi.it/VISION/"
+  }
+}

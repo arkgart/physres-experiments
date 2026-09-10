@@ -1,0 +1,143 @@
+{
+  "status": "exploratory_small_same_model_device_validation",
+  "claim_boundary": "This tests device-specific PRNU continuity in 5 sealed positive and 5 sealed same-model negative queries per condition. It is not liveness, face identity, cryptographic provenance, or deployment validation.",
+  "generalization_boundary": "This is a pair-specific camera_19-versus-camera_21 pilot: both classes contribute five calibration queries, while neither class's five sealed queries contributes to any fit. It is not unseen-negative-sensor or unseen-camera-model generalization.",
+  "paper_symbol_boundary": "Gaussian/G/B2/B4/Pochhammer curves are phenomenological radial priors. The experiment does not identify JPEG or camera processing with the paper's Bernstein forward operator and does not claim exact backward inversion.",
+  "honest_calibration_selected_results": [
+    {
+      "condition": "clean",
+      "method_selected_on_calibration": "classic_ncc",
+      "calibration_auc": 1.0,
+      "sealed_auc": 0.8400000000000001,
+      "sealed_balanced_accuracy": 0.8,
+      "sealed_paired_win_rate": 0.8
+    },
+    {
+      "condition": "jpeg70",
+      "method_selected_on_calibration": "classic_ncc",
+      "calibration_auc": 1.0,
+      "sealed_auc": 0.72,
+      "sealed_balanced_accuracy": 0.8,
+      "sealed_paired_win_rate": 0.8
+    },
+    {
+      "condition": "jpeg30",
+      "method_selected_on_calibration": "empirical_regularized_cutoff",
+      "calibration_auc": 1.0,
+      "sealed_auc": 0.8800000000000001,
+      "sealed_balanced_accuracy": 0.8,
+      "sealed_paired_win_rate": 0.8
+    },
+    {
+      "condition": "severe",
+      "method_selected_on_calibration": "empirical_regularized_cutoff",
+      "calibration_auc": 0.9600000000000001,
+      "sealed_auc": 0.15999999999999998,
+      "sealed_balanced_accuracy": 0.2,
+      "sealed_paired_win_rate": 0.2
+    }
+  ],
+  "posthoc_descriptive_sealed_winners": [
+    {
+      "condition": "clean",
+      "method": "classic_ncc",
+      "sealed_auc": 0.8400000000000001,
+      "sealed_balanced_accuracy": 0.8,
+      "sealed_paired_win_rate": 0.8,
+      "warning": "post-hoc descriptive winner; not an additional validation selection"
+    },
+    {
+      "condition": "jpeg70",
+      "method": "g_core",
+      "sealed_auc": 0.8,
+      "sealed_balanced_accuracy": 0.8,
+      "sealed_paired_win_rate": 0.8,
+      "warning": "post-hoc descriptive winner; not an additional validation selection"
+    },
+    {
+      "condition": "jpeg30",
+      "method": "empirical_regularized_cutoff",
+      "sealed_auc": 0.8800000000000001,
+      "sealed_balanced_accuracy": 0.8,
+      "sealed_paired_win_rate": 0.8,
+      "warning": "post-hoc descriptive winner; not an additional validation selection"
+    },
+    {
+      "condition": "severe",
+      "method": "unregularized_inverse",
+      "sealed_auc": 0.88,
+      "sealed_balanced_accuracy": 0.6,
+      "sealed_paired_win_rate": 0.8,
+      "warning": "post-hoc descriptive winner; not an additional validation selection"
+    }
+  ],
+  "clean_spatial_falsification": [
+    {
+      "condition": "clean",
+      "method": "classic_ncc",
+      "n_sealed_positive_queries": 5,
+      "mean_aligned_score": 0.0020594579153519,
+      "mean_shifted_score": -8.469305302204029e-05,
+      "mean_aligned_minus_shifted": 0.00214415096837394,
+      "median_aligned_minus_shifted": 0.002308923665449946,
+      "fraction_aligned_higher": 1.0,
+      "mean_delta_lo95": 0.0016044897740654703,
+      "mean_delta_hi95": 0.0026838121626824095
+    },
+    {
+      "condition": "clean",
+      "method": "coordinate_fixed_pce_window4",
+      "n_sealed_positive_queries": 5,
+      "mean_aligned_score": 11.307622734591998,
+      "mean_shifted_score": 6.094429714054475,
+      "mean_aligned_minus_shifted": 5.213193020537526,
+      "median_aligned_minus_shifted": 3.66841718737545,
+      "fraction_aligned_higher": 1.0,
+      "mean_delta_lo95": 2.3939105166265744,
+      "mean_delta_hi95": 9.118504602790269
+    }
+  ],
+  "n_calibration_queries": 10,
+  "n_sealed_queries": 10,
+  "sealed_positive": 5,
+  "sealed_same_model_negative": 5,
+  "uncertainty_warning": "Only five paired query indices are sealed; percentile bootstrap intervals are descriptive and discrete, not population-level guarantees.",
+  "bootstrap_summary_rows": 36,
+  "fit_rows": 36,
+  "seed": 20260813,
+  "conditions": [
+    "clean",
+    "jpeg70",
+    "jpeg30",
+    "severe"
+  ],
+  "methods": [
+    "classic_ncc",
+    "classic_pce",
+    "empirical_regularized_cutoff",
+    "gaussian_heat",
+    "g_core",
+    "g_plus_b2",
+    "g_plus_b2_plus_b4",
+    "exact_pochhammer_candidate",
+    "unregularized_inverse"
+  ],
+  "input_verification": {
+    "selected_payloads_verified": 25,
+    "selected_payload_bytes": 76249956,
+    "camera_19_model": [
+      "web camera",
+      "Hama C-400"
+    ],
+    "camera_21_model": [
+      "web camera",
+      "Hama C-400"
+    ],
+    "both_sensors_in_official_test_devices": true,
+    "manifest_revision": "3cd515c8e989c9f7b1f2c8b8af232a6f341714dd",
+    "manifest_license": "CC-BY-SA-4.0",
+    "metadata_sha256": "654a3a3f40f8b95783f684b9c9d63f55ccf997182c76cfa7e994881116d406d7",
+    "test_devices_sha256": "e4b606dd2eec2a5f6825071eb87e656a0f7c1680c54f7d7c84ac67dbb565d9c0"
+  },
+  "runtime_seconds": 216.2089349580001
+}

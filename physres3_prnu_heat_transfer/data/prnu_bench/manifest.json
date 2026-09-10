@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "dataset_id": "unibuc-cs/PRNU",
+  "dataset_revision": "3cd515c8e989c9f7b1f2c8b8af232a6f341714dd",
+  "license": "CC-BY-SA-4.0",
+  "source": "https://huggingface.co/datasets/unibuc-cs/PRNU",
+  "citation": {
+    "title": "PRNU-Bench: A Novel Benchmark and Model for PRNU-Based Camera Identification",
+    "authors": [
+      "Florinel Alin Croitoru",
+      "Vlad Hondru",
+      "Radu Tudor Ionescu"
+    ],
+    "year": 2025,
+    "arxiv": "2509.17581",
+    "doi": "10.48550/arXiv.2509.17581"
+  },
+  "selection": {
+    "target_sensor": "camera_19",
+    "hard_negative_sensor": "camera_21",
+    "device_type": "web camera",
+    "device_model": "Hama C-400",
+    "reference": "first 5 lexicographically sorted images from camera_19/view_1",
+    "positive": "first 10 lexicographically sorted images from camera_19/view_2",
+    "hard_negative": "first 10 lexicographically sorted images from camera_21/view_2",
+    "partition": "Both sensors are listed in test_devices.npy"
+  },
+  "files": [
+    {
+      "local_path": "camera_19/view_1/capture_000000.png",
+      "url": "https://huggingface.co/datasets/unibuc-cs/PRNU/resolve/3cd515c8e989c9f7b1f2c8b8af232a6f341714dd/camera_19/view_1/capture_000000.png?download=true",
+      "bytes": 3349046,
+      "sha256": "17e25069f296a716fa37c0068c26df144ac186824241fd26e249a3d5638acdf4",
+      "sensor": "camera_19",
+      "view": "view_1",
+      "role": "reference"
+    },
+    {
+      "local_path": "camera_19/view_1/capture_000001.png",
+      "url": "https://huggingface.co/datasets/unibuc-cs/PRNU/resolve/3cd515c8e989c9f7b1f2c8b8af232a6f341714dd/camera_19/view_1/capture_000001.png?download=true",
+      "bytes": 2685646,
+      "sha256": "06bf311c194193b0663bc91581bf1709857d33aacd5d2eed97bd914c6baf3747",
+      "sensor": "camera_19",
+      "view": "view_1",
+      "role": "reference"
+    },
+    {
+      "local_path": "camera_19/view_1/capture_000002.png",
+      "url": "https://huggingface.co/datasets/unibuc-cs/PRNU/resolve/3cd515c8e989c9f7b1f2c8b8af232a6f341714dd/camera_19/view_1/capture_000002.png?download=true",
+      "bytes": 2875469,
+      "sha256": "fc6d2d1db3a0a8925f500ddec88eef2d438d92b7ee467ec3fcce6f30ffb2c20c",
+      "sensor": "camera_19",
+      "view": "view_1",
+      "role": "reference"
+    },
+    {
+      "local_path": "camera_19/view_1/capture_000003.png",
+      "url": "https://huggingface.co/datasets/unibuc-cs/PRNU/resolve/3cd515c8e989c9f7b1f2c8b8af232a6f341714dd/camera_19/view_1/capture_000003.png?download=true",
+      "bytes": 3224449,
+      "sha256": "0995a4c43671db44b1f698deea0e084a753b743056d2dea438dba229d054ec94",
+      "sensor": "camera_19",
+      "view": "view_1",
+      "role": "reference"
+    },
+    {
+      "local_path": "camera_19/view_1/capture_000004.png",
+      "url": "https://huggingface.co/datasets/unibuc-cs/PRNU/resolve/3cd515c8e989c9f7b1f2c8b8af232a6f341714dd/camera_19/view_1/capture_000004.png?download=true",
+      "bytes": 3411274,
+      "sha256": "2465dd1717ee78b9a446e4158956cba9b59acb07b1c435daee073b3c796fc1e8",
+      "sensor": "camera_19",
+      "view": "view_1",
+      "role": "reference"
+    },
+    {
+      "local_path": "camera_19/view_2/capture_000000.png",
+      "url": "https://huggingface.co/datasets/unibuc-cs/PRNU/resolve/3cd515c8e989c9f7b1f2c8b8af232a6f341714dd/camera_19/view_2/capture_000000.png?download=true",
+      "bytes": 3235773,
+      "sha256": "d82274d074cd6774f7c99079d5af479a2e2fb3ffbc958f09a710c86d4445bd0c",
+      "sensor": "camera_19",
+      "view": "view_2",
+      "role": "positive"
+    },
+    {
+      "local_path": "camera_19/view_2/capture_000001.png",
+      "url": "https://huggingface.co/datasets/unibuc-cs/PRNU/resolve/3cd515c8e989c9f7b1f2c8b8af232a6f341714dd/camera_19/view_2/capture_000001.png?download=true",
+      "bytes": 3276020,
+      "sha256": "5e3d5ef40258a31e5575fcdf033de93377120d2d6139ae1b15727fa616f5486a",
+      "sensor": "camera_19",
+      "view": "view_2",
+      "role": "positive"
+    },
+    {
+      "local_path": "camera_19/view_2/capture_000002.png",
+      "url": "https://huggingface.co/datasets/unibuc-cs/PRNU/resolve/3cd515c8e989c9f7b1f2c8b8af232a6f341714dd/camera_19/view_2/capture_000002.png?download=true",
+      "bytes": 3322174,
+      "sha256": "6c1abe4fa8e2a073b0fc8f6db0910b34e7923b517ba9b5983e33b3efc42df653",
+      "sensor": "camera_19",
+      "view": "view_2",
+      "role": "positive"
+    },
+    {
+      "local_path": "camera_19/view_2/capture_000003.png",
+      "url": "https://huggingface.co/datasets/unibuc-cs/PRNU/resolve/3cd515c8e989c9f7b1f2c8b8af232a6f341714dd/camera_19/view_2/capture_000003.png?download=true",
+      "bytes": 2964421,
+      "sha256": "70d9d52eb4e0f730400baccf88d033312f2d4bbd279d656c9d4452962ce22c7e",
+      "sensor": "camera_19",
+      "view": "view_2",
+      "role": "positive"
+    },
+    {
+      "local_path": "camera_19/view_2/capture_000004.png",
+      "url": "https://huggingface.co/datasets/unibuc-cs/PRNU/resolve/3cd515c8e989c9f7b1f2c8b8af232a6f341714dd/camera_19/view_2/capture_000004.png?download=true",
+      "bytes": 2932165,
+      "sha256": "f286dec9d743bc38278ae5d2a8d91aafd02d5e2475028dc7092537aadd0c1762",
+      "sensor": "camera_19",
+      "view": "view_2",
+      "role": "positive"
+    },
+    {
+      "local_path": "camera_19/view_2/capture_000005.png",
+      "url": "https://huggingface.co/datasets/unibuc-cs/PRNU/resolve/3cd515c8e989c9f7b1f2c8b8af232a6f341714dd/camera_19/view_2/capture_000005.png?download=true",
+      "bytes": 2935548,
+      "sha256": "5ec71b6585dcde4fd3c1fabe4a0a17925611d62a85baea043875862e740acb95",
+      "sensor": "camera_19",
+      "view": "view_2",
+      "role": "positive"
+    },
+    {
+      "local_path": "camera_19/view_2/capture_000006.png",
+      "url": "https://huggingface.co/datasets/unibuc-cs/PRNU/resolve/3cd515c8e989c9f7b1f2c8b8af232a6f341714dd/camera_19/view_2/capture_000006.png?download=true",
+      "bytes": 2840977,
+      "sha256": "1490fcb8587aa48418d37715ab97ddfc4649d382d9b3d6b8c7ab979b2f807f22",
+      "sensor": "camera_19",
+      "view": "view_2",
+      "role": "positive"
+    },
+    {
+      "local_path": "camera_19/view_2/capture_000007.png",
+      "url": "https://huggingface.co/datasets/unibuc-cs/PRNU/resolve/3cd515c8e989c9f7b1f2c8b8af232a6f341714dd/camera_19/view_2/capture_000007.png?download=true",
+      "bytes": 2982678,
+      "sha256": "e80d4914cec58cf56e773006d274de5ab70b0733c88c543631ca41f8622c9303",
+      "sensor": "camera_19",
+      "view": "view_2",
+      "role": "positive"
+    },
+    {
+      "local_path": "camera_19/view_2/capture_000008.png",
+      "url": "https://huggingface.co/datasets/unibuc-cs/PRNU/resolve/3cd515c8e989c9f7b1f2c8b8af232a6f341714dd/camera_19/view_2/capture_000008.png?download=true",
+      "bytes": 2616295,
+      "sha256": "2c334bf4b7d7d3a6e001d5e4526f089f42a42fd683ad3c1c6f4b6c422d627f88",
+      "sensor": "camera_19",
+      "view": "view_2",
+      "role": "positive"
+    },
+    {
+      "local_path": "camera_19/view_2/capture_000009.png",
+      "url": "https://huggingface.co/datasets/unibuc-cs/PRNU/resolve/3cd515c8e989c9f7b1f2c8b8af232a6f341714dd/camera_19/view_2/capture_000009.png?download=true",
+      "bytes": 2854332,
+      "sha256": "600c578bf8f0f8b24c0cab10049ae8912ff391bb1d0ddf624617fdcd09b5ff27",
+      "sensor": "camera_19",
+      "view": "view_2",
+      "role": "positive"
+    },
+    {
+      "local_path": "camera_21/view_2/capture_000000.png",
+      "url": "https://huggingface.co/datasets/unibuc-cs/PRNU/resolve/3cd515c8e989c9f7b1f2c8b8af232a6f341714dd/camera_21/view_2/capture_000000.png?download=true",
+      "bytes": 3445446,
+      "sha256": "eb7e40f85a7abb261b6f088bb2a5a03b9535673e126a1bb26ea3f67dcfc0928b",
+      "sensor": "camera_21",
+      "view": "view_2",
+      "role": "hard_negative"
+    },
+    {
+      "local_path": "camera_21/view_2/capture_000001.png",
+      "url": "https://huggingface.co/datasets/unibuc-cs/PRNU/resolve/3cd515c8e989c9f7b1f2c8b8af232a6f341714dd/camera_21/view_2/capture_000001.png?download=true",
+      "bytes": 3086881,
+      "sha256": "b870ad6df5d52418d6e52f434c6cc4015de777184d541ca636b6f2432f2c747e",
+      "sensor": "camera_21",
+      "view": "view_2",
+      "role": "hard_negative"
+    },
+    {
+      "local_path": "camera_21/view_2/capture_000002.png",
+      "url": "https://huggingface.co/datasets/unibuc-cs/PRNU/resolve/3cd515c8e989c9f7b1f2c8b8af232a6f341714dd/camera_21/view_2/capture_000002.png?download=true",
+      "bytes": 3022280,
+      "sha256": "d9d91f62ddf0300cae8b9c89d7ae8e110af655fda975b1cde373152f8b3773a3",
+      "sensor": "camera_21",
+      "view": "view_2",
+      "role": "hard_negative"
+    },
+    {
+      "local_path": "camera_21/view_2/capture_000003.png",
+      "url": "https://huggingface.co/datasets/unibuc-cs/PRNU/resolve/3cd515c8e989c9f7b1f2c8b8af232a6f341714dd/camera_21/view_2/capture_000003.png?download=true",
+      "bytes": 3031010,
+      "sha256": "9e4fd0e5fbeb714d7866a1456fe92cfa6d9d023492f2e6cf61b11d73849c4192",
+      "sensor": "camera_21",
+      "view": "view_2",
+      "role": "hard_negative"
+    },
+    {
+      "local_path": "camera_21/view_2/capture_000004.png",
+      "url": "https://huggingface.co/datasets/unibuc-cs/PRNU/resolve/3cd515c8e989c9f7b1f2c8b8af232a6f341714dd/camera_21/view_2/capture_000004.png?download=true",
+      "bytes": 3148768,
+      "sha256": "3158b1b7854f736d7d4c23897d6b789dc16e17d95727da3d09f5b2944610edd9",
+      "sensor": "camera_21",
+      "view": "view_2",
+      "role": "hard_negative"
+    },
+    {
+      "local_path": "camera_21/view_2/capture_000005.png",
+      "url": "https://huggingface.co/datasets/unibuc-cs/PRNU/resolve/3cd515c8e989c9f7b1f2c8b8af232a6f341714dd/camera_21/view_2/capture_000005.png?download=true",
+      "bytes": 2865561,
+      "sha256": "7a0c4d375045403896fc69a17fdcfbe8207727d1f4ef696621b6f1b86863c727",
+      "sensor": "camera_21",
+      "view": "view_2",
+      "role": "hard_negative"
+    },
+    {
+      "local_path": "camera_21/view_2/capture_000006.png",
+      "url": "https://huggingface.co/datasets/unibuc-cs/PRNU/resolve/3cd515c8e989c9f7b1f2c8b8af232a6f341714dd/camera_21/view_2/capture_000006.png?download=true",
+      "bytes": 2492671,
+      "sha256": "bd464bfb95a016fff7cb0fc8c83630f16845c3fb87d43778e7ffa2b546cc0223",
+      "sensor": "camera_21",
+      "view": "view_2",
+      "role": "hard_negative"
+    },
+    {
+      "local_path": "camera_21/view_2/capture_000007.png",
+      "url": "https://huggingface.co/datasets/unibuc-cs/PRNU/resolve/3cd515c8e989c9f7b1f2c8b8af232a6f341714dd/camera_21/view_2/capture_000007.png?download=true",
+      "bytes": 3019232,
+      "sha256": "70382ae844d07a5546c979c429169f37c67c3d42270716032f6b4aef6d2d33d1",
+      "sensor": "camera_21",
+      "view": "view_2",
+      "role": "hard_negative"
+    },
+    {
+      "local_path": "camera_21/view_2/capture_000008.png",
+      "url": "https://huggingface.co/datasets/unibuc-cs/PRNU/resolve/3cd515c8e989c9f7b1f2c8b8af232a6f341714dd/camera_21/view_2/capture_000008.png?download=true",
+      "bytes": 3250633,
+      "sha256": "a34bc3e48e3ec7e18c8941f49c78a2261316f266131a0b6ebc7e27af17a64896",
+      "sensor": "camera_21",
+      "view": "view_2",
+      "role": "hard_negative"
+    },
+    {
+      "local_path": "camera_21/view_2/capture_000009.png",
+      "url": "https://huggingface.co/datasets/unibuc-cs/PRNU/resolve/3cd515c8e989c9f7b1f2c8b8af232a6f341714dd/camera_21/view_2/capture_000009.png?download=true",
+      "bytes": 3381207,
+      "sha256": "b70b6899574a42b9c9447e7416a788bc07992a4e374dde0abf7a8abe277022c6",
+      "sensor": "camera_21",
+      "view": "view_2",
+      "role": "hard_negative"
+    },
+    {
+      "local_path": "support/metadata.csv",
+      "url": "https://huggingface.co/datasets/unibuc-cs/PRNU/resolve/3cd515c8e989c9f7b1f2c8b8af232a6f341714dd/metadata.csv?download=true",
+      "bytes": 1498455,
+      "sha256": "654a3a3f40f8b95783f684b9c9d63f55ccf997182c76cfa7e994881116d406d7",
+      "sensor": null,
+      "view": null,
+      "role": "metadata"
+    },
+    {
+      "local_path": "support/test_devices.npy",
+      "url": "https://huggingface.co/datasets/unibuc-cs/PRNU/resolve/3cd515c8e989c9f7b1f2c8b8af232a6f341714dd/test_devices.npy?download=true",
+      "bytes": 10160,
+      "sha256": "e4b606dd2eec2a5f6825071eb87e656a0f7c1680c54f7d7c84ac67dbb565d9c0",
+      "sensor": null,
+      "view": null,
+      "role": "evaluation_split"
+    }
+  ]
+}

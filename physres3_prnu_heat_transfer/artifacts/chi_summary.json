@@ -1,0 +1,46 @@
+{
+  "scope": "ten Nikon D90 physical-camera CHI ISO extension; camera-held-out transfer fitting",
+  "seed": 20260813,
+  "best_severe_method": "empirical_condition_cutoff",
+  "best_severe_rank1": 0.95,
+  "baseline_severe_rank1": 0.9375,
+  "best_severe_rank1_delta": 0.012521875000000002,
+  "best_severe_rank1_delta_ci95": [
+    -0.050000000000000044,
+    0.07500000000000007
+  ],
+  "best_clean_rank1": 1.0,
+  "baseline_clean_rank1": 1.0,
+  "aligned_clean_rank1": 1.0,
+  "shifted_clean_rank1": 0.15,
+  "gates": {
+    "severe_rank1_gain_ge_0p05": false,
+    "severe_rank1_delta_ci_excludes_zero": false,
+    "clean_rank1_loss_le_0p01": true,
+    "aligned_beats_spatial_shift_clean": true,
+    "unregularized_inverse_not_best": true
+  },
+  "decision": "NO-GO",
+  "limitations": [
+    "The supplied backward-heat symbol is not the physical codec forward operator; candidate fits are phenomenological.",
+    "This pilot uses ten same-model still-image cameras and deterministic in-memory degradations, not independent video transcodes.",
+    "PRNU authenticates the acquisition sensor; it does not by itself establish scene liveness."
+  ],
+  "versions": {
+    "python": "3.14.0 (v3.14.0:ebf955df7a8, Oct  7 2025, 08:20:14) [Clang 16.0.0 (clang-1600.0.26.6)]",
+    "platform": "macOS-26.1-arm64-arm-64bit-Mach-O",
+    "numpy": "2.5.2",
+    "pandas": "2.3.3"
+  },
+  "hashes": {
+    "manifest_sha256": "074b611b1fa57f0feca8e2f11e7de1005d7627615051a4794321929fa2f2dfba",
+    "script_sha256": "5ffc5db71fb36ebfaccd476bf5d19019731931abcdd1578a36aba1641099b724"
+  },
+  "protocol_audit": {
+    "strict_sensor_holdout": true,
+    "calibration_pair_gallery": "calibration cameras only",
+    "evaluation_gallery": "all ten cameras",
+    "declared_primary_extension": "empirical_condition_cutoff",
+    "flexible_band_logit_role": "upper comparator only"
+  }
+}

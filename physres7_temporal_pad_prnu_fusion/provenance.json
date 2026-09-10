@@ -1,0 +1,62 @@
+{
+  "analysis_script": "/Users/rick/Downloads/physres7_temporal_pad_prnu_fusion.py",
+  "analysis_sha256": "6814fe6be359cc35346d6de63831bd0c381724cf9319a96054fef48accb1f0ad",
+  "component_bootstrap_replicates": 20000,
+  "inputs": {
+    "pad_extractor": {
+      "path": "/Users/rick/Downloads/physres2_real_pad/src/pad_experiment.py",
+      "sha256": "62dd0a6b6b25aaba2951bbd16c3237fa3b2d3b17ba26096e9f308f1f893fbad1"
+    },
+    "pad_feature_meta": {
+      "path": "/Users/rick/Downloads/physres2_real_pad/artifacts/feature_cache_meta_v3.json",
+      "sha256": "0cb226720e12021067bfa3c6d868f3037b3b818ee017c22c31d6a9da511480a1"
+    },
+    "pad_features": {
+      "path": "/Users/rick/Downloads/physres2_real_pad/artifacts/features_v3.npz",
+      "sha256": "d8a44d9e65852639405fedd8daae378e2680a055525b65df388db47fa5882c6b"
+    },
+    "pad_manifest": {
+      "path": "/Users/rick/Downloads/physres2_real_pad/artifacts/manifest.csv",
+      "sha256": "f379ba85ff91631781ac02b01050c8b951e9b8332eab5f9742b6d9538cf2dfab"
+    },
+    "prnu_extractor": {
+      "path": "/Users/rick/Downloads/physres3_prnu_heat_transfer/video_continuity.py",
+      "sha256": "063640b38ef79b1bb50fe139886ac91863343927ddab1135b646576b858de05d"
+    },
+    "prnu_manifest": {
+      "path": "/Users/rick/Downloads/physres3_prnu_heat_transfer/artifacts/video_continuity/manifest.csv",
+      "sha256": "032a848273527afd03e89460ac42aac18c04e8a3889d750b0db69d76159e7502"
+    }
+  },
+  "limitations": [
+    "The data were inspected in prior PHYSRES analyses; all inference is exploratory.",
+    "Early-video enrollment and late-live probe share one video/session.",
+    "The 25 components use role-qualified metadata identities and model labels, not serial device IDs.",
+    "One selfie has EXIF device metadata inconsistent with the declared live phone; a 28-source sensitivity is exported.",
+    "Selfie and video streams can differ in scale, crop, stabilization, and camera branch.",
+    "Only one native video/session per capture device is available."
+  ],
+  "model_policy": {
+    "base": "median imputation + standardization + fixed L2 logistic C=0.1",
+    "fusion": "four inner held-fold predictions train a two-input L2 logistic stack; outer test labels are never used",
+    "metadata_as_predictor": false,
+    "outer_score_normalization": "outer-training weighted mean and SD only",
+    "training_weight": "each declared recorder component has equal total weight"
+  },
+  "pad_shuffle_details": {
+    "center_crop_fraction": 0.72,
+    "frame_grid": "128x128 aspect-preserving letterbox",
+    "max_abs_fresh_vs_cached_ordered_temporal": 0.0,
+    "n_frames_per_clip": 16,
+    "same_frames_verified": true,
+    "shuffle_replicates": 64
+  },
+  "seed": 20260824,
+  "shuffle_replicates": 64,
+  "uncertainty": {
+    "components": 25,
+    "paired_sign_test": "exact two-sided binomial sign test over source margins",
+    "replicates": 20000,
+    "unit": "declared recorder component"
+  }
+}

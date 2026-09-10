@@ -1,0 +1,3 @@
+probe,n_clips,control_metric,median_aligned_ncc,median_shifted_ncc,median_aligned_minus_shifted_ncc,fraction_aligned_above_shifted
+live,29,zero_lag_normalized_correlation,0.0099641193970631,0.0005990188454524974,0.009757644745039745,0.9310344827586207
+replay,29,zero_lag_normalized_correlation,-0.0008772244139330225,0.00025110629444757094,0.001276568393594974,0.5172413793103449

@@ -1,0 +1,287 @@
+{
+  "report_id": "PHYSRES6_R2_POWER_CONSISTENCY_DIAGNOSTIC",
+  "generated_utc": "2026-08-21T06:34:03.657432+00:00",
+  "decision": "BLOCK_FREEZE__AMEND_POWER_CLAUSE",
+  "protocol_path": "/Users/rick/Downloads/physres5_prnu_transfer_registration/ten_island_capture_protocol.md",
+  "protocol_sha256": "adede40fcfde454b35ef2f4e04013ed8e786c251f201db8b44c4e909793f6795",
+  "simulation_code_path": "/Users/rick/Downloads/physres6_ten_island_pad_prnu/power_simulation.py",
+  "simulation_code_sha256": "3d2d2f2b2c10d6dea1a094706b49f581154ce38eff54fde1ccbad9148cc62913",
+  "seed": 20260821,
+  "boundary_ceiling": {
+    "derivation": "If D-hat = 0.03 + epsilon and epsilon has a continuous distribution symmetric about zero, P(D-hat >= 0.03) = P(epsilon >= 0) = 0.5. The full promotion event is a subset of this event, so its probability cannot reach 0.8 under these planning assumptions.",
+    "simulations": {
+      "se_0.0025": {
+        "point_gate": {
+          "estimate": 0.5057,
+          "normal_95_low": 0.49590063682469115,
+          "normal_95_high": 0.515499363175309,
+          "normal_95_half_width": 0.009799363175308894
+        },
+        "mean_estimate": 0.030038259665601908
+      },
+      "se_0.005": {
+        "point_gate": {
+          "estimate": 0.5051,
+          "normal_95_low": 0.4953005098092605,
+          "normal_95_high": 0.5148994901907396,
+          "normal_95_half_width": 0.009799490190739515
+        },
+        "mean_estimate": 0.030071610028422367
+      },
+      "se_0.01": {
+        "point_gate": {
+          "estimate": 0.494,
+          "normal_95_low": 0.4842007056254034,
+          "normal_95_high": 0.5037992943745966,
+          "normal_95_half_width": 0.00979929437459657
+        },
+        "mean_estimate": 0.029826326997146428
+      },
+      "se_0.02": {
+        "point_gate": {
+          "estimate": 0.4957,
+          "normal_95_low": 0.48590036241070106,
+          "normal_95_high": 0.5054996375892988,
+          "normal_95_half_width": 0.009799637589298901
+        },
+        "mean_estimate": 0.029808044959730155
+      }
+    }
+  },
+  "score_level_screens": [
+    {
+      "status": "DESIGN_ONLY_SCREEN__NOT_FREEZE_ELIGIBLE",
+      "reason": "The R2 target/boundary inconsistency must be amended; the screening CI gate uses a delete-one-island t approximation rather than the final exact 20,000 bootstrap.",
+      "studies": 10000,
+      "islands": 10,
+      "takes_per_cell": 1,
+      "rows_per_study": 2400,
+      "assumptions": {
+        "planning_marginal_pad_auc": 0.8,
+        "planning_marginal_fusion_auc": 0.83,
+        "planning_marginal_delta_auc": 0.029999999999999916,
+        "latent_generator_auc_parameters": {
+          "pad": 0.8316,
+          "fusion": 0.8588,
+          "note": "Parameters are deterministically calibrated upward because the hierarchical nuisance variance lowers the marginal AUC."
+        },
+        "paired_score_residual_correlation": 0.9,
+        "attack_prevalence": 0.6666666666666666,
+        "random_effect_sd": {
+          "island_intercept": 0.18,
+          "subject_intercept": 0.1,
+          "capture_unit_intercept": 0.06,
+          "island_discrimination": 0.11
+        },
+        "condition_separation_effects": {
+          "LOW": -0.2,
+          "EIS_ON": -0.07,
+          "P2": 0.03,
+          "C02": -0.03,
+          "DP02": -0.05
+        },
+        "attrition_rate": 0.0,
+        "missing_score_rate": 0.0,
+        "note": "Zero attrition is optimistic and is used only to expose the logical ceiling."
+      },
+      "gate_power": {
+        "point": {
+          "estimate": 0.481,
+          "normal_95_low": 0.47120707815613744,
+          "normal_95_high": 0.49079292184386253,
+          "normal_95_half_width": 0.009792921843862535
+        },
+        "ci": {
+          "estimate": 0.9784,
+          "normal_95_low": 0.975550680377634,
+          "normal_95_high": 0.9812493196223661,
+          "normal_95_half_width": 0.00284931962236601
+        },
+        "bpcer": {
+          "estimate": 0.9989,
+          "normal_95_low": 0.9982502991716182,
+          "normal_95_high": 0.9995497008283818,
+          "normal_95_half_width": 0.0006497008283817993
+        },
+        "condition": {
+          "estimate": 1.0,
+          "normal_95_low": 1.0,
+          "normal_95_high": 1.0,
+          "normal_95_half_width": 0.0
+        },
+        "all": {
+          "estimate": 0.481,
+          "normal_95_low": 0.47120707815613744,
+          "normal_95_high": 0.49079292184386253,
+          "normal_95_half_width": 0.009792921843862535
+        }
+      },
+      "observed_distributions": {
+        "pad_auc": {
+          "mean": 0.8002478526562501,
+          "sd": 0.01142982561547944,
+          "p025": 0.7772643359375,
+          "p50": 0.800389453125,
+          "p975": 0.82221296875
+        },
+        "fusion_auc": {
+          "mean": 0.8299350345312502,
+          "sd": 0.010521580323982238,
+          "p025": 0.80870388671875,
+          "p50": 0.830051953125,
+          "p975": 0.8500647070312499
+        },
+        "delta_auc": {
+          "mean": 0.029687181875,
+          "sd": 0.0067965669536391386,
+          "p025": 0.016649570312500053,
+          "p50": 0.02969453124999999,
+          "p975": 0.04325162109374995
+        },
+        "approximate_ci_lower": {
+          "mean": 0.014912163353470205,
+          "sd": 0.007403074257462087,
+          "p025": 0.00044607708404552105,
+          "p50": 0.014985315930766258,
+          "p975": 0.02963358797465527
+        },
+        "bpcer_delta": {
+          "mean": -0.05844525000000001,
+          "sd": 0.023053666185445625,
+          "p025": -0.10375000000000001,
+          "p50": -0.05874999999999997,
+          "p975": -0.01375000000000004
+        },
+        "minimum_marginal_condition_delta": {
+          "mean": 0.02298291671875,
+          "sd": 0.0071099341124050966,
+          "p025": 0.00896867187499997,
+          "p50": 0.023024218749999992,
+          "p975": 0.03700656250000001
+        }
+      }
+    },
+    {
+      "status": "DESIGN_ONLY_SCREEN__NOT_FREEZE_ELIGIBLE",
+      "reason": "The R2 target/boundary inconsistency must be amended; the screening CI gate uses a delete-one-island t approximation rather than the final exact 20,000 bootstrap.",
+      "studies": 10000,
+      "islands": 10,
+      "takes_per_cell": 2,
+      "rows_per_study": 4800,
+      "assumptions": {
+        "planning_marginal_pad_auc": 0.8,
+        "planning_marginal_fusion_auc": 0.83,
+        "planning_marginal_delta_auc": 0.029999999999999916,
+        "latent_generator_auc_parameters": {
+          "pad": 0.8316,
+          "fusion": 0.8588,
+          "note": "Parameters are deterministically calibrated upward because the hierarchical nuisance variance lowers the marginal AUC."
+        },
+        "paired_score_residual_correlation": 0.9,
+        "attack_prevalence": 0.6666666666666666,
+        "random_effect_sd": {
+          "island_intercept": 0.18,
+          "subject_intercept": 0.1,
+          "capture_unit_intercept": 0.06,
+          "island_discrimination": 0.11
+        },
+        "condition_separation_effects": {
+          "LOW": -0.2,
+          "EIS_ON": -0.07,
+          "P2": 0.03,
+          "C02": -0.03,
+          "DP02": -0.05
+        },
+        "attrition_rate": 0.0,
+        "missing_score_rate": 0.0,
+        "note": "Zero attrition is optimistic and is used only to expose the logical ceiling."
+      },
+      "gate_power": {
+        "point": {
+          "estimate": 0.4738,
+          "normal_95_low": 0.46401346347221856,
+          "normal_95_high": 0.48358653652778144,
+          "normal_95_half_width": 0.00978653652778142
+        },
+        "ci": {
+          "estimate": 0.9936,
+          "normal_95_low": 0.9920370256539534,
+          "normal_95_high": 0.9951629743460467,
+          "normal_95_half_width": 0.0015629743460466603
+        },
+        "bpcer": {
+          "estimate": 0.9999,
+          "normal_95_low": 0.999704009800245,
+          "normal_95_high": 1.0,
+          "normal_95_half_width": 0.00019599019975497696
+        },
+        "condition": {
+          "estimate": 1.0,
+          "normal_95_low": 1.0,
+          "normal_95_high": 1.0,
+          "normal_95_half_width": 0.0
+        },
+        "all": {
+          "estimate": 0.4738,
+          "normal_95_low": 0.46401346347221856,
+          "normal_95_high": 0.48358653652778144,
+          "normal_95_half_width": 0.00978653652778142
+        }
+      },
+      "observed_distributions": {
+        "pad_auc": {
+          "mean": 0.8003660934375001,
+          "sd": 0.009550954216250346,
+          "p025": 0.781450546875,
+          "p50": 0.80049443359375,
+          "p975": 0.8187127392578125
+        },
+        "fusion_auc": {
+          "mean": 0.8299748025000001,
+          "sd": 0.008736560680560685,
+          "p025": 0.8122936083984375,
+          "p50": 0.8301818359375,
+          "p975": 0.846656728515625
+        },
+        "delta_auc": {
+          "mean": 0.0296087090625,
+          "sd": 0.0061168851004718755,
+          "p025": 0.017489438476562553,
+          "p50": 0.029621679687499958,
+          "p975": 0.04147323242187508
+        },
+        "approximate_ci_lower": {
+          "mean": 0.01666767409258412,
+          "sd": 0.006622896773817493,
+          "p025": 0.0034522271825513794,
+          "p50": 0.016706414038106483,
+          "p975": 0.029497638145717195
+        },
+        "bpcer_delta": {
+          "mean": -0.058490625,
+          "sd": 0.01838242282946628,
+          "p025": -0.09499999999999997,
+          "p50": -0.05874999999999997,
+          "p975": -0.02312499999999995
+        },
+        "minimum_marginal_condition_delta": {
+          "mean": 0.0246797956640625,
+          "sd": 0.00628319706511525,
+          "p025": 0.01216167968749994,
+          "p50": 0.02471992187500005,
+          "p975": 0.03703689453124992
+        }
+      }
+    }
+  ],
+  "required_amendment": {
+    "recommended": "Retain the observed promotion gates, but evaluate 80% design power at a planning alternative strictly greater than 0.03 (to be scientifically justified), then run a freeze-eligible simulation with the exact analysis and 20,000 island bootstrap.",
+    "alternative": "If 0.03 itself is the planning alternative, remove the observed delta>=0.03 gate and power the positive-CI decision; this changes the scientific decision rule."
+  },
+  "environment": {
+    "python": "3.14.0",
+    "platform": "macOS-26.1-arm64-arm-64bit-Mach-O",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3"
+  }
+}

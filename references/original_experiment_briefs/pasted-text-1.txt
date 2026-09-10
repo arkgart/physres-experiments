@@ -1,0 +1,1389 @@
+# PHYSRES-1: an open-source physical-residual minimax benchmark
+
+I would make this a **preregistered empirical projection experiment**, not another “PRNU detector gets (94%) AUC” study.
+
+The decisive output should be a finite-data analogue of your de Finetti witness proof:
+
+1. A single scalar physical-coherence statistic (T).
+2. A single interval (\mathcal W) on which real images beat the best primitive spoof.
+3. The same primitive spoof uniquely maximizes (Q_\theta(\mathcal W)).
+4. Therefore arbitrary mixtures of the tested spoof mechanisms cannot materially improve on that one primitive.
+
+That is exactly the architecture of your one-coin argument: the sign set is one interval, its probability is maximized by one primitive model, and averaging primitives cannot improve the adversary’s expectation.  
+
+The authenticity paper supplies the physical hypothesis—sensor-specific microstructure surviving outside the digital subspace—but currently treats that part as stylized.  PHYSRES-1 would turn it into a sharply falsifiable statement for a declared adversary family.
+
+---
+
+## 1. The exact empirical proposition
+
+Fix a target camera (d). Let
+
+[
+R_d
+]
+
+be the distribution of a private target-fingerprint score (T_d(I)) on genuine images from camera (d).
+
+Let
+
+[
+Q_{d,\theta}
+]
+
+be the score distribution obtained by taking an image from a different physical camera, suppressing its native fingerprint, and digitally injecting an estimate of camera (d)’s fingerprint. The parameter (\theta) specifies fingerprint strength, attacker reference budget, removal method, encoding, and gain controller.
+
+For a finite preregistered library
+
+[
+\Theta={\theta_1,\ldots,\theta_m},
+]
+
+the randomized adversary is allowed any mixture
+
+[
+Q_{d,w}=\sum_{j=1}^{m}w_jQ_{d,\theta_j},
+\qquad
+w_j\ge 0,\quad \sum_jw_j=1.
+]
+
+The experiment should test
+
+[
+\boxed{
+\inf_{w\in\Delta_m}
+TV(R_d,Q_{d,w})
+\approx
+\min_{\theta\in\Theta}
+TV(R_d,Q_{d,\theta}).
+}
+]
+
+### The empirical certificate
+
+Discretize (T) into preregistered ordered bins. On calibration data, select a candidate primitive (\theta_*) and a consecutive bin interval (\mathcal W). On sealed test data define
+
+[
+d_*:=TV(R,Q_{\theta_*}),
+]
+
+[
+\epsilon_{\mathrm{int}}
+:=
+d_*-
+\left{
+R(\mathcal W)-Q_{\theta_*}(\mathcal W)
+\right},
+]
+
+and
+
+[
+\epsilon_B
+:=
+\max_{\theta\in\Theta}Q_\theta(\mathcal W)
+------------------------------------------
+
+Q_{\theta_*}(\mathcal W).
+]
+
+Then, **for every mixture (w)**,
+
+[
+\begin{aligned}
+TV(R,Q_w)
+&\ge R(\mathcal W)-Q_w(\mathcal W)\
+&\ge R(\mathcal W)-\max_\theta Q_\theta(\mathcal W)\
+&=d_*-\epsilon_{\mathrm{int}}-\epsilon_B.
+\end{aligned}
+]
+
+Since (Q_{\theta_*}) itself is available to the adversary,
+
+[
+\boxed{
+0
+\le
+d_*-\inf_wTV(R,Q_w)
+\le
+\epsilon_{\mathrm{int}}+\epsilon_B.
+}
+\tag{PHYSRES certificate}
+]
+
+This is the experimental result to headline. It is much stronger than testing whether one mixture optimizer happens to select a vertex.
+
+### Recommended confirmatory threshold
+
+Preregister
+
+[
+U_{0.95}
+\left(
+\epsilon_{\mathrm{int}}+\epsilon_B
+\right)
+\le 0.01,
+]
+
+where (U_{0.95}) is a hierarchical-bootstrap upper confidence bound.
+
+That would certify that convex randomization can improve the best primitive by **at most one percentage point of score-space TV**. Under equal priors, that corresponds to at most (0.5) percentage points of classification accuracy.
+
+The (0.01) is a practical equivalence margin, not a mathematical constant.
+
+---
+
+# 2. Exact image sources
+
+## Primary confirmatory dataset: UNISA2020 / CHIDataset
+
+Use the official repository:
+
+**`DIFLabUnisa/CHIDataset`**
+
+This is nearly ideal because it contains 4,647 JPEG images from **20 distinct Nikon D90 cameras**, all using the same resolution and camera model. Of these, 2,592 show a controlled ISO 15739 chart, while the remaining images contain generic natural scenes; the paper states that the images were not post-processed. ([Springer][1])
+
+The repository contains devices `IC_190` through `IC_209`; each device directory has separate `iso/` and `imgs/` folders. ([GitHub][2]) The repository manifest reports 129–130 enrollment/ISO images and 80–122 natural/training images per device, all at (2848\times4288). ([GitHub][3])
+
+This should be the **sole primary confirmatory dataset** because it simultaneously gives:
+
+* twenty physical sensors;
+* identical camera model and firmware family;
+* identical raster dimensions;
+* repeated controlled content;
+* enough images to estimate independent attacker and verifier fingerprints.
+
+The ISO-chart arm should be primary. The natural-image arm should be a within-dataset confirmation.
+
+### Deterministic CHI split
+
+For every file (f), calculate
+
+[
+h(f)=\operatorname{SHA256}
+\bigl(
+\texttt{"PHYSRES1-v1|"}\parallel
+\text{relative path}(f)
+\bigr),
+]
+
+sort files lexicographically by (h(f)), and assign roles once. Publish the resulting immutable manifest before evaluating the test split.
+
+For each camera:
+
+| Role               |  `iso/` | `imgs/` |
+| ------------------ | ------: | ------: |
+| `VERIFIER_PRIVATE` |      32 |       0 |
+| `ATTACKER_PUBLIC`  |      32 |      16 |
+| `REAL_PILOT`       |       8 |       8 |
+| `REAL_CAL`         |      16 |       8 |
+| `REAL_TEST`        |      24 |      16 |
+| `HOST_PILOT`       |       4 |       8 |
+| `HOST_CAL`         |       4 |       8 |
+| `HOST_TEST`        |       8 |      16 |
+| **Total used**     | **128** |  **80** |
+
+When camera (d) is the claimed source:
+
+* genuine images come from camera (d)’s `REAL_*` split;
+* host images come from `HOST_*` splits belonging to cameras (e\ne d);
+* the verifier fingerprint uses only (d)’s `VERIFIER_PRIVATE`;
+* the attacker fingerprint uses only (d)’s `ATTACKER_PUBLIC`.
+
+Every camera acts as both target and donor, but no physical image ever changes roles.
+
+For the ISO arm, use every target–donor pair because the scene is already controlled. For the natural arm, pair target and host images using nearest-neighbor matching based only on attacker-visible low-frequency and semantic features.
+
+---
+
+## Modern smartphone replication: Daxing
+
+Use the official repository:
+
+**`xyhcn/Daxing`**
+
+Daxing contains 43,400 images and 1,400 videos from 90 smartphones covering 22 models and five brands. The official description says the images were copied directly from the devices without post-processing. It provides eight scenes—sky, grass, stone, trees, staircase, printer, lobby wall, and classroom white wall—captured at three orientations. Each phone has at least 102 sky images and at least 50 images from each other scene. ([GitHub][4])
+
+Include every camera-model group having at least five complete physical devices. Never compare different models in the confirmatory analysis.
+
+Per device:
+
+* `VERIFIER_PRIVATE`: 30 sky, 10 lobby-wall, 10 white-wall images.
+* `ATTACKER_PUBLIC`: 50 sky, 25 lobby-wall, 25 white-wall images.
+* For each of the five non-flat scenes:
+
+  * 4 `REAL_PILOT`
+  * 6 `REAL_CAL`
+  * 12 `REAL_TEST`
+  * 4 `HOST_PILOT`
+  * 6 `HOST_CAL`
+  * 16 `HOST_TEST`
+
+Balance the three orientations within each role. This consumes 48 of the minimum 50 images per non-flat scene, leaving two deterministic reserves.
+
+Daxing should replicate the direction and approximate geometry found on CHI, but it should not be pooled with CHI for the primary (p)-value or equivalence certificate.
+
+---
+
+## Social-media robustness: VISION and FODB
+
+Use these only after the native-image result is frozen.
+
+**VISION** contains 34,427 images and 1,914 videos from 35 portable devices across 11 brands, including native and Facebook/WhatsApp versions. It includes 11,732 native images, with 7,565 source images passed through the social platforms to generate the expanded image collection. The authors explicitly use it for sensor-pattern-noise evaluation under recompression. ([Springer][5])
+
+**The Forchheim Image Database**, from FAU, contains more than 23,000 images of 143 scenes from 27 smartphone cameras. Each image is available as an original and through five social-network pipelines; the database was constructed specifically to separate scene content from forensic traces while testing realistic recompression. ([Informatik 1][6])
+
+For both datasets, all descendants of one source image must remain in the same pilot/calibration/test partition. Otherwise the study leaks scene identity across splits.
+
+The robustness questions are:
+
+[
+\epsilon_{\mathrm{certificate}}(q)
+\quad\text{and}\quad
+\frac{\sigma_{\mathrm{spoof}}(q)}
+{\sigma_{\mathrm{real}}(q)}
+]
+
+as functions of platform or compression pipeline (q).
+
+---
+
+## Raw and flat-field positive control: RAISE
+
+The official RAISE site provides 8,156 high-resolution, camera-native RAW images from three cameras. It also provides Nikon D7000 flat-field images described as particularly suitable for PRNU extraction. ([Loki][7])
+
+Use RAISE for:
+
+* validating that the extraction pipeline recovers a stable sensor fingerprint;
+* comparing RAW-derived and JPEG-derived fingerprints;
+* confirming that the score responds monotonically to planted fingerprint strength;
+* validating crop and color-channel choices.
+
+It is not the primary minimax dataset because it has only three source devices.
+
+---
+
+## Optional synthetic-host stress arm
+
+The official **`qbammey/synthbuster`** repository points to a Zenodo synthetic-image test dataset and uses RAISE-1k as its real-image comparison set. ([GitHub][8])
+
+Use those synthetic images only as an additional host population:
+
+1. Match synthetic hosts to CHI or Daxing natural images using content embeddings and low-frequency statistics.
+2. Add the target fingerprint.
+3. Apply the same common encoder.
+4. Run the complete digital-leakage audit.
+
+Do **not** present this as strong-adversary evidence unless the digital audit passes. Diffusion artifacts or unmatched camera processing could otherwise make the experiment trivially easy for reasons unrelated to the physical residual.
+
+---
+
+# 3. The spoof family
+
+For target device (d), estimate:
+
+[
+K_d^V
+=====
+
+\text{fingerprint from private verifier images},
+]
+
+and, independently,
+
+[
+\widehat K_{d,M}^A
+==================
+
+\text{attacker fingerprint from (M) public images}.
+]
+
+Use nested attacker budgets
+
+[
+M\in{4,8,16,32}.
+]
+
+For a host image (J) from another physical camera of the same model, define the primitive attack
+
+[
+\boxed{
+J_\theta
+========
+
+\mathcal E_q
+\left[
+\operatorname{clip}
+\left{
+A_\lambda(J)
++
+\alpha(J),
+A_\lambda(J)\odot
+\widehat K_{d,M}^{A}
+\right}
+\right].
+}
+\tag{1}
+]
+
+Here:
+
+* (A_\lambda) suppresses the donor-camera fingerprint;
+* (\alpha(J)) is a global or content-adaptive fingerprint gain;
+* (\mathcal E_q) is the common output encoding;
+* (\theta=(M,\lambda,q,\alpha\text{-controller})).
+
+The open-source fingerprint-copy implementation literally applies
+
+[
+I_{\mathrm{forge}}
+==================
+
+I+\alpha,I\odot K
+]
+
+with clipping to the image range. It also supplies PSNR-targeted gain selection, PCE, and the Triangle Test. ([GitHub][9])
+
+## Core one-parameter theorem arm
+
+To mirror the location-family theorem as closely as possible:
+
+* Dataset: CHI ISO chart.
+* Attacker budget: (M=32).
+* Donor: another Nikon D90.
+* Crop and encoder: fixed.
+* Fingerprint-removal pipeline: fixed before calibration.
+* Variable: one global gain (\alpha).
+* Gain grid: 41 preregistered values.
+
+Use a nine-point pilot scan to find an interval of gains that:
+
+1. crosses the real score mean;
+2. includes scores on both sides of the prospective witness maximum;
+3. satisfies the visual-quality criteria.
+
+Then fix 41 equally spaced values over that interval. Add a hidden 201-point audit grid, generated by a fixed random seed, to detect any missed secondary peak.
+
+The confirmatory family is the finite 41-point grid. The 201-point result supports—but does not mathematically prove—a continuous-(\alpha) interpretation.
+
+## Broader adversarial-closure arm
+
+Evaluate:
+
+[
+M\in{4,8,16,32},
+]
+
+[
+A_\lambda
+\in
+{
+\text{none},
+\text{non-local means},
+\text{BM3D},
+\text{DIPPAS}
+},
+]
+
+[
+q
+\in
+{
+\text{lossless PNG},
+95,90,80
+},
+]
+
+and these gain controllers:
+
+1. **Global gain:** one (\alpha) for every image.
+2. **PSNR controller:** target (58,56,54,52,) or (50) dB.
+3. **Surrogate-score controller:** choose (\alpha(J)) to match the target mean under the attacker’s own fingerprint estimate.
+4. **Content-adaptive controller:** ridge regression from luminance, local variance, saturation, and texture to (\alpha(J)).
+5. **Tilewise controller:** a small number of luminance-conditioned regional gains.
+
+The attacker controllers may use `ATTACKER_PUBLIC` and `HOST_PILOT`, but never (K_d^V), verifier calibration scores, witness endpoints, or test data.
+
+OpenCV provides an official non-local-means implementation. The official BM3D project provides Python software, although its current software terms restrict use to non-profit education and research. DIPPAS is source-available research code implementing a three-stage deep-image-prior PRNU anonymization procedure; because its repository does not prominently state a permissive license, it should remain optional. ([OpenCV Documentation][10])
+
+The all-permissive core should therefore depend only on:
+
+* no removal;
+* OpenCV non-local means;
+* the MIT-licensed PRNU and copy-attack repositories.
+
+---
+
+# 4. Boundary controls that must be included
+
+These are crucial. A persuasive paper should expose the theorem’s failure boundary rather than quietly choose an attacker that loses.
+
+## Exact-fingerprint oracle
+
+Give the attacker the private verifier fingerprint:
+
+[
+\widehat K^A=K_d^V.
+]
+
+Repeat the (\alpha) experiment.
+
+If the variance floor substantially collapses, the honest conclusion is:
+
+> The demonstrated residual comes from finite-reference uncertainty and host–sensor interactions, not from permanent unlearnability of a fixed PRNU pattern.
+
+That is still a meaningful minimax result, but it is narrower than an absolute physical impossibility theorem.
+
+## Score-query oracle
+
+Allow the attacker repeated queries to (T_d(J_\theta)), and optimize (\alpha(J)) separately for every host image.
+
+This deliberately violates the primary no-query threat model. It asks whether access to the verifier itself destroys underdispersion.
+
+## Reference-budget curve
+
+Plot all main quantities against
+
+[
+M=4,8,16,32,
+]
+
+and, wherever the dataset allows, (M=48,64).
+
+The informative object is not merely whether an effect exists at (M=32), but whether
+
+[
+\sigma_{\mathrm{spoof}}^2(M)-\sigma_{\mathrm{real}}^2
+]
+
+appears to approach a positive floor or decay toward zero.
+
+## Wrong-target and permutation controls
+
+* Inject camera (d')’s fingerprint while verifying against (d).
+* Randomly permute target-device identities.
+* Replace (K_d^V) with a phase-randomized fingerprint having the same spectrum.
+* Reverse the sign of the injected fingerprint.
+
+None should reproduce the primary witness geometry.
+
+---
+
+# 5. Preprocessing contract
+
+PRNU experiments are unusually vulnerable to accidental geometric and file-format differences, so the preprocessing contract should be frozen before looking at confirmatory results.
+
+## Sensor-coordinate handling
+
+* Read the decoded raster without EXIF auto-rotation.
+* Never resize in the primary experiment.
+* Use a centered crop in the original sensor coordinate system.
+* CHI primary crop: (2048\times2048).
+* Sensitivities: (1024\times1024) and (512\times512).
+* Daxing: largest centered square common to every device within a model, capped at (2048\times2048).
+
+The UNISA authors specifically note that resizing alters or discards the relevant pattern geometry and use cropping instead. ([Springer][1])
+
+## Common output representation
+
+After cropping:
+
+1. Strip metadata.
+2. Convert real and spoof images through the same writer.
+3. Use lossless PNG for the core arm.
+4. Separately encode both real and spoof arms at JPEG qualities 95, 90, and 80 for robustness.
+
+ExifTool is suitable for reading, rewriting, and auditing metadata. ([ExifTool][11])
+
+## Visual-quality gate
+
+For every spoof, require:
+
+[
+PSNR(J,J_\theta)\ge 50\text{ dB},
+]
+
+[
+SSIM(J,J_\theta)\ge0.995,
+]
+
+[
+\text{clipped-pixel fraction}\le0.001.
+]
+
+For JPEG arms, compare the forged file against the identically encoded unattacked host, so ordinary encoder loss is not charged to the attack.
+
+These are preregistered engineering margins, not universal perceptual standards. `scikit-image` supplies standardized PSNR and SSIM implementations. ([Scikit-image][12])
+
+---
+
+# 6. The primary physical-coherence score
+
+Do not make PCE the sole primary score. PCE is excellent for attribution, but its normalization and maximization make the location-family interpretation less transparent.
+
+Let
+
+[
+W(I)=I-F(I)
+]
+
+be the standard noise residual from the PRNU extraction denoiser. Define a signed matched-filter amplitude
+
+[
+\boxed{
+T_d(I)
+======
+
+\frac{
+\left\langle
+W(I),,
+I\odot K_d^V
+\right\rangle_{\omega}
+}{
+\left|
+I\odot K_d^V
+\right|_{\omega}^{2}
++\varepsilon
+}.
+}
+\tag{2}
+]
+
+The weight (\omega):
+
+* excludes saturated and near-black pixels;
+* excludes the highest-texture quintile;
+* is fixed using pilot data only.
+
+Under the copy attack,
+
+[
+J_\alpha=J+\alpha J\odot\widehat K_d^A,
+]
+
+so (T_d(J_\alpha)) should move approximately linearly with (\alpha). The attacker can therefore match its center, while mismatch between (\widehat K_d^A) and (K_d^V), donor fingerprint remnants, quantization, clipping, and content interactions contribute score dispersion.
+
+That is the empirical analogue of
+
+[
+T_{\mathrm{real}}\sim \text{narrow location law},
+\qquad
+T_{\mathrm{spoof},\alpha}\sim
+\text{wider location law centered by }\alpha.
+]
+
+### Secondary scores
+
+Report:
+
+* PCE against (K_d^V);
+* signed (\sqrt{\mathrm{PCE}});
+* Triangle-Test statistic;
+* split-half fingerprint score;
+* patchwise amplitude dispersion.
+
+For (B) image blocks, define
+
+[
+C_d(I)
+======
+
+\operatorname{MAD}*{b}
+\left(
+T*{d,b}(I)-T_d(I)
+\right).
+]
+
+This measures whether the injected fingerprint is globally mean-matched but spatially incoherent.
+
+The official `polimi-ispl/prnu-python` repository provides PRNU extraction, aligned multiple-image extraction, correlation, and PCE routines under an MIT license. Its upstream test is:
+
+```bash
+cd test
+python -m unittest test_prnu.TestPrnu
+```
+
+([GitHub][13])
+
+The copy-attack repository’s upstream test is:
+
+```bash
+python test
+```
+
+run from the repository root. ([GitHub][9])
+
+---
+
+# 7. Digital-marginal saturation gate
+
+No finite image experiment can establish exact equality of the full pixel law
+
+[
+P_{\mathrm{real}}^{Z,I}
+=======================
+
+P_{\mathrm{spoof}}^{Z,I}.
+]
+
+The experiment can only show that declared attacker-visible nuisance representations are closely matched. This limitation should be explicit.
+
+Before examining (T_d), train real-versus-spoof classifiers using **everything except the private PRNU score and closely related high-pass fingerprint features**.
+
+Feature families:
+
+* file size, headers, metadata, encoding parameters;
+* (32\times32) low-pass RGB raster;
+* RGB and luminance histograms;
+* low-frequency DCT coefficients;
+* JPEG quantization tables;
+* mean luminance, saturation, local contrast, edge density;
+* exposure and ISO where retained in the source manifest;
+* OpenCLIP semantic embeddings;
+* a small CNN trained on aggressively downsampled or PRNU-suppressed images.
+
+OpenCLIP provides an open-source CLIP implementation for the semantic matching and audit features. ([GitHub][14])
+
+Use grouped cross-validation where:
+
+* all derivatives of one source host stay together;
+* physical devices are grouped;
+* social-media descendants stay with the native source;
+* no (\alpha)-variants cross folds.
+
+### Gate
+
+For the core ISO-chart arm, require
+
+[
+U_{0.95}(\mathrm{AUC})\le0.55
+]
+
+for every preregistered leakage classifier.
+
+Also run multivariate energy/MMD tests, but treat classifier AUC as the primary operational audit. The `hyppo` package provides multivariate independence and (k)-sample testing implementations. ([Hyppo][15])
+
+Add a leakage canary:
+
+* deliberately restore original EXIF/device fields or use a different encoder for spoofs;
+* verify that the audit immediately detects the cue.
+
+If the real audit fails, repair the matching or label the result as a conventional detector experiment—not a strong-digital-adversary experiment.
+
+---
+
+# 8. Calibration and sealed-test protocol
+
+## Pilot stage
+
+Use only `*_PILOT` and attacker-public data to:
+
+* choose crop size and weight mask;
+* tune fingerprint-removal parameters;
+* define the (\alpha) interval;
+* choose nuisance features;
+* determine the score binning;
+* select visual-quality thresholds if the preregistered values prove infeasible.
+
+No test score may be computed during this stage.
+
+## Calibration stage
+
+Using `REAL_CAL` and `HOST_CAL`:
+
+1. Estimate per-device real center and scale.
+
+2. Generate every primitive spoof.
+
+3. Select (\theta_*) minimizing calibration binned TV.
+
+4. Select the consecutive interval
+
+   [
+   \mathcal W_*
+   ============
+
+   \arg\max_{\mathcal W\text{ consecutive}}
+   \left{
+   R_{\mathrm{cal}}(\mathcal W)
+   ----------------------------
+
+   Q_{\theta_*}^{\mathrm{cal}}(\mathcal W)
+   \right}.
+   ]
+
+5. Freeze (\theta_*), (\mathcal W_*), all bins, all controllers, and all analysis code.
+
+6. Commit the Git hash and hashes of all configuration files.
+
+Use 51 ordered bins determined from the pooled pilot real-score quantiles. Add explicit underflow and overflow bins. Repeat with 31 and 81 bins only as sensitivity analyses.
+
+## Test stage
+
+Run the frozen pipeline once on `REAL_TEST` and `HOST_TEST`.
+
+The test stage produces:
+
+* (d_*);
+* (\epsilon_{\mathrm{int}});
+* (\epsilon_B);
+* the combined projection certificate;
+* the best convex mixture under a separately fitted LP;
+* device-level and pooled results;
+* all prespecified negative controls.
+
+---
+
+# 9. Confirmatory scientific tests
+
+## Test 1: mean matching and physical underdispersion
+
+Among primitive spoofs close to the real center, require
+
+[
+\left|
+E_{Q_{\theta_*}}T-E_RT
+\right|
+\le0.1,s_R.
+]
+
+Use two one-sided equivalence tests or a paired bootstrap for this condition.
+
+Define robust scale
+
+[
+s(P)=1.4826,\operatorname{MAD}_P(T)
+]
+
+and
+
+[
+\rho
+====
+
+\frac{s(Q_{\theta_*})}{s(R)}.
+]
+
+The underdispersion success condition is:
+
+[
+L_{0.95}(\rho)>1.10,
+]
+
+with at least (75%) of target devices satisfying (\rho_d>1).
+
+This is the empirical physical premise:
+
+[
+\boxed{
+\text{the attacker can match location but not conditional concentration}.
+}
+]
+
+## Test 2: one-interval likelihood witness
+
+On test data compute
+
+[
+D_{\mathrm{TV}}
+===============
+
+\frac12
+\sum_b
+|R_b-Q_{\theta_*,b}|,
+]
+
+and
+
+[
+D_{\mathrm{int}}
+================
+
+R(\mathcal W_*)-Q_{\theta_*}(\mathcal W_*).
+]
+
+Require
+
+[
+U_{0.95}
+\left(
+D_{\mathrm{TV}}-D_{\mathrm{int}}
+\right)
+\le0.01.
+]
+
+Also display the signed bin differences
+
+[
+R_b-Q_{\theta_*,b}.
+]
+
+The visual signature should be one positive run inside (\mathcal W_*), with negative differences outside. Ties at the endpoints are retained rather than discarded, paralleling the tie-safe treatment in your TV proof. 
+
+## Test 3: condition (B)
+
+Define
+
+[
+B(\theta)
+=========
+
+Q_\theta(\mathcal W_*).
+]
+
+The test is
+
+[
+Q_\theta(\mathcal W_*)
+\le
+Q_{\theta_*}(\mathcal W_*)
+\qquad
+\forall\theta\in\Theta.
+]
+
+Use the paired nature of the design: every base host is transformed under every (\theta). Construct a max-statistic simultaneous confidence band over the full primitive library.
+
+Recommended success margin:
+
+[
+L_{0.95}
+\left[
+B(\theta_*)-
+\max_{\theta\notin\mathcal N_*}B(\theta)
+\right]
+
+> 0.005,
+> ]
+
+where (\mathcal N_*) is the preregistered grid-equivalence neighborhood corresponding to a mean-score displacement no larger than (0.1s_R).
+
+For the core (\alpha) family, additionally fit a two-sided umbrella regression:
+
+* nondecreasing before (\alpha_*);
+* nonincreasing after (\alpha_*).
+
+The finite differences of (B(\alpha)) should change sign exactly once. `scikit-learn` supplies the isotonic-regression primitive needed for the two fitted sides. ([Scikit-learn][16])
+
+## Test 4: convex-mixture improvement
+
+Let (P) be the matrix whose columns are primitive binned pmfs. Solve
+
+[
+\begin{aligned}
+\min_{w,t}\quad&
+\frac12\sum_b t_b\
+\text{subject to}\quad&
+-t_b
+\le
+R_b-(Pw)_b
+\le
+t_b,\
+&w\ge0,\qquad \mathbf 1^\top w=1.
+\end{aligned}
+\tag{3}
+]
+
+Fit (w_*) on calibration data and evaluate it unchanged on test data.
+
+Define
+
+[
+\Delta_{\mathrm{mix}}
+=====================
+
+## TV(R_{\mathrm{test}},Q_{\theta_*}^{\mathrm{test}})
+
+TV(R_{\mathrm{test}},Q_{w_*}^{\mathrm{test}}).
+]
+
+Require
+
+[
+U_{0.95}(\Delta_{\mathrm{mix}})<0.005.
+]
+
+Use CVXPY as the primary model and SciPy/HiGHS as an independent solver check. CVXPY is an open-source Python modeling language for convex optimization, and SciPy exposes the HiGHS linear-programming solvers. ([CVXPY][17])
+
+The LP is not theorem-critical. Once (\epsilon_{\mathrm{int}}) and (\epsilon_B) are small, the projection certificate already bounds every mixture. The LP is there to look aggressively for a violation.
+
+## Test 5: location-family diagnostics
+
+These are supportive, not gatekeeping:
+
+* (E[T\mid\alpha]) approximately affine in (\alpha);
+* (\operatorname{Var}(T\mid\alpha)) approximately flat near the optimum;
+* recentered spoof-score distributions approximately invariant across (\alpha);
+* one concave quadratic approximately fits the real-versus-best-spoof log-density ratio;
+* interval endpoints approximately symmetric around the matched center.
+
+Use energy-distance or MMD tests on the recentered distributions. Gaussian normality itself is not required.
+
+---
+
+# 10. Natural-image nuisance adjustment
+
+The ISO chart requires almost no content correction. Natural images do.
+
+Let (X(I)) contain only attacker-visible features:
+
+* OpenCLIP embedding;
+* luminance histogram;
+* saturation;
+* low-frequency DCT components;
+* texture statistics;
+* orientation;
+* JPEG arm.
+
+Estimate, using pilot and calibration data only,
+
+[
+\widehat m_d(X)
+\approx
+E[T_d(I)\mid X,\text{real}],
+]
+
+and optionally
+
+[
+\widehat s_d(X)
+\approx
+\operatorname{scale}[T_d(I)\mid X,\text{real}].
+]
+
+Then analyze
+
+[
+Z_d(I)
+======
+
+\frac{
+T_d(I)-\widehat m_d(X(I))
+}{
+\widehat s_d(X(I))
+}.
+]
+
+Use cross-fitting so no image is residualized by a model trained on itself.
+
+Run the primary theorem on (T) for the controlled chart arm and on (Z) for the natural-image arm. Showing the same geometry after nuisance conditioning is substantially more persuasive than pooling heterogeneous scenes and hoping averaging removes content.
+
+---
+
+# 11. Inferential unit and uncertainty
+
+The inferential unit must be the **physical target device**, not the crop, patch, forged derivative, or individual (\alpha)-variant.
+
+Use a hierarchical paired bootstrap:
+
+1. Resample target devices.
+2. Within target, resample donor devices.
+3. Within donor, resample base host image IDs.
+4. Carry every attack variant of a base host together.
+5. Resample genuine source images independently within target.
+6. Recalculate the complete certificate.
+
+Use 10,000 bootstrap replicates.
+
+Report:
+
+* pooled device-equal-weight result;
+* median and range across devices;
+* number of devices with the predicted sign;
+* leave-one-device-out estimates;
+* device-level sign test;
+* mixed-effects sensitivity analysis.
+
+A supplementary mixed-effects model can include random intercepts for target device, donor device, and base image. `statsmodels.MixedLM` supports fixed effects and grouped random-effect structures. ([Statsmodels][18])
+
+Use the following gatekeeping order:
+
+1. Digital-leakage gate.
+2. Mean-match equivalence.
+3. Underdispersion.
+4. One-interval witness.
+5. Condition (B).
+6. Projection certificate.
+7. Convex-mixture LP.
+
+If an earlier gate fails, later results remain descriptive.
+
+---
+
+# 12. Exact open-source software stack
+
+| Function                              | Repository/package                |
+| ------------------------------------- | --------------------------------- |
+| Dataset                               | `DIFLabUnisa/CHIDataset`          |
+| Smartphone replication                | `xyhcn/Daxing`                    |
+| PRNU extraction                       | `polimi-ispl/prnu-python`         |
+| Copy attack, PCE, Triangle Test       | `frassom/prnu-copy-attack`        |
+| Basic fingerprint suppression         | OpenCV non-local means            |
+| Strong research suppression           | BM3D Python                       |
+| Optional learned suppression          | `polimi-ispl/dip_prnu_anonymizer` |
+| Metadata audit/removal                | ExifTool                          |
+| PSNR and SSIM                         | `scikit-image`                    |
+| Content embeddings                    | `mlfoundations/open_clip`         |
+| Leakage classifiers and isotonic fits | `scikit-learn`                    |
+| Convex-mixture LP                     | CVXPY                             |
+| Independent LP check                  | SciPy/HiGHS                       |
+| Mixed effects                         | `statsmodels`                     |
+| MMD/energy tests                      | `hyppo`                           |
+| Workflow                              | Snakemake                         |
+| Unit tests                            | pytest                            |
+| Property tests                        | Hypothesis                        |
+
+Snakemake is explicitly designed for reproducible, scalable data workflows, while pytest and Hypothesis supply ordinary and property-based Python testing. ([Snakemake][19])
+
+Suggested clone commands:
+
+```bash
+gh repo clone DIFLabUnisa/CHIDataset data/CHI
+gh repo clone polimi-ispl/prnu-python vendor/prnu-python
+gh repo clone frassom/prnu-copy-attack vendor/prnu-copy-attack
+gh repo clone xyhcn/Daxing metadata/Daxing
+```
+
+The actual Daxing image download is referenced from its official repository rather than stored directly in the Git tree. ([GitHub][4])
+
+---
+
+# 13. Repository structure
+
+```text
+physres-1/
+├── README.md
+├── CITATION.cff
+├── LICENSE
+├── pyproject.toml
+├── uv.lock
+├── config/
+│   ├── datasets.yaml
+│   ├── experiment.yaml
+│   ├── attack_library.yaml
+│   ├── score_bins.yaml
+│   └── preregistration.md
+├── workflow/
+│   └── Snakefile
+├── manifests/
+│   ├── raw_sha256.parquet
+│   ├── split_manifest.parquet
+│   ├── social_variant_groups.parquet
+│   └── excluded_files.parquet
+├── src/physres/
+│   ├── ingest.py
+│   ├── normalize.py
+│   ├── fingerprints.py
+│   ├── attacks.py
+│   ├── score.py
+│   ├── quality.py
+│   ├── leakage_audit.py
+│   ├── nuisance.py
+│   ├── witness.py
+│   ├── condition_b.py
+│   ├── mixture_tv.py
+│   ├── bootstrap.py
+│   └── certificate.py
+├── tests/
+│   ├── test_manifest_disjointness.py
+│   ├── test_sensor_coordinates.py
+│   ├── test_crop_no_resize.py
+│   ├── test_metadata_normalization.py
+│   ├── test_attack_formula.py
+│   ├── test_psnr_controller.py
+│   ├── test_fingerprint_fixture.py
+│   ├── test_score_monotonicity.py
+│   ├── test_interval_witness.py
+│   ├── test_condition_b_fixture.py
+│   ├── test_mixture_lp.py
+│   ├── test_cluster_bootstrap.py
+│   ├── test_leakage_canary.py
+│   └── test_determinism.py
+├── certificates/
+│   ├── score_counts.parquet
+│   ├── physres_certificate.json
+│   ├── mixture_solution.json
+│   └── verify_certificate.py
+└── reports/
+    ├── figures/
+    ├── tables/
+    └── report.html
+```
+
+---
+
+# 14. Required software tests
+
+## Data-integrity tests
+
+* No file hash appears in more than one role.
+* No crop or social-media descendant crosses splits.
+* Target, attacker-reference, and host files are disjoint.
+* Every target–host pair uses different physical devices.
+* Every primary pair uses the same camera model.
+* Image dimensions and sensor orientation match the manifest.
+* No resize is ever invoked in the primary pipeline.
+
+## Attack tests
+
+* (\alpha=0) returns a pixel-identical normalized host.
+
+* The implementation agrees pixel-for-pixel with
+
+  [
+  \operatorname{clip}(I+\alpha I\odot K).
+  ]
+
+* PSNR-targeted attacks hit the requested value within (0.1) dB.
+
+* PSNR decreases monotonically as gain increases.
+
+* Clipping and quality gates are checked after the final encoding.
+
+* Fixed seeds reproduce identical forged-image and score hashes.
+
+## Score tests
+
+* Fingerprints are finite, centered, and shape-compatible.
+* Split-half private fingerprints agree substantially more than wrong-camera fingerprints.
+* A planted synthetic fingerprint makes (T) increase with (\alpha).
+* Wrong-target and phase-randomized fingerprints do not reproduce that response.
+* PCE and matched-filter calculations agree with stored fixtures.
+
+## Theorem-logic tests
+
+Simulate
+
+[
+R=N(0,1),\qquad Q_a=N(a,1.5^2).
+]
+
+The test suite must recover:
+
+* a central consecutive interval;
+* a unique maximizing (a);
+* small (\epsilon_{\mathrm{int}});
+* small (\epsilon_B);
+* a convex-mixture optimum at the correct vertex.
+
+Also test deliberately bimodal spoofs where mixtures genuinely help. The software must reject condition (B), not force a single-overlay conclusion.
+
+## Certificate tests
+
+Given integer bin counts, `verify_certificate.py` should use exact rational arithmetic to verify:
+
+[
+D_{\mathrm{int}}
+================
+
+R(\mathcal W)-Q_{\theta_*}(\mathcal W),
+]
+
+[
+\epsilon_{\mathrm{int}}
+=======================
+
+D_{\mathrm{TV}}-D_{\mathrm{int}},
+]
+
+[
+\epsilon_B
+==========
+
+## \max_\theta Q_\theta(\mathcal W)
+
+Q_{\theta_*}(\mathcal W),
+]
+
+and
+
+[
+d_*-\epsilon_{\mathrm{int}}-\epsilon_B
+]
+
+as the certified lower bound for every convex mixture.
+
+The LP solution is separately replayed with CVXPY and SciPy/HiGHS.
+
+---
+
+# 15. Scale and compute
+
+For CHI ISO hosts:
+
+[
+20\text{ targets}
+\times19\text{ donors}
+\times(4+4+8)\text{ host images}
+================================
+
+6{,}080
+]
+
+base target–host pairs across pilot, calibration, and test.
+
+At 41 gains, this is
+
+[
+249{,}280
+]
+
+forged ISO variants.
+
+For CHI natural images:
+
+[
+20\times19\times(8+8+16)
+========================
+
+12{,}160
+]
+
+base pairs, or
+
+[
+498{,}560
+]
+
+variants at 41 gains.
+
+Thus the clean theorem arm contains approximately
+
+[
+747{,}840
+]
+
+generated-and-scored images. This is entirely feasible if attacks are generated in memory and immediately reduced to scores and quality statistics. Persist:
+
+* source and configuration hashes;
+* attack parameters;
+* score vectors;
+* bin counts;
+* PSNR/SSIM/clipping;
+* errors and exclusions.
+
+Do not persist three quarters of a million full-resolution derivatives unless specifically needed for a small visual audit sample.
+
+---
+
+# 16. The seven figures the paper needs
+
+### Figure 1: physical analogue of the coin parabola
+
+For every primitive and mixture, plot
+
+[
+x=E[T],
+\qquad
+y=E[T^2].
+]
+
+The predicted structure is
+
+[
+y_{\mathrm{real}}
+<
+y_{\mathrm{primitive}}
+\le
+y_{\mathrm{mixture}}
+]
+
+near the matched mean. This directly evokes the de Finetti “finite law below / coin on / mixture above” geometry. Your derivative expansion already formalizes the corresponding opposition between conservation and mixing. 
+
+### Figure 2: gain-response curve
+
+Plot
+
+[
+E[T\mid\alpha]
+]
+
+with a line through the matched real mean.
+
+### Figure 3: condition (B)
+
+Plot
+
+[
+B(\alpha)=Q_\alpha(\mathcal W_*)
+]
+
+with simultaneous confidence bands. The visual should show one strict peak.
+
+### Figure 4: one-interval witness
+
+Plot the binned difference
+
+[
+R_b-Q_{\theta_*,b}
+]
+
+and shade (\mathcal W_*). Report (D_{\mathrm{TV}}), (D_{\mathrm{int}}), and (\epsilon_{\mathrm{int}}).
+
+### Figure 5: primitive versus convex hull
+
+For each target camera, plot:
+
+[
+TV(R,Q_{\theta_*})
+\quad\text{versus}\quad
+TV(R,Q_{w_*}).
+]
+
+Include the certificate bound rather than relying only on the fitted LP.
+
+### Figure 6: attacker-strength boundary
+
+Plot underdispersion and certificate error against:
+
+* attacker reference budget;
+* removal method;
+* JPEG quality;
+* crop size;
+* exact-fingerprint oracle;
+* score-query oracle.
+
+### Figure 7: digital-leakage audit
+
+Report grouped-CV AUC for every nuisance feature family, including the deliberately contaminated canary.
+
+---
+
+# 17. What a successful paper could honestly claim
+
+The strongest defensible language would be:
+
+> Under a preregistered finite-reference, no-query, post-capture fingerprint-copy adversary using same-model host cameras, host-fingerprint suppression, content-adaptive gain, common re-encoding, and arbitrary randomization over the tested primitive mechanisms, genuine sensor-coherence scores were conditionally underdispersed. On sealed data, one consecutive score interval captured all but (\epsilon_{\mathrm{int}}) of the primitive total-variation gap, and the same deterministic primitive maximized that interval up to (\epsilon_B). Consequently, convex randomization could improve the best primitive by at most (\epsilon_{\mathrm{int}}+\epsilon_B) in score-space total variation.
+
+That would be a real empirical analogue of the single-coin theorem.
+
+It would **not** establish:
+
+* security against every digitally realizable conditional (Q(L\mid Z,I));
+* exact equality of the complete digital pixel marginal;
+* permanent unforgeability of fixed PRNU;
+* robustness to an attacker possessing the verifier fingerprint;
+* robustness to unlimited adaptive score queries.
+
+The authenticity draft itself acknowledges that its physics assumptions are stylized and that the theorem distinguishes only what survives the declared adversary model. 
+
+The most important result may ultimately be the boundary curve. If ordinary finite-reference attacks exhibit the single-overlay projection but exact-(K) or query-oracle attacks destroy it, you have identified exactly **which informational constraint creates the physical residual**. That is much more credible—and mathematically more valuable—than claiming that PRNU is intrinsically impossible to synthesize.
+
+[1]: https://link.springer.com/article/10.1007/s11042-022-13354-5 "https://link.springer.com/article/10.1007/s11042-022-13354-5"
+[2]: https://github.com/DIFLabUnisa/CHIDataset "https://github.com/DIFLabUnisa/CHIDataset"
+[3]: https://github.com/DIFLabUnisa/CHIDataset/raw/refs/heads/main/info.csv "https://github.com/DIFLabUnisa/CHIDataset/raw/refs/heads/main/info.csv"
+[4]: https://github.com/xyhcn/Daxing "https://github.com/xyhcn/Daxing"
+[5]: https://link.springer.com/article/10.1186/s13635-017-0067-2 "https://link.springer.com/article/10.1186/s13635-017-0067-2"
+[6]: https://www.cs1.tf.fau.de/research/multimedia-security/image-video-forensics/ "https://www.cs1.tf.fau.de/research/multimedia-security/image-video-forensics/"
+[7]: https://loki.disi.unitn.it/RAISE/ "https://loki.disi.unitn.it/RAISE/"
+[8]: https://github.com/qbammey/synthbuster "GitHub - qbammey/synthbuster · GitHub"
+[9]: https://github.com/frassom/prnu-copy-attack "https://github.com/frassom/prnu-copy-attack"
+[10]: https://docs.opencv.org/4.13.0/d5/d69/tutorial_py_non_local_means.html?utm_source=chatgpt.com "Image Denoising"
+[11]: https://exiftool.org/?utm_source=chatgpt.com "ExifTool by Phil Harvey"
+[12]: https://scikit-image.org/docs/0.25.x/api/skimage.metrics.html "https://scikit-image.org/docs/0.25.x/api/skimage.metrics.html"
+[13]: https://github.com/polimi-ispl/prnu-python "https://github.com/polimi-ispl/prnu-python"
+[14]: https://github.com/mlfoundations/open_clip "https://github.com/mlfoundations/open_clip"
+[15]: https://hyppo.neurodata.io/get_start/overview "https://hyppo.neurodata.io/get_start/overview"
+[16]: https://scikit-learn.org/stable/modules/generated/sklearn.isotonic.IsotonicRegression.html "https://scikit-learn.org/stable/modules/generated/sklearn.isotonic.IsotonicRegression.html"
+[17]: https://www.cvxpy.org/ "https://www.cvxpy.org/"
+[18]: https://www.statsmodels.org/stable/generated/statsmodels.regression.mixed_linear_model.MixedLM.html "https://www.statsmodels.org/stable/generated/statsmodels.regression.mixed_linear_model.MixedLM.html"
+[19]: https://snakemake.readthedocs.io/ "https://snakemake.readthedocs.io/"

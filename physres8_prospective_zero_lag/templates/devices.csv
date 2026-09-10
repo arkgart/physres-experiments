@@ -1,0 +1,61 @@
+device_id,pair_id,split,role,serial_hmac_sha256,serial_hash_key_id,manufacturer,model,model_number,hardware_revision,os_name,os_version_initial,camera_app,camera_app_version_initial,primary_lens_id,camera_facing,model_exposure,asset_added_utc,notes
+DEV-C01A,DEV-P01,dev,target_camera,,,,MODEL-FAMILY-01,,,,,,,FRONT_PRIMARY,front,development,,
+DEV-C01B,DEV-P01,dev,target_camera,,,,MODEL-FAMILY-01,,,,,,,FRONT_PRIMARY,front,development,,
+DEV-P01-DP1,DEV-P01,dev,display,,,,FILL_PHYSICAL_LCD_MODEL,,,,,,,,,pair_exclusive,,Required panel class: LCD
+DEV-P01-DP2,DEV-P01,dev,display,,,,FILL_PHYSICAL_OLED_MODEL,,,,,,,,,pair_exclusive,,Required panel class: OLED
+DEV-C02A,DEV-P02,dev,target_camera,,,,MODEL-FAMILY-02,,,,,,,FRONT_PRIMARY,front,development,,
+DEV-C02B,DEV-P02,dev,target_camera,,,,MODEL-FAMILY-02,,,,,,,FRONT_PRIMARY,front,development,,
+DEV-P02-DP1,DEV-P02,dev,display,,,,FILL_PHYSICAL_LCD_MODEL,,,,,,,,,pair_exclusive,,Required panel class: LCD
+DEV-P02-DP2,DEV-P02,dev,display,,,,FILL_PHYSICAL_OLED_MODEL,,,,,,,,,pair_exclusive,,Required panel class: OLED
+DEV-C03A,DEV-P03,dev,target_camera,,,,MODEL-FAMILY-03,,,,,,,FRONT_PRIMARY,front,development,,
+DEV-C03B,DEV-P03,dev,target_camera,,,,MODEL-FAMILY-03,,,,,,,FRONT_PRIMARY,front,development,,
+DEV-P03-DP1,DEV-P03,dev,display,,,,FILL_PHYSICAL_LCD_MODEL,,,,,,,,,pair_exclusive,,Required panel class: LCD
+DEV-P03-DP2,DEV-P03,dev,display,,,,FILL_PHYSICAL_OLED_MODEL,,,,,,,,,pair_exclusive,,Required panel class: OLED
+DEV-C04A,DEV-P04,dev,target_camera,,,,MODEL-FAMILY-04,,,,,,,FRONT_PRIMARY,front,development,,
+DEV-C04B,DEV-P04,dev,target_camera,,,,MODEL-FAMILY-04,,,,,,,FRONT_PRIMARY,front,development,,
+DEV-P04-DP1,DEV-P04,dev,display,,,,FILL_PHYSICAL_LCD_MODEL,,,,,,,,,pair_exclusive,,Required panel class: LCD
+DEV-P04-DP2,DEV-P04,dev,display,,,,FILL_PHYSICAL_OLED_MODEL,,,,,,,,,pair_exclusive,,Required panel class: OLED
+DEV-C05A,DEV-P05,dev,target_camera,,,,MODEL-FAMILY-05,,,,,,,FRONT_PRIMARY,front,development,,
+DEV-C05B,DEV-P05,dev,target_camera,,,,MODEL-FAMILY-05,,,,,,,FRONT_PRIMARY,front,development,,
+DEV-P05-DP1,DEV-P05,dev,display,,,,FILL_PHYSICAL_LCD_MODEL,,,,,,,,,pair_exclusive,,Required panel class: LCD
+DEV-P05-DP2,DEV-P05,dev,display,,,,FILL_PHYSICAL_OLED_MODEL,,,,,,,,,pair_exclusive,,Required panel class: OLED
+TST-C01A,TST-P01,sealed_test,target_camera,,,,MODEL-FAMILY-01,,,,,,,FRONT_PRIMARY,front,seen_model_new_units,,
+TST-C01B,TST-P01,sealed_test,target_camera,,,,MODEL-FAMILY-01,,,,,,,FRONT_PRIMARY,front,seen_model_new_units,,
+TST-P01-DP1,TST-P01,sealed_test,display,,,,FILL_PHYSICAL_LCD_MODEL,,,,,,,,,pair_exclusive,,Required panel class: LCD
+TST-P01-DP2,TST-P01,sealed_test,display,,,,FILL_PHYSICAL_OLED_MODEL,,,,,,,,,pair_exclusive,,Required panel class: OLED
+TST-C02A,TST-P02,sealed_test,target_camera,,,,MODEL-FAMILY-02,,,,,,,FRONT_PRIMARY,front,seen_model_new_units,,
+TST-C02B,TST-P02,sealed_test,target_camera,,,,MODEL-FAMILY-02,,,,,,,FRONT_PRIMARY,front,seen_model_new_units,,
+TST-P02-DP1,TST-P02,sealed_test,display,,,,FILL_PHYSICAL_LCD_MODEL,,,,,,,,,pair_exclusive,,Required panel class: LCD
+TST-P02-DP2,TST-P02,sealed_test,display,,,,FILL_PHYSICAL_OLED_MODEL,,,,,,,,,pair_exclusive,,Required panel class: OLED
+TST-C03A,TST-P03,sealed_test,target_camera,,,,MODEL-FAMILY-03,,,,,,,FRONT_PRIMARY,front,seen_model_new_units,,
+TST-C03B,TST-P03,sealed_test,target_camera,,,,MODEL-FAMILY-03,,,,,,,FRONT_PRIMARY,front,seen_model_new_units,,
+TST-P03-DP1,TST-P03,sealed_test,display,,,,FILL_PHYSICAL_LCD_MODEL,,,,,,,,,pair_exclusive,,Required panel class: LCD
+TST-P03-DP2,TST-P03,sealed_test,display,,,,FILL_PHYSICAL_OLED_MODEL,,,,,,,,,pair_exclusive,,Required panel class: OLED
+TST-C04A,TST-P04,sealed_test,target_camera,,,,MODEL-FAMILY-04,,,,,,,FRONT_PRIMARY,front,seen_model_new_units,,
+TST-C04B,TST-P04,sealed_test,target_camera,,,,MODEL-FAMILY-04,,,,,,,FRONT_PRIMARY,front,seen_model_new_units,,
+TST-P04-DP1,TST-P04,sealed_test,display,,,,FILL_PHYSICAL_LCD_MODEL,,,,,,,,,pair_exclusive,,Required panel class: LCD
+TST-P04-DP2,TST-P04,sealed_test,display,,,,FILL_PHYSICAL_OLED_MODEL,,,,,,,,,pair_exclusive,,Required panel class: OLED
+TST-C05A,TST-P05,sealed_test,target_camera,,,,MODEL-FAMILY-05,,,,,,,FRONT_PRIMARY,front,seen_model_new_units,,
+TST-C05B,TST-P05,sealed_test,target_camera,,,,MODEL-FAMILY-05,,,,,,,FRONT_PRIMARY,front,seen_model_new_units,,
+TST-P05-DP1,TST-P05,sealed_test,display,,,,FILL_PHYSICAL_LCD_MODEL,,,,,,,,,pair_exclusive,,Required panel class: LCD
+TST-P05-DP2,TST-P05,sealed_test,display,,,,FILL_PHYSICAL_OLED_MODEL,,,,,,,,,pair_exclusive,,Required panel class: OLED
+TST-C06A,TST-P06,sealed_test,target_camera,,,,SEALED-UNSEEN-MODEL-01,,,,,,,FRONT_PRIMARY,front,unseen_model,,
+TST-C06B,TST-P06,sealed_test,target_camera,,,,SEALED-UNSEEN-MODEL-01,,,,,,,FRONT_PRIMARY,front,unseen_model,,
+TST-P06-DP1,TST-P06,sealed_test,display,,,,FILL_PHYSICAL_LCD_MODEL,,,,,,,,,pair_exclusive,,Required panel class: LCD
+TST-P06-DP2,TST-P06,sealed_test,display,,,,FILL_PHYSICAL_OLED_MODEL,,,,,,,,,pair_exclusive,,Required panel class: OLED
+TST-C07A,TST-P07,sealed_test,target_camera,,,,SEALED-UNSEEN-MODEL-02,,,,,,,FRONT_PRIMARY,front,unseen_model,,
+TST-C07B,TST-P07,sealed_test,target_camera,,,,SEALED-UNSEEN-MODEL-02,,,,,,,FRONT_PRIMARY,front,unseen_model,,
+TST-P07-DP1,TST-P07,sealed_test,display,,,,FILL_PHYSICAL_LCD_MODEL,,,,,,,,,pair_exclusive,,Required panel class: LCD
+TST-P07-DP2,TST-P07,sealed_test,display,,,,FILL_PHYSICAL_OLED_MODEL,,,,,,,,,pair_exclusive,,Required panel class: OLED
+TST-C08A,TST-P08,sealed_test,target_camera,,,,SEALED-UNSEEN-MODEL-03,,,,,,,FRONT_PRIMARY,front,unseen_model,,
+TST-C08B,TST-P08,sealed_test,target_camera,,,,SEALED-UNSEEN-MODEL-03,,,,,,,FRONT_PRIMARY,front,unseen_model,,
+TST-P08-DP1,TST-P08,sealed_test,display,,,,FILL_PHYSICAL_LCD_MODEL,,,,,,,,,pair_exclusive,,Required panel class: LCD
+TST-P08-DP2,TST-P08,sealed_test,display,,,,FILL_PHYSICAL_OLED_MODEL,,,,,,,,,pair_exclusive,,Required panel class: OLED
+TST-C09A,TST-P09,sealed_test,target_camera,,,,SEALED-UNSEEN-MODEL-04,,,,,,,FRONT_PRIMARY,front,unseen_model,,
+TST-C09B,TST-P09,sealed_test,target_camera,,,,SEALED-UNSEEN-MODEL-04,,,,,,,FRONT_PRIMARY,front,unseen_model,,
+TST-P09-DP1,TST-P09,sealed_test,display,,,,FILL_PHYSICAL_LCD_MODEL,,,,,,,,,pair_exclusive,,Required panel class: LCD
+TST-P09-DP2,TST-P09,sealed_test,display,,,,FILL_PHYSICAL_OLED_MODEL,,,,,,,,,pair_exclusive,,Required panel class: OLED
+TST-C10A,TST-P10,sealed_test,target_camera,,,,SEALED-UNSEEN-MODEL-05,,,,,,,FRONT_PRIMARY,front,unseen_model,,
+TST-C10B,TST-P10,sealed_test,target_camera,,,,SEALED-UNSEEN-MODEL-05,,,,,,,FRONT_PRIMARY,front,unseen_model,,
+TST-P10-DP1,TST-P10,sealed_test,display,,,,FILL_PHYSICAL_LCD_MODEL,,,,,,,,,pair_exclusive,,Required panel class: LCD
+TST-P10-DP2,TST-P10,sealed_test,display,,,,FILL_PHYSICAL_OLED_MODEL,,,,,,,,,pair_exclusive,,Required panel class: OLED

@@ -1,0 +1,10 @@
+{
+  "comparison_status": "descriptive_ordered_vs_64_permutation_ensemble_not_a_p_value",
+  "shuffle_ensemble_replicates": 64,
+  "delta_AUC": 0.03567181926278229,
+  "delta_AUC_ci_low": -0.027378121284185538,
+  "delta_AUC_ci_high": 0.11299048751486318,
+  "delta_replay_TPR_at_dev_p95_exploratory": -0.06896551724137931,
+  "delta_replay_TPR_at_dev_p95_exploratory_ci_low": -0.1724137931034483,
+  "delta_replay_TPR_at_dev_p95_exploratory_ci_high": 0.0
+}

@@ -1,0 +1,7 @@
+scenario,crypto_detected,pad_detected,combined_detected
+compromised_signer_fresh_replay,0.0,0.8333333333333334,0.8333333333333334
+content_edit_after_signing,1.0,0.0,1.0
+frame_order_tamper,1.0,0.0,1.0
+metadata_transplant,1.0,0.0,1.0
+stale_signed_bitstream,1.0,0.0,1.0
+trusted_camera_physical_replay,0.0,0.8333333333333334,0.8333333333333334

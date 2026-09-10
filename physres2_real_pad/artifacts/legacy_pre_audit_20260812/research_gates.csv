@@ -1,0 +1,10 @@
+gate,pass,observed,criterion
+Pooled BPCER <= 5%,True,0.037037037037037035,<= 0.05
+BPCER 95% upper bound <= 10%,False,0.12747177223094738,<= 0.10
+Worst-family TPR >= 80%,False,0.6666666666666666,>= 0.80
+Worst-family TPR 95% lower bound >= 60%,False,0.5,>= 0.60
+Worst fold/family TPR >= 60%,False,0.16666666666666666,>= 0.60
+Leave-one-attack-out worst TPR >= 50%,False,0.06666666666666667,>= 0.50
+Conclusive decode coverage >= 95%,True,1.0,>= 0.95
+Metadata-only AUC <= 0.65 (no strong confound flag),False,0.7226107226107226,<= 0.65
+Uniform-transcode TPR loss <= 15 points,True,0.11188811188811187,<= 0.15

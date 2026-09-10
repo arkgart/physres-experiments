@@ -1,0 +1,133 @@
+{
+  "protocol_label": "PHYSRES5-ARM-B-10I-R3-DRAFT",
+  "status": "TEMPLATE_NOT_FROZEN",
+  "required_final_status": "FROZEN_BEFORE_E",
+  "freeze_utc": null,
+  "registrant": null,
+  "signature": null,
+  "parent_protocol": {
+    "path": "/Users/rick/Downloads/physres5_prnu_transfer_registration/ten_island_capture_protocol.md",
+    "sha256": "adede40fcfde454b35ef2f4e04013ed8e786c251f201db8b44c4e909793f6795"
+  },
+  "execution_amendment": {
+    "path": "/Users/rick/Downloads/physres6_ten_island_pad_prnu/protocol_R3_execution_amendment.md",
+    "sha256": null,
+    "approved": false
+  },
+  "ethics_and_consent": {
+    "authority": null,
+    "determination_id": null,
+    "consent_form_path": null,
+    "consent_form_sha256": null,
+    "biometric_retention_policy_path": null,
+    "biometric_retention_policy_sha256": null,
+    "withdrawal_process_path": null,
+    "withdrawal_process_sha256": null,
+    "approved": false
+  },
+  "inventory": {
+    "artifact_path": null,
+    "sha256": null,
+    "verified_20_capture_units": false,
+    "verified_20_displays": false,
+    "verified_10_source_units": false,
+    "verified_50_subject_ids": false,
+    "verified_20_exclusive_operators": false,
+    "verified_10_isolated_sites": false,
+    "verified_meters_and_calibration": false
+  },
+  "power": {
+    "planning_delta_auc": null,
+    "takes_per_cell": null,
+    "power_report_path": null,
+    "power_report_sha256": null,
+    "simulation_code_path": null,
+    "simulation_code_sha256": null,
+    "exact_pipeline_and_20000_bootstrap": false,
+    "estimated_all_gate_power_at_least_0_80": false,
+    "monte_carlo_half_width_at_most_0_01": false
+  },
+  "design": {
+    "randomization_generator_version": null,
+    "randomization_seed": null,
+    "schedule_path": null,
+    "schedule_sha256": null,
+    "fold_map_path": null,
+    "fold_map_sha256": null,
+    "manifest_schema_path": null,
+    "manifest_schema_sha256": null
+  },
+  "qc": {
+    "spec_path": null,
+    "spec_sha256": null,
+    "code_path": null,
+    "code_sha256": null,
+    "phantom_rehearsal_record_path": null,
+    "phantom_rehearsal_record_sha256": null,
+    "phantom_exclusion_manifest_path": null,
+    "phantom_exclusion_manifest_sha256": null,
+    "rehearsal_passed": false
+  },
+  "prnu": {
+    "extractor_path": null,
+    "extractor_sha256": null,
+    "dependency_lock_path": null,
+    "dependency_lock_sha256": null,
+    "environment_digest": null,
+    "border_pixels": 64,
+    "frame_seconds": [2, 3, 4, 5, 6, 7, 8, 9, 10],
+    "fisher_clip_epsilon": 1e-7,
+    "fixed_displacement_dy_dx": [17, 23]
+  },
+  "pad": {
+    "architecture_and_source": null,
+    "source_path": null,
+    "source_sha256": null,
+    "source_commit": null,
+    "license": null,
+    "pretrained_checkpoint_path": null,
+    "pretrained_checkpoint_sha256": null,
+    "face_detector_checkpoint_path": null,
+    "face_detector_checkpoint_sha256": null,
+    "input_pipeline_path": null,
+    "input_pipeline_sha256": null,
+    "training_recipe_path": null,
+    "training_recipe_sha256": null,
+    "code_path": null,
+    "code_sha256": null,
+    "environment_digest": null
+  },
+  "fusion_and_metrics": {
+    "code_path": null,
+    "code_sha256": null,
+    "solver_and_version": null,
+    "tolerance": null,
+    "rng": "numpy.random.Generator(PCG64)",
+    "bootstrap_seed": null,
+    "bootstrap_replicates": 20000,
+    "percentile_method": "linear",
+    "condition_family": "10_marginal_slices",
+    "imputation_failure_ceiling": null,
+    "outer_apcer_noninferiority_gate": null
+  },
+  "security_and_operations": {
+    "encrypted_storage_capacity_verified": false,
+    "backup_plan_path": null,
+    "backup_plan_sha256": null,
+    "time_sync_spec_path": null,
+    "time_sync_spec_sha256": null,
+    "access_control_spec_path": null,
+    "access_control_spec_sha256": null,
+    "retention_destruction_path": null,
+    "retention_destruction_sha256": null,
+    "release_policy_path": null,
+    "release_policy_sha256": null
+  },
+  "acknowledgments": {
+    "no_outcome_media_before_freeze": false,
+    "replacement_rule": false,
+    "retake_rule": false,
+    "missingness_rule": false,
+    "island_firewall": false
+  }
+}

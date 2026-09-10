@@ -1,0 +1,1815 @@
+{
+  "schema_version": 1,
+  "protocol_id": "PHYSRES4-PRNUBENCH-R1",
+  "locked_config_path": "/Users/rick/Downloads/physres4_prnu_replication/locked_replication_config.json",
+  "locked_config_sha256": "66a68aaa6761e6b0837d3b657a1ca9f4dedd1def6f0fc5e113e5561314f3cfcc",
+  "dataset_id": "unibuc-cs/PRNU",
+  "dataset_revision": "3cd515c8e989c9f7b1f2c8b8af232a6f341714dd",
+  "license": "CC-BY-SA-4.0",
+  "selection_rule": "lowest numeric sensor IDs in the official evaluation partition, excluding prior pilot sensors 19 and 21, with both views and at least five lexicographic files per view",
+  "claim_boundary": "View 1 and view 2 contain distinct office scenes/acquisitions, but the public metadata do not prove a 48-hour or multi-day independent-session gap. This is distinct-view, unseen-device replication, not a temporal-session replication.",
+  "file_count": 180,
+  "total_bytes": 495545428,
+  "files": [
+    {
+      "sensor": "camera_2",
+      "view": "view_1",
+      "role": "reference",
+      "position": 0,
+      "repo_path": "camera_2/view_1/capture_20250206_135542.png",
+      "local_path": "camera_2/view_1/capture_20250206_135542.png",
+      "bytes": 1720337,
+      "sha256": "2bf87fbd92fa3f83dbfcfbfd7b297b79ab70acc6b59df55128c588093e87676a"
+    },
+    {
+      "sensor": "camera_2",
+      "view": "view_1",
+      "role": "reference",
+      "position": 1,
+      "repo_path": "camera_2/view_1/capture_20250206_135544.png",
+      "local_path": "camera_2/view_1/capture_20250206_135544.png",
+      "bytes": 1579684,
+      "sha256": "5e4b962399436d56b574720fae07be4a5fc4d33dba76a67bbba3e11c3a393f14"
+    },
+    {
+      "sensor": "camera_2",
+      "view": "view_1",
+      "role": "reference",
+      "position": 2,
+      "repo_path": "camera_2/view_1/capture_20250206_135546.png",
+      "local_path": "camera_2/view_1/capture_20250206_135546.png",
+      "bytes": 1555008,
+      "sha256": "867c43226a9c37a679f76f80765ea57f2f6fc6f4de4f1a9ee7dafacf33cd3f11"
+    },
+    {
+      "sensor": "camera_2",
+      "view": "view_1",
+      "role": "reference",
+      "position": 3,
+      "repo_path": "camera_2/view_1/capture_20250206_135548.png",
+      "local_path": "camera_2/view_1/capture_20250206_135548.png",
+      "bytes": 1581014,
+      "sha256": "974a757fdde2e6d74f3f59df9f62ad93f1dfa567cf84855c705f7ddd40536d50"
+    },
+    {
+      "sensor": "camera_2",
+      "view": "view_1",
+      "role": "reference",
+      "position": 4,
+      "repo_path": "camera_2/view_1/capture_20250206_135550.png",
+      "local_path": "camera_2/view_1/capture_20250206_135550.png",
+      "bytes": 1515537,
+      "sha256": "114f6c95f2760234a1a1e2de0d234063517e01b190da72f59c63f85c1e97d6b3"
+    },
+    {
+      "sensor": "camera_2",
+      "view": "view_2",
+      "role": "query",
+      "position": 0,
+      "repo_path": "camera_2/view_2/capture_20250206_135905.png",
+      "local_path": "camera_2/view_2/capture_20250206_135905.png",
+      "bytes": 1947477,
+      "sha256": "ddfaae6b526618a7d3da58577b6c0453593f541ccd372d5e3003467a94d15168"
+    },
+    {
+      "sensor": "camera_2",
+      "view": "view_2",
+      "role": "query",
+      "position": 1,
+      "repo_path": "camera_2/view_2/capture_20250206_135908.png",
+      "local_path": "camera_2/view_2/capture_20250206_135908.png",
+      "bytes": 1917813,
+      "sha256": "68e4f3a156ce6eaf82ba14e8291b4926e29c92de3a2a2f93c6362cf765ffc12e"
+    },
+    {
+      "sensor": "camera_2",
+      "view": "view_2",
+      "role": "query",
+      "position": 2,
+      "repo_path": "camera_2/view_2/capture_20250206_135910.png",
+      "local_path": "camera_2/view_2/capture_20250206_135910.png",
+      "bytes": 1883186,
+      "sha256": "650b6d03a5efb80110e65f496d7f5522ea547b89afdef84e3425b66defb7f9de"
+    },
+    {
+      "sensor": "camera_2",
+      "view": "view_2",
+      "role": "query",
+      "position": 3,
+      "repo_path": "camera_2/view_2/capture_20250206_135912.png",
+      "local_path": "camera_2/view_2/capture_20250206_135912.png",
+      "bytes": 1586516,
+      "sha256": "1f57050b9a2cbacd747a44e8eac60163b9d94bcad93d92ec087d885ae5d5da5d"
+    },
+    {
+      "sensor": "camera_3",
+      "view": "view_1",
+      "role": "reference",
+      "position": 0,
+      "repo_path": "camera_3/view_1/capture_000000.png",
+      "local_path": "camera_3/view_1/capture_000000.png",
+      "bytes": 2424723,
+      "sha256": "540cafea7a95d94f346141c66fc30d9066d4f49b31d9895fdb9795f0b775170b"
+    },
+    {
+      "sensor": "camera_3",
+      "view": "view_1",
+      "role": "reference",
+      "position": 1,
+      "repo_path": "camera_3/view_1/capture_000001.png",
+      "local_path": "camera_3/view_1/capture_000001.png",
+      "bytes": 2418933,
+      "sha256": "950ee24f3ea7f4e389c7fcd240188ca174d36ae03e7c6b2fb9de0daf4afe4545"
+    },
+    {
+      "sensor": "camera_3",
+      "view": "view_1",
+      "role": "reference",
+      "position": 2,
+      "repo_path": "camera_3/view_1/capture_000002.png",
+      "local_path": "camera_3/view_1/capture_000002.png",
+      "bytes": 2411460,
+      "sha256": "6fb3702afb80ab42fe433e4dd560dcb2c4060ee5b0482f20c68a5da915442e16"
+    },
+    {
+      "sensor": "camera_3",
+      "view": "view_1",
+      "role": "reference",
+      "position": 3,
+      "repo_path": "camera_3/view_1/capture_000003.png",
+      "local_path": "camera_3/view_1/capture_000003.png",
+      "bytes": 2206974,
+      "sha256": "f90495d7a14d120e75e88e22902d50b91618a33d40f74dec0659785ec4116278"
+    },
+    {
+      "sensor": "camera_3",
+      "view": "view_1",
+      "role": "reference",
+      "position": 4,
+      "repo_path": "camera_3/view_1/capture_000004.png",
+      "local_path": "camera_3/view_1/capture_000004.png",
+      "bytes": 2069762,
+      "sha256": "094cd699d2f0bbf26dc42863970598e69a221bca20ea1934b4d8801d0ad094b6"
+    },
+    {
+      "sensor": "camera_3",
+      "view": "view_2",
+      "role": "query",
+      "position": 0,
+      "repo_path": "camera_3/view_2/capture_000000.png",
+      "local_path": "camera_3/view_2/capture_000000.png",
+      "bytes": 2230838,
+      "sha256": "a6694e843c49c36d28c32788c232fec1767ff6dfd432bd06db1db382c9a559ff"
+    },
+    {
+      "sensor": "camera_3",
+      "view": "view_2",
+      "role": "query",
+      "position": 1,
+      "repo_path": "camera_3/view_2/capture_000001.png",
+      "local_path": "camera_3/view_2/capture_000001.png",
+      "bytes": 1907626,
+      "sha256": "1d249769f0359313031942b7575b60222345979ae7b6f1fe2b1668f5894529c0"
+    },
+    {
+      "sensor": "camera_3",
+      "view": "view_2",
+      "role": "query",
+      "position": 2,
+      "repo_path": "camera_3/view_2/capture_000002.png",
+      "local_path": "camera_3/view_2/capture_000002.png",
+      "bytes": 2264634,
+      "sha256": "36049706755a52ac03cf2202b974756e1235659ed2e78238ca31fd79ff651653"
+    },
+    {
+      "sensor": "camera_3",
+      "view": "view_2",
+      "role": "query",
+      "position": 3,
+      "repo_path": "camera_3/view_2/capture_000003.png",
+      "local_path": "camera_3/view_2/capture_000003.png",
+      "bytes": 2061092,
+      "sha256": "36a067340f018656e62a710b00627496095d4e78c7e4bd28b2e7b5ccc123aeeb"
+    },
+    {
+      "sensor": "camera_4",
+      "view": "view_1",
+      "role": "reference",
+      "position": 0,
+      "repo_path": "camera_4/view_1/capture_000001.png",
+      "local_path": "camera_4/view_1/capture_000001.png",
+      "bytes": 2371582,
+      "sha256": "5b92411ef47cabb877a109d8c4ed6f111574f00a9f7482ec7ced303d92ecfbe8"
+    },
+    {
+      "sensor": "camera_4",
+      "view": "view_1",
+      "role": "reference",
+      "position": 1,
+      "repo_path": "camera_4/view_1/capture_000002.png",
+      "local_path": "camera_4/view_1/capture_000002.png",
+      "bytes": 2344675,
+      "sha256": "110b1f786a3cbc2f78fcd81409f7c79c910df185c9bc1e802ea33a21e28027d9"
+    },
+    {
+      "sensor": "camera_4",
+      "view": "view_1",
+      "role": "reference",
+      "position": 2,
+      "repo_path": "camera_4/view_1/capture_000003.png",
+      "local_path": "camera_4/view_1/capture_000003.png",
+      "bytes": 2585165,
+      "sha256": "82470d899b50cdf9dffbcdac6abd3a26525a90070a928b2ab23f5ddbda507c64"
+    },
+    {
+      "sensor": "camera_4",
+      "view": "view_1",
+      "role": "reference",
+      "position": 3,
+      "repo_path": "camera_4/view_1/capture_000004.png",
+      "local_path": "camera_4/view_1/capture_000004.png",
+      "bytes": 2577554,
+      "sha256": "2e54b87428241b556cc915c326fc2c6939527aa3e2f69c88253559d17bdcc559"
+    },
+    {
+      "sensor": "camera_4",
+      "view": "view_1",
+      "role": "reference",
+      "position": 4,
+      "repo_path": "camera_4/view_1/capture_000005.png",
+      "local_path": "camera_4/view_1/capture_000005.png",
+      "bytes": 2427074,
+      "sha256": "1e347a02448e2da69cedd1040661d7002bdb55028898bf29bbd060fde9acecb5"
+    },
+    {
+      "sensor": "camera_4",
+      "view": "view_2",
+      "role": "query",
+      "position": 0,
+      "repo_path": "camera_4/view_2/capture_000000.png",
+      "local_path": "camera_4/view_2/capture_000000.png",
+      "bytes": 2121024,
+      "sha256": "e7be2d7859913054ee289a13a8ba514a53c46cb261720049cdd5f95ec2f40945"
+    },
+    {
+      "sensor": "camera_4",
+      "view": "view_2",
+      "role": "query",
+      "position": 1,
+      "repo_path": "camera_4/view_2/capture_000002.png",
+      "local_path": "camera_4/view_2/capture_000002.png",
+      "bytes": 2130852,
+      "sha256": "e5bce8deacfa2d2d49d7b39a6370a9904c3c16f6ec7b2a360827456b8b1d5448"
+    },
+    {
+      "sensor": "camera_4",
+      "view": "view_2",
+      "role": "query",
+      "position": 2,
+      "repo_path": "camera_4/view_2/capture_000003.png",
+      "local_path": "camera_4/view_2/capture_000003.png",
+      "bytes": 2095301,
+      "sha256": "28956fc781fbd4e29c0697a169c72f637d2a7c9f1732359b9bb003cb688e8981"
+    },
+    {
+      "sensor": "camera_4",
+      "view": "view_2",
+      "role": "query",
+      "position": 3,
+      "repo_path": "camera_4/view_2/capture_000004.png",
+      "local_path": "camera_4/view_2/capture_000004.png",
+      "bytes": 1766861,
+      "sha256": "55c609178878bebf8d7881fb2ac45ce31bd7dc0e247da50120ee714c38eae2b9"
+    },
+    {
+      "sensor": "camera_5",
+      "view": "view_1",
+      "role": "reference",
+      "position": 0,
+      "repo_path": "camera_5/view_1/capture_000001.png",
+      "local_path": "camera_5/view_1/capture_000001.png",
+      "bytes": 2365713,
+      "sha256": "741043c8115cf806bf7d76dc85ddd4b1a9978c99fc405516f69a2af5b9e8426e"
+    },
+    {
+      "sensor": "camera_5",
+      "view": "view_1",
+      "role": "reference",
+      "position": 1,
+      "repo_path": "camera_5/view_1/capture_000002.png",
+      "local_path": "camera_5/view_1/capture_000002.png",
+      "bytes": 2479594,
+      "sha256": "10ad7ddcd780698050f8d69d3ae229bc9e23ea73e76381744e0ef659820ba0e2"
+    },
+    {
+      "sensor": "camera_5",
+      "view": "view_1",
+      "role": "reference",
+      "position": 2,
+      "repo_path": "camera_5/view_1/capture_000003.png",
+      "local_path": "camera_5/view_1/capture_000003.png",
+      "bytes": 2460422,
+      "sha256": "8910e2112bdb71634a539adcb8b477046802495c0de0093badb25575f80449f4"
+    },
+    {
+      "sensor": "camera_5",
+      "view": "view_1",
+      "role": "reference",
+      "position": 3,
+      "repo_path": "camera_5/view_1/capture_000004.png",
+      "local_path": "camera_5/view_1/capture_000004.png",
+      "bytes": 2519690,
+      "sha256": "4326c58bee1d8c3cad42ae3e9e2fe6ff247fef38b3364777f676d0d0f4bba9fd"
+    },
+    {
+      "sensor": "camera_5",
+      "view": "view_1",
+      "role": "reference",
+      "position": 4,
+      "repo_path": "camera_5/view_1/capture_000005.png",
+      "local_path": "camera_5/view_1/capture_000005.png",
+      "bytes": 2703486,
+      "sha256": "7815d8b4a1b031c5c78a4529a0a94f15a4898ec737309c5381f0a2e3b851c456"
+    },
+    {
+      "sensor": "camera_5",
+      "view": "view_2",
+      "role": "query",
+      "position": 0,
+      "repo_path": "camera_5/view_2/capture_000000.png",
+      "local_path": "camera_5/view_2/capture_000000.png",
+      "bytes": 2342166,
+      "sha256": "35fcab2d318fc7c9237b11128cc24f7360f53cc08803133afffedc2f6be9eabd"
+    },
+    {
+      "sensor": "camera_5",
+      "view": "view_2",
+      "role": "query",
+      "position": 1,
+      "repo_path": "camera_5/view_2/capture_000001.png",
+      "local_path": "camera_5/view_2/capture_000001.png",
+      "bytes": 2222246,
+      "sha256": "7b0ed90b3f1814e372302e26f32f0e304bab6c42d29f89668ba3d0a98b4725c8"
+    },
+    {
+      "sensor": "camera_5",
+      "view": "view_2",
+      "role": "query",
+      "position": 2,
+      "repo_path": "camera_5/view_2/capture_000002.png",
+      "local_path": "camera_5/view_2/capture_000002.png",
+      "bytes": 2229520,
+      "sha256": "4770d0c701730ef4b968b324b3c458bfa21157d8c2897ae58198cfc0fd8c936f"
+    },
+    {
+      "sensor": "camera_5",
+      "view": "view_2",
+      "role": "query",
+      "position": 3,
+      "repo_path": "camera_5/view_2/capture_000003.png",
+      "local_path": "camera_5/view_2/capture_000003.png",
+      "bytes": 2271654,
+      "sha256": "604cf7fe472cab4e873001b1a9155525373eb501e790f68d50f0a4179f2dcc82"
+    },
+    {
+      "sensor": "camera_6",
+      "view": "view_1",
+      "role": "reference",
+      "position": 0,
+      "repo_path": "camera_6/view_1/capture_000001.png",
+      "local_path": "camera_6/view_1/capture_000001.png",
+      "bytes": 2209761,
+      "sha256": "512994346685e25c8ccb7e15fc10618f88ef3cbfdd1efe09dade5a100326fb76"
+    },
+    {
+      "sensor": "camera_6",
+      "view": "view_1",
+      "role": "reference",
+      "position": 1,
+      "repo_path": "camera_6/view_1/capture_000002.png",
+      "local_path": "camera_6/view_1/capture_000002.png",
+      "bytes": 2237222,
+      "sha256": "b5e5cb09a2f11ffed9801678d07381c0d44ea5f565bb12729c19f978bbb51e61"
+    },
+    {
+      "sensor": "camera_6",
+      "view": "view_1",
+      "role": "reference",
+      "position": 2,
+      "repo_path": "camera_6/view_1/capture_000003.png",
+      "local_path": "camera_6/view_1/capture_000003.png",
+      "bytes": 2116398,
+      "sha256": "2aadb830905fe341cb5e58ef3a8fbccffe93d3bc2f877a098fbfc8a88676187e"
+    },
+    {
+      "sensor": "camera_6",
+      "view": "view_1",
+      "role": "reference",
+      "position": 3,
+      "repo_path": "camera_6/view_1/capture_000004.png",
+      "local_path": "camera_6/view_1/capture_000004.png",
+      "bytes": 2001398,
+      "sha256": "ebc6f5cf9281a1a6a45f81da495b85d73ebecbefef756a52795e552b6ca8eda7"
+    },
+    {
+      "sensor": "camera_6",
+      "view": "view_1",
+      "role": "reference",
+      "position": 4,
+      "repo_path": "camera_6/view_1/capture_000005.png",
+      "local_path": "camera_6/view_1/capture_000005.png",
+      "bytes": 1861302,
+      "sha256": "a023e231dae3a6647b123db770342e2b3d64fb4609fea208dfb63cfbe8e3e22b"
+    },
+    {
+      "sensor": "camera_6",
+      "view": "view_2",
+      "role": "query",
+      "position": 0,
+      "repo_path": "camera_6/view_2/capture_000001.png",
+      "local_path": "camera_6/view_2/capture_000001.png",
+      "bytes": 2154824,
+      "sha256": "2262c121a6643e05c32e20d69a1f46ca6cc24ec525fa7e0bb2f63404a91171d1"
+    },
+    {
+      "sensor": "camera_6",
+      "view": "view_2",
+      "role": "query",
+      "position": 1,
+      "repo_path": "camera_6/view_2/capture_000002.png",
+      "local_path": "camera_6/view_2/capture_000002.png",
+      "bytes": 2229206,
+      "sha256": "7e67fffe9ff7ff7781047734825ed3856322085560d7f04a211385dcc1084df5"
+    },
+    {
+      "sensor": "camera_6",
+      "view": "view_2",
+      "role": "query",
+      "position": 2,
+      "repo_path": "camera_6/view_2/capture_000003.png",
+      "local_path": "camera_6/view_2/capture_000003.png",
+      "bytes": 2245580,
+      "sha256": "c9b7db4558a0d7d402bef4275bca629dcbbc90390165a379d5c4d9d66b419097"
+    },
+    {
+      "sensor": "camera_6",
+      "view": "view_2",
+      "role": "query",
+      "position": 3,
+      "repo_path": "camera_6/view_2/capture_000004.png",
+      "local_path": "camera_6/view_2/capture_000004.png",
+      "bytes": 2339765,
+      "sha256": "7b23ce91a4247eb5d9a655ce59ff7a831bf01a63ee9bea55ec284c928b2f8344"
+    },
+    {
+      "sensor": "camera_8",
+      "view": "view_1",
+      "role": "reference",
+      "position": 0,
+      "repo_path": "camera_8/view_1/capture_000001.png",
+      "local_path": "camera_8/view_1/capture_000001.png",
+      "bytes": 1989377,
+      "sha256": "88af27919f19109c8bedac333e3ad671324e411f163bec3195780a9cddd2573f"
+    },
+    {
+      "sensor": "camera_8",
+      "view": "view_1",
+      "role": "reference",
+      "position": 1,
+      "repo_path": "camera_8/view_1/capture_000002.png",
+      "local_path": "camera_8/view_1/capture_000002.png",
+      "bytes": 2273198,
+      "sha256": "a6c15698be1848180af16f55b3d00ca496657f57e5e949fec36d4ae693618ee1"
+    },
+    {
+      "sensor": "camera_8",
+      "view": "view_1",
+      "role": "reference",
+      "position": 2,
+      "repo_path": "camera_8/view_1/capture_000003.png",
+      "local_path": "camera_8/view_1/capture_000003.png",
+      "bytes": 2027441,
+      "sha256": "f03736649573f292ba9c0c448dcb49138c4b1162fdc530d094edf40c36041135"
+    },
+    {
+      "sensor": "camera_8",
+      "view": "view_1",
+      "role": "reference",
+      "position": 3,
+      "repo_path": "camera_8/view_1/capture_000004.png",
+      "local_path": "camera_8/view_1/capture_000004.png",
+      "bytes": 1955503,
+      "sha256": "5f92f30bf0a0cbf2b30fb1445ad578b46bdcaa14f7d9c33630f149a30bcab7bb"
+    },
+    {
+      "sensor": "camera_8",
+      "view": "view_1",
+      "role": "reference",
+      "position": 4,
+      "repo_path": "camera_8/view_1/capture_000005.png",
+      "local_path": "camera_8/view_1/capture_000005.png",
+      "bytes": 1924368,
+      "sha256": "3d5d2d68660636b5da7fc87a375b5a78623441e02e04040dea2bb5b97ff44467"
+    },
+    {
+      "sensor": "camera_8",
+      "view": "view_2",
+      "role": "query",
+      "position": 0,
+      "repo_path": "camera_8/view_2/capture_000000.png",
+      "local_path": "camera_8/view_2/capture_000000.png",
+      "bytes": 2370431,
+      "sha256": "18a241bc5e3377c7162753d133fd28012f9dbe434a8886ce30fd836818b03357"
+    },
+    {
+      "sensor": "camera_8",
+      "view": "view_2",
+      "role": "query",
+      "position": 1,
+      "repo_path": "camera_8/view_2/capture_000001.png",
+      "local_path": "camera_8/view_2/capture_000001.png",
+      "bytes": 2354170,
+      "sha256": "772de6e3a1742bf6613904d111f9e017c57f264d4be8a00f371ad23afcaf0b6d"
+    },
+    {
+      "sensor": "camera_8",
+      "view": "view_2",
+      "role": "query",
+      "position": 2,
+      "repo_path": "camera_8/view_2/capture_000002.png",
+      "local_path": "camera_8/view_2/capture_000002.png",
+      "bytes": 2226246,
+      "sha256": "7eed0ea0c241d5a63767d9476041eda60dd9967e71733e9cbf533ab7b7850ba7"
+    },
+    {
+      "sensor": "camera_8",
+      "view": "view_2",
+      "role": "query",
+      "position": 3,
+      "repo_path": "camera_8/view_2/capture_000003.png",
+      "local_path": "camera_8/view_2/capture_000003.png",
+      "bytes": 1859119,
+      "sha256": "29a1c80ca73a03aeca49542caac31de1cd2f7d9282a86ae888940f1ec407eafd"
+    },
+    {
+      "sensor": "camera_9",
+      "view": "view_1",
+      "role": "reference",
+      "position": 0,
+      "repo_path": "camera_9/view_1/capture_000001.png",
+      "local_path": "camera_9/view_1/capture_000001.png",
+      "bytes": 2402149,
+      "sha256": "2ab2e4e1f34eaecd671241e8ed2bd53eb668542a865e051fde422ea422d1b277"
+    },
+    {
+      "sensor": "camera_9",
+      "view": "view_1",
+      "role": "reference",
+      "position": 1,
+      "repo_path": "camera_9/view_1/capture_000002.png",
+      "local_path": "camera_9/view_1/capture_000002.png",
+      "bytes": 2926973,
+      "sha256": "8bc3e27ae52914ea998bde8cee2cc374b70212b763538e70162e4bf8710d763d"
+    },
+    {
+      "sensor": "camera_9",
+      "view": "view_1",
+      "role": "reference",
+      "position": 2,
+      "repo_path": "camera_9/view_1/capture_000003.png",
+      "local_path": "camera_9/view_1/capture_000003.png",
+      "bytes": 3003765,
+      "sha256": "35a69f27fe649901bf1d9ab6ea990a0cf81b056147c68e17a60d12553acca069"
+    },
+    {
+      "sensor": "camera_9",
+      "view": "view_1",
+      "role": "reference",
+      "position": 3,
+      "repo_path": "camera_9/view_1/capture_000004.png",
+      "local_path": "camera_9/view_1/capture_000004.png",
+      "bytes": 3004152,
+      "sha256": "875fd464e2990452b62d69ef0e318b35286cf49001a805b2fd789a0291cff5cc"
+    },
+    {
+      "sensor": "camera_9",
+      "view": "view_1",
+      "role": "reference",
+      "position": 4,
+      "repo_path": "camera_9/view_1/capture_000005.png",
+      "local_path": "camera_9/view_1/capture_000005.png",
+      "bytes": 3332407,
+      "sha256": "b7578bc83be696eebbc678ad7cd1c453f69ac5a696d8fd9131b6dd28dd47a8c1"
+    },
+    {
+      "sensor": "camera_9",
+      "view": "view_2",
+      "role": "query",
+      "position": 0,
+      "repo_path": "camera_9/view_2/capture_000000.png",
+      "local_path": "camera_9/view_2/capture_000000.png",
+      "bytes": 2477410,
+      "sha256": "2fdbfa70898cded1014bd3be803809d22d0168db8222eb62be7337626e2d9e2b"
+    },
+    {
+      "sensor": "camera_9",
+      "view": "view_2",
+      "role": "query",
+      "position": 1,
+      "repo_path": "camera_9/view_2/capture_000001.png",
+      "local_path": "camera_9/view_2/capture_000001.png",
+      "bytes": 2475027,
+      "sha256": "8d1088adce73c6b553fb6988e08e215dcff879800b62294f899833b29874e6e6"
+    },
+    {
+      "sensor": "camera_9",
+      "view": "view_2",
+      "role": "query",
+      "position": 2,
+      "repo_path": "camera_9/view_2/capture_000002.png",
+      "local_path": "camera_9/view_2/capture_000002.png",
+      "bytes": 2400584,
+      "sha256": "7f45f49e299834c79f05fafb88132d52abb08053faa7de1f67291a3165f127ef"
+    },
+    {
+      "sensor": "camera_9",
+      "view": "view_2",
+      "role": "query",
+      "position": 3,
+      "repo_path": "camera_9/view_2/capture_000003.png",
+      "local_path": "camera_9/view_2/capture_000003.png",
+      "bytes": 2388490,
+      "sha256": "8e42046b64d61471d7a3eeaca8358dbc2c8d96d119e008794232b99bd3ebf1a6"
+    },
+    {
+      "sensor": "camera_11",
+      "view": "view_1",
+      "role": "reference",
+      "position": 0,
+      "repo_path": "camera_11/view_1/capture_000001.png",
+      "local_path": "camera_11/view_1/capture_000001.png",
+      "bytes": 2867895,
+      "sha256": "1d5fa712e9a9a65b48fd3ed8cd8211c604de62dab7946e0399376ea8f2a6b409"
+    },
+    {
+      "sensor": "camera_11",
+      "view": "view_1",
+      "role": "reference",
+      "position": 1,
+      "repo_path": "camera_11/view_1/capture_000002.png",
+      "local_path": "camera_11/view_1/capture_000002.png",
+      "bytes": 2864516,
+      "sha256": "ec8a50da9aed4f308fea5f30ff8da6c295bfd83be61a1a4ab9299c8ca9ab9e1e"
+    },
+    {
+      "sensor": "camera_11",
+      "view": "view_1",
+      "role": "reference",
+      "position": 2,
+      "repo_path": "camera_11/view_1/capture_000003.png",
+      "local_path": "camera_11/view_1/capture_000003.png",
+      "bytes": 2825170,
+      "sha256": "e88d15f9b8105f33a1f50db3cb4e20364d0b5dab0f1758c1533e11a42d79f05b"
+    },
+    {
+      "sensor": "camera_11",
+      "view": "view_1",
+      "role": "reference",
+      "position": 3,
+      "repo_path": "camera_11/view_1/capture_000004.png",
+      "local_path": "camera_11/view_1/capture_000004.png",
+      "bytes": 3093281,
+      "sha256": "46d991ccb664b859758241bf5fec154ca73247a9cccd21322a40ef709a7a3dd7"
+    },
+    {
+      "sensor": "camera_11",
+      "view": "view_1",
+      "role": "reference",
+      "position": 4,
+      "repo_path": "camera_11/view_1/capture_000005.png",
+      "local_path": "camera_11/view_1/capture_000005.png",
+      "bytes": 2901439,
+      "sha256": "803ba2b54b262772365310b83e0161bebabe6b71f4a47cbe4956f7c18dfc8e18"
+    },
+    {
+      "sensor": "camera_11",
+      "view": "view_2",
+      "role": "query",
+      "position": 0,
+      "repo_path": "camera_11/view_2/capture_000001.png",
+      "local_path": "camera_11/view_2/capture_000001.png",
+      "bytes": 3036112,
+      "sha256": "47e2635898715bea8826ec9d6ef28a12468d1939fe3ec8ff98167b868a1a3b11"
+    },
+    {
+      "sensor": "camera_11",
+      "view": "view_2",
+      "role": "query",
+      "position": 1,
+      "repo_path": "camera_11/view_2/capture_000002.png",
+      "local_path": "camera_11/view_2/capture_000002.png",
+      "bytes": 3043349,
+      "sha256": "115faa20a8946da9ba0f57525da3281020db20f58f7234ce5367a2a9b7f56882"
+    },
+    {
+      "sensor": "camera_11",
+      "view": "view_2",
+      "role": "query",
+      "position": 2,
+      "repo_path": "camera_11/view_2/capture_000003.png",
+      "local_path": "camera_11/view_2/capture_000003.png",
+      "bytes": 3057978,
+      "sha256": "8a846ea1bfb2a50064d7be19d8d6cebfe444cd0a5e4b388025d6e5d8b3d5cced"
+    },
+    {
+      "sensor": "camera_11",
+      "view": "view_2",
+      "role": "query",
+      "position": 3,
+      "repo_path": "camera_11/view_2/capture_000004.png",
+      "local_path": "camera_11/view_2/capture_000004.png",
+      "bytes": 2995860,
+      "sha256": "9e422bb9873eb817ad5c095af6d51316892ae3390af521234c75a861acefcc81"
+    },
+    {
+      "sensor": "camera_13",
+      "view": "view_1",
+      "role": "reference",
+      "position": 0,
+      "repo_path": "camera_13/view_1/capture_000001.png",
+      "local_path": "camera_13/view_1/capture_000001.png",
+      "bytes": 3241733,
+      "sha256": "7ae25de41f79e4210bf31c28c1e4cf0789e491394dba6deb0fd928ab55aead02"
+    },
+    {
+      "sensor": "camera_13",
+      "view": "view_1",
+      "role": "reference",
+      "position": 1,
+      "repo_path": "camera_13/view_1/capture_000002.png",
+      "local_path": "camera_13/view_1/capture_000002.png",
+      "bytes": 3214747,
+      "sha256": "32c0434e247cb045be8a5f96507579336f094bbeb98e5707b9f91183635c95e6"
+    },
+    {
+      "sensor": "camera_13",
+      "view": "view_1",
+      "role": "reference",
+      "position": 2,
+      "repo_path": "camera_13/view_1/capture_000003.png",
+      "local_path": "camera_13/view_1/capture_000003.png",
+      "bytes": 3139411,
+      "sha256": "6a2d28153d921af33d75524abb958f160b64122b33a06f9619254d9d9a889212"
+    },
+    {
+      "sensor": "camera_13",
+      "view": "view_1",
+      "role": "reference",
+      "position": 3,
+      "repo_path": "camera_13/view_1/capture_000004.png",
+      "local_path": "camera_13/view_1/capture_000004.png",
+      "bytes": 3276607,
+      "sha256": "bb3efd457d6766fbf2773a87856eb570e61b4a31cf22cd0d90455778daf57681"
+    },
+    {
+      "sensor": "camera_13",
+      "view": "view_1",
+      "role": "reference",
+      "position": 4,
+      "repo_path": "camera_13/view_1/capture_000005.png",
+      "local_path": "camera_13/view_1/capture_000005.png",
+      "bytes": 3254551,
+      "sha256": "882fa61c51f90ae051afcd435e326fbea04b312ed933f38fbb5a6ce1024c0292"
+    },
+    {
+      "sensor": "camera_13",
+      "view": "view_2",
+      "role": "query",
+      "position": 0,
+      "repo_path": "camera_13/view_2/capture_000001.png",
+      "local_path": "camera_13/view_2/capture_000001.png",
+      "bytes": 3199535,
+      "sha256": "6544092154a9ee8ec346b0c2dddba0732ce143a1182a7109fb06eda4e63df9e4"
+    },
+    {
+      "sensor": "camera_13",
+      "view": "view_2",
+      "role": "query",
+      "position": 1,
+      "repo_path": "camera_13/view_2/capture_000002.png",
+      "local_path": "camera_13/view_2/capture_000002.png",
+      "bytes": 3154105,
+      "sha256": "dd7651739e679f081b3ea49ee99a238f5f0454f06bcf9f36e006f6bf1a938bab"
+    },
+    {
+      "sensor": "camera_13",
+      "view": "view_2",
+      "role": "query",
+      "position": 2,
+      "repo_path": "camera_13/view_2/capture_000003.png",
+      "local_path": "camera_13/view_2/capture_000003.png",
+      "bytes": 3142117,
+      "sha256": "f36c084ff7833adc53097e6d33bff056cf9fb0628bad99921751c52127e22dd4"
+    },
+    {
+      "sensor": "camera_13",
+      "view": "view_2",
+      "role": "query",
+      "position": 3,
+      "repo_path": "camera_13/view_2/capture_000004.png",
+      "local_path": "camera_13/view_2/capture_000004.png",
+      "bytes": 3129173,
+      "sha256": "41ea72b343b6b225a8a7588cdd5aebabc125997c22978837fc3b03e528065233"
+    },
+    {
+      "sensor": "camera_15",
+      "view": "view_1",
+      "role": "reference",
+      "position": 0,
+      "repo_path": "camera_15/view_1/capture_000001.png",
+      "local_path": "camera_15/view_1/capture_000001.png",
+      "bytes": 3259059,
+      "sha256": "83f8b860cf89d974e8e662a1ddbc74a159ccdaba510f54082ddeef8e100c4554"
+    },
+    {
+      "sensor": "camera_15",
+      "view": "view_1",
+      "role": "reference",
+      "position": 1,
+      "repo_path": "camera_15/view_1/capture_000002.png",
+      "local_path": "camera_15/view_1/capture_000002.png",
+      "bytes": 3178871,
+      "sha256": "befc24ab1c2c9fa5fe9b7b386e7baf5493708cc11b8da7ce5cfee9b9b2e0ad4f"
+    },
+    {
+      "sensor": "camera_15",
+      "view": "view_1",
+      "role": "reference",
+      "position": 2,
+      "repo_path": "camera_15/view_1/capture_000003.png",
+      "local_path": "camera_15/view_1/capture_000003.png",
+      "bytes": 3256345,
+      "sha256": "95908bba6867be28ca8f3192fa9766a5554d2adc7c405b37b4eb502dd3ed0c40"
+    },
+    {
+      "sensor": "camera_15",
+      "view": "view_1",
+      "role": "reference",
+      "position": 3,
+      "repo_path": "camera_15/view_1/capture_000004.png",
+      "local_path": "camera_15/view_1/capture_000004.png",
+      "bytes": 3252635,
+      "sha256": "3f1e6b6f2e35c30b49b6bd8f71bd0e6e7edb2561aaaf90850ed8f6843545b5b6"
+    },
+    {
+      "sensor": "camera_15",
+      "view": "view_1",
+      "role": "reference",
+      "position": 4,
+      "repo_path": "camera_15/view_1/capture_000005.png",
+      "local_path": "camera_15/view_1/capture_000005.png",
+      "bytes": 3262222,
+      "sha256": "fcc999db56dafa5ccc2c95eb16313c7ce8929115565b68fea8504f4494bf0e03"
+    },
+    {
+      "sensor": "camera_15",
+      "view": "view_2",
+      "role": "query",
+      "position": 0,
+      "repo_path": "camera_15/view_2/capture_000001.png",
+      "local_path": "camera_15/view_2/capture_000001.png",
+      "bytes": 3084639,
+      "sha256": "201b1e9b40ab6252eeca8d8118780cfaf07071f87459573ae07ed042364e62ae"
+    },
+    {
+      "sensor": "camera_15",
+      "view": "view_2",
+      "role": "query",
+      "position": 1,
+      "repo_path": "camera_15/view_2/capture_000002.png",
+      "local_path": "camera_15/view_2/capture_000002.png",
+      "bytes": 3100953,
+      "sha256": "197a39bbc372fdccbf731558f4f11ed0940a5d00172ef2468b29ede12e349dab"
+    },
+    {
+      "sensor": "camera_15",
+      "view": "view_2",
+      "role": "query",
+      "position": 2,
+      "repo_path": "camera_15/view_2/capture_000003.png",
+      "local_path": "camera_15/view_2/capture_000003.png",
+      "bytes": 2951747,
+      "sha256": "7e623b766189ab44ee9db08440d1ba10f477682116627ee3589562fc77efef2b"
+    },
+    {
+      "sensor": "camera_15",
+      "view": "view_2",
+      "role": "query",
+      "position": 3,
+      "repo_path": "camera_15/view_2/capture_000004.png",
+      "local_path": "camera_15/view_2/capture_000004.png",
+      "bytes": 3307894,
+      "sha256": "8c5792820dc7394ca0e73f744dfe8a71e7ef7f1953be056ab5ff242b2645d4a9"
+    },
+    {
+      "sensor": "camera_16",
+      "view": "view_1",
+      "role": "reference",
+      "position": 0,
+      "repo_path": "camera_16/view_1/capture_000001.png",
+      "local_path": "camera_16/view_1/capture_000001.png",
+      "bytes": 3266501,
+      "sha256": "9a7a91f6dee5e81e49eaa9dd9d75c6d39436ecc544eb2d4c4b351c2c0821fb7e"
+    },
+    {
+      "sensor": "camera_16",
+      "view": "view_1",
+      "role": "reference",
+      "position": 1,
+      "repo_path": "camera_16/view_1/capture_000002.png",
+      "local_path": "camera_16/view_1/capture_000002.png",
+      "bytes": 3153650,
+      "sha256": "2cd1a79c7cba6d153b47fc35a30f7aa1c3a270d557e2f8e85290b1af3c76793d"
+    },
+    {
+      "sensor": "camera_16",
+      "view": "view_1",
+      "role": "reference",
+      "position": 2,
+      "repo_path": "camera_16/view_1/capture_000003.png",
+      "local_path": "camera_16/view_1/capture_000003.png",
+      "bytes": 3116580,
+      "sha256": "dc2d70bc7df7a04e27e6f86ad3a410b592c07fd61cb4f4653f633b96e4432385"
+    },
+    {
+      "sensor": "camera_16",
+      "view": "view_1",
+      "role": "reference",
+      "position": 3,
+      "repo_path": "camera_16/view_1/capture_000004.png",
+      "local_path": "camera_16/view_1/capture_000004.png",
+      "bytes": 3051188,
+      "sha256": "c10d67ec831872d9c1a2123ae54fadb13976be422e06fc8ad6d0b97c51cdf0b8"
+    },
+    {
+      "sensor": "camera_16",
+      "view": "view_1",
+      "role": "reference",
+      "position": 4,
+      "repo_path": "camera_16/view_1/capture_000005.png",
+      "local_path": "camera_16/view_1/capture_000005.png",
+      "bytes": 3067197,
+      "sha256": "5d5e8717138b3552c3df78bfe7b6655e5076dddce86c448214bf47dd8adf2088"
+    },
+    {
+      "sensor": "camera_16",
+      "view": "view_2",
+      "role": "query",
+      "position": 0,
+      "repo_path": "camera_16/view_2/capture_000001.png",
+      "local_path": "camera_16/view_2/capture_000001.png",
+      "bytes": 3367340,
+      "sha256": "e5b05ff6aeef8739a6943965a24a9e7d643fb84093a2bf3b03185cb0de4cab16"
+    },
+    {
+      "sensor": "camera_16",
+      "view": "view_2",
+      "role": "query",
+      "position": 1,
+      "repo_path": "camera_16/view_2/capture_000002.png",
+      "local_path": "camera_16/view_2/capture_000002.png",
+      "bytes": 3336894,
+      "sha256": "8c89fbb7c279b64584bf78ede9ec7968e2cb55868e03136775167967e423d9d8"
+    },
+    {
+      "sensor": "camera_16",
+      "view": "view_2",
+      "role": "query",
+      "position": 2,
+      "repo_path": "camera_16/view_2/capture_000003.png",
+      "local_path": "camera_16/view_2/capture_000003.png",
+      "bytes": 3346893,
+      "sha256": "15a23277cbb71159631ac6e44181be5b85ce2b2c017f449e9f46d948d8f9f760"
+    },
+    {
+      "sensor": "camera_16",
+      "view": "view_2",
+      "role": "query",
+      "position": 3,
+      "repo_path": "camera_16/view_2/capture_000004.png",
+      "local_path": "camera_16/view_2/capture_000004.png",
+      "bytes": 3333025,
+      "sha256": "eae41c03b778af1b9fecd7d028f5a0c713589ef25b7b69b572801460965fd346"
+    },
+    {
+      "sensor": "camera_22",
+      "view": "view_1",
+      "role": "reference",
+      "position": 0,
+      "repo_path": "camera_22/view_1/capture_000000.png",
+      "local_path": "camera_22/view_1/capture_000000.png",
+      "bytes": 3173348,
+      "sha256": "2c1f4541bb840adff1b424cd7de9d1d79b229bcb40fcc042f12979c140b599a6"
+    },
+    {
+      "sensor": "camera_22",
+      "view": "view_1",
+      "role": "reference",
+      "position": 1,
+      "repo_path": "camera_22/view_1/capture_000001.png",
+      "local_path": "camera_22/view_1/capture_000001.png",
+      "bytes": 3210593,
+      "sha256": "804da8e0f999d2fc0b277b6a1eb9eecf87b1474b3abc4b13c9cd5cb9c87e0537"
+    },
+    {
+      "sensor": "camera_22",
+      "view": "view_1",
+      "role": "reference",
+      "position": 2,
+      "repo_path": "camera_22/view_1/capture_000002.png",
+      "local_path": "camera_22/view_1/capture_000002.png",
+      "bytes": 3150395,
+      "sha256": "c3355f99729450a76be1c4eb4ead7ad53b50750350cbcc7e1423e5b7e01e13a7"
+    },
+    {
+      "sensor": "camera_22",
+      "view": "view_1",
+      "role": "reference",
+      "position": 3,
+      "repo_path": "camera_22/view_1/capture_000003.png",
+      "local_path": "camera_22/view_1/capture_000003.png",
+      "bytes": 3094180,
+      "sha256": "49fc30cfb00a7a71df46af666eeb37af69d17a539aecfa88193c9535cee2b2c9"
+    },
+    {
+      "sensor": "camera_22",
+      "view": "view_1",
+      "role": "reference",
+      "position": 4,
+      "repo_path": "camera_22/view_1/capture_000004.png",
+      "local_path": "camera_22/view_1/capture_000004.png",
+      "bytes": 2840394,
+      "sha256": "aec48e87a8520573b8c9facd5491c3625aea6207afe7652e1dcbefbeaf557e86"
+    },
+    {
+      "sensor": "camera_22",
+      "view": "view_2",
+      "role": "query",
+      "position": 0,
+      "repo_path": "camera_22/view_2/capture_000000.png",
+      "local_path": "camera_22/view_2/capture_000000.png",
+      "bytes": 3097836,
+      "sha256": "b1121436477c7b184eafd927b3fb6fcbf4cc170bd688d86997b53e12e3054161"
+    },
+    {
+      "sensor": "camera_22",
+      "view": "view_2",
+      "role": "query",
+      "position": 1,
+      "repo_path": "camera_22/view_2/capture_000001.png",
+      "local_path": "camera_22/view_2/capture_000001.png",
+      "bytes": 3062515,
+      "sha256": "b954c4ca1efacef048f55f0cf7c9937a9f7a19fed5b9d8801a367159e1e7ad67"
+    },
+    {
+      "sensor": "camera_22",
+      "view": "view_2",
+      "role": "query",
+      "position": 2,
+      "repo_path": "camera_22/view_2/capture_000002.png",
+      "local_path": "camera_22/view_2/capture_000002.png",
+      "bytes": 3101885,
+      "sha256": "aa5d23fb0686fef832f0cc079d995e22cace0679d7b0a5628cc0e1a5cfffbc5a"
+    },
+    {
+      "sensor": "camera_22",
+      "view": "view_2",
+      "role": "query",
+      "position": 3,
+      "repo_path": "camera_22/view_2/capture_000003.png",
+      "local_path": "camera_22/view_2/capture_000003.png",
+      "bytes": 3030657,
+      "sha256": "cb8124fefc6a3235551cf3f6cc951a681798ffb2bc41125bdb279134b6da3e51"
+    },
+    {
+      "sensor": "camera_23",
+      "view": "view_1",
+      "role": "reference",
+      "position": 0,
+      "repo_path": "camera_23/view_1/capture_000000.png",
+      "local_path": "camera_23/view_1/capture_000000.png",
+      "bytes": 3135896,
+      "sha256": "86dbbf11a93b2199369595f3b68eef8c7955a0c1bfc116d9cb1722ee9f4f4c37"
+    },
+    {
+      "sensor": "camera_23",
+      "view": "view_1",
+      "role": "reference",
+      "position": 1,
+      "repo_path": "camera_23/view_1/capture_000001.png",
+      "local_path": "camera_23/view_1/capture_000001.png",
+      "bytes": 3129858,
+      "sha256": "6340d3ae7d999da840788fbb377789dd59f6fa5990bf42c98752ed0d1c8c3344"
+    },
+    {
+      "sensor": "camera_23",
+      "view": "view_1",
+      "role": "reference",
+      "position": 2,
+      "repo_path": "camera_23/view_1/capture_000002.png",
+      "local_path": "camera_23/view_1/capture_000002.png",
+      "bytes": 3141833,
+      "sha256": "6dde5b21f0e9f99a122aa834d258bde9e67d1a394a43e6dbe7ea85e5a75db26b"
+    },
+    {
+      "sensor": "camera_23",
+      "view": "view_1",
+      "role": "reference",
+      "position": 3,
+      "repo_path": "camera_23/view_1/capture_000003.png",
+      "local_path": "camera_23/view_1/capture_000003.png",
+      "bytes": 2701467,
+      "sha256": "74408319fe48b5ae74d0a34615ffc174054215e1964b77e147818d6e7bbe389d"
+    },
+    {
+      "sensor": "camera_23",
+      "view": "view_1",
+      "role": "reference",
+      "position": 4,
+      "repo_path": "camera_23/view_1/capture_000004.png",
+      "local_path": "camera_23/view_1/capture_000004.png",
+      "bytes": 2713889,
+      "sha256": "0533866c8003cc09b6f5e044be5eed18dad27499777c30ef647c93808a9ede2a"
+    },
+    {
+      "sensor": "camera_23",
+      "view": "view_2",
+      "role": "query",
+      "position": 0,
+      "repo_path": "camera_23/view_2/capture_000000.png",
+      "local_path": "camera_23/view_2/capture_000000.png",
+      "bytes": 3024502,
+      "sha256": "65c162d676332bdd8888a4542cb2af939bac19882f0359777169de6747b89ed1"
+    },
+    {
+      "sensor": "camera_23",
+      "view": "view_2",
+      "role": "query",
+      "position": 1,
+      "repo_path": "camera_23/view_2/capture_000001.png",
+      "local_path": "camera_23/view_2/capture_000001.png",
+      "bytes": 2985388,
+      "sha256": "60753c2450c169c40f0251d297366b682fcbec52dd77eeb7a2d1c3c678637d6c"
+    },
+    {
+      "sensor": "camera_23",
+      "view": "view_2",
+      "role": "query",
+      "position": 2,
+      "repo_path": "camera_23/view_2/capture_000002.png",
+      "local_path": "camera_23/view_2/capture_000002.png",
+      "bytes": 2834335,
+      "sha256": "61486097033a34b8010b789115a7d42daf1ade4cb34ee586430f5336d296a654"
+    },
+    {
+      "sensor": "camera_23",
+      "view": "view_2",
+      "role": "query",
+      "position": 3,
+      "repo_path": "camera_23/view_2/capture_000003.png",
+      "local_path": "camera_23/view_2/capture_000003.png",
+      "bytes": 2648314,
+      "sha256": "0bf75bf20bcdb62b5af436b9f7b1a1db6055bd565f9b137ad6dc4a4e16c168ed"
+    },
+    {
+      "sensor": "camera_25",
+      "view": "view_1",
+      "role": "reference",
+      "position": 0,
+      "repo_path": "camera_25/view_1/capture_000000.png",
+      "local_path": "camera_25/view_1/capture_000000.png",
+      "bytes": 2813182,
+      "sha256": "d933e40ef0606f34079766396d60797c42a1560e3f7f55adfd0ed09d28d01334"
+    },
+    {
+      "sensor": "camera_25",
+      "view": "view_1",
+      "role": "reference",
+      "position": 1,
+      "repo_path": "camera_25/view_1/capture_000001.png",
+      "local_path": "camera_25/view_1/capture_000001.png",
+      "bytes": 3078027,
+      "sha256": "da2bc5c9b4de50840f55592f189334b8d1922731c05eb4ed205205c45fedc07e"
+    },
+    {
+      "sensor": "camera_25",
+      "view": "view_1",
+      "role": "reference",
+      "position": 2,
+      "repo_path": "camera_25/view_1/capture_000002.png",
+      "local_path": "camera_25/view_1/capture_000002.png",
+      "bytes": 3003075,
+      "sha256": "41649f26d896eaf66143313e706674064db1ba6633a85dbe920af581cad958e1"
+    },
+    {
+      "sensor": "camera_25",
+      "view": "view_1",
+      "role": "reference",
+      "position": 3,
+      "repo_path": "camera_25/view_1/capture_000003.png",
+      "local_path": "camera_25/view_1/capture_000003.png",
+      "bytes": 2767564,
+      "sha256": "126e990346545fcd12fa83756508ca2779a70472782947f85a4293850200e4f2"
+    },
+    {
+      "sensor": "camera_25",
+      "view": "view_1",
+      "role": "reference",
+      "position": 4,
+      "repo_path": "camera_25/view_1/capture_000004.png",
+      "local_path": "camera_25/view_1/capture_000004.png",
+      "bytes": 2876874,
+      "sha256": "c9649c5625d864ac692c1e87ce0394247e1934999eab0de2aab1d4819fc464fc"
+    },
+    {
+      "sensor": "camera_25",
+      "view": "view_2",
+      "role": "query",
+      "position": 0,
+      "repo_path": "camera_25/view_2/capture_000000.png",
+      "local_path": "camera_25/view_2/capture_000000.png",
+      "bytes": 3131555,
+      "sha256": "b7056b1ce1c37ab53fc91eee3e9e9a763919b7c42febccff857f02423e363332"
+    },
+    {
+      "sensor": "camera_25",
+      "view": "view_2",
+      "role": "query",
+      "position": 1,
+      "repo_path": "camera_25/view_2/capture_000001.png",
+      "local_path": "camera_25/view_2/capture_000001.png",
+      "bytes": 3241341,
+      "sha256": "35c08a604760088b5391d43bedd3159633e95296a7fa97912ef97ff54c4af69b"
+    },
+    {
+      "sensor": "camera_25",
+      "view": "view_2",
+      "role": "query",
+      "position": 2,
+      "repo_path": "camera_25/view_2/capture_000002.png",
+      "local_path": "camera_25/view_2/capture_000002.png",
+      "bytes": 3504984,
+      "sha256": "db27ff8796ab3e1861b17128d92adfb9654765e36b575f3ccd080f8c6b5fa2ab"
+    },
+    {
+      "sensor": "camera_25",
+      "view": "view_2",
+      "role": "query",
+      "position": 3,
+      "repo_path": "camera_25/view_2/capture_000003.png",
+      "local_path": "camera_25/view_2/capture_000003.png",
+      "bytes": 3032913,
+      "sha256": "6b60bce0c31eedde1387881e574bb786940696efc7b9830da22e6393ff0adc12"
+    },
+    {
+      "sensor": "camera_26",
+      "view": "view_1",
+      "role": "reference",
+      "position": 0,
+      "repo_path": "camera_26/view_1/capture_000000.png",
+      "local_path": "camera_26/view_1/capture_000000.png",
+      "bytes": 3131458,
+      "sha256": "d6b38229232a28b930c33108787e04a9309a869eb25dc4a5e015e58274d0ba88"
+    },
+    {
+      "sensor": "camera_26",
+      "view": "view_1",
+      "role": "reference",
+      "position": 1,
+      "repo_path": "camera_26/view_1/capture_000001.png",
+      "local_path": "camera_26/view_1/capture_000001.png",
+      "bytes": 3022004,
+      "sha256": "28d0c57c34c973cf8215a350f3c1a41a64913c9ecb52fe59d6cf5ca817e7de06"
+    },
+    {
+      "sensor": "camera_26",
+      "view": "view_1",
+      "role": "reference",
+      "position": 2,
+      "repo_path": "camera_26/view_1/capture_000002.png",
+      "local_path": "camera_26/view_1/capture_000002.png",
+      "bytes": 2877748,
+      "sha256": "1b437f1185ec830399b9304e3d6797c451c402160f7dc1b4c9cdc75ed6e386ca"
+    },
+    {
+      "sensor": "camera_26",
+      "view": "view_1",
+      "role": "reference",
+      "position": 3,
+      "repo_path": "camera_26/view_1/capture_000003.png",
+      "local_path": "camera_26/view_1/capture_000003.png",
+      "bytes": 3199388,
+      "sha256": "f63a56ce45c72cd703db64bf59e96758f57b457790058e6aae5116e4015603c1"
+    },
+    {
+      "sensor": "camera_26",
+      "view": "view_1",
+      "role": "reference",
+      "position": 4,
+      "repo_path": "camera_26/view_1/capture_000004.png",
+      "local_path": "camera_26/view_1/capture_000004.png",
+      "bytes": 3162005,
+      "sha256": "b6452682f67c8d2737d6a24fb954321415d101c64fb93b13d8259ec22dd56822"
+    },
+    {
+      "sensor": "camera_26",
+      "view": "view_2",
+      "role": "query",
+      "position": 0,
+      "repo_path": "camera_26/view_2/capture_000000.png",
+      "local_path": "camera_26/view_2/capture_000000.png",
+      "bytes": 2963583,
+      "sha256": "5ccad4607d530192bae7e2d114d6dffca48065098620ab0529373d238843abda"
+    },
+    {
+      "sensor": "camera_26",
+      "view": "view_2",
+      "role": "query",
+      "position": 1,
+      "repo_path": "camera_26/view_2/capture_000001.png",
+      "local_path": "camera_26/view_2/capture_000001.png",
+      "bytes": 2892071,
+      "sha256": "ded1b09861bbafc17b89a54fd1a4e4a4b45463f921d3fb3fffcbab486c34e834"
+    },
+    {
+      "sensor": "camera_26",
+      "view": "view_2",
+      "role": "query",
+      "position": 2,
+      "repo_path": "camera_26/view_2/capture_000002.png",
+      "local_path": "camera_26/view_2/capture_000002.png",
+      "bytes": 2947426,
+      "sha256": "8cf11780785d88bb01dc5696b4641b1190020246f87256a17764a1195ef44ff6"
+    },
+    {
+      "sensor": "camera_26",
+      "view": "view_2",
+      "role": "query",
+      "position": 3,
+      "repo_path": "camera_26/view_2/capture_000003.png",
+      "local_path": "camera_26/view_2/capture_000003.png",
+      "bytes": 2725539,
+      "sha256": "8b059a6c7e149fff828ece421fe2450623ff8ae7ca4a71f6bb2e8281d7dde611"
+    },
+    {
+      "sensor": "camera_27",
+      "view": "view_1",
+      "role": "reference",
+      "position": 0,
+      "repo_path": "camera_27/view_1/capture_000000.png",
+      "local_path": "camera_27/view_1/capture_000000.png",
+      "bytes": 3168766,
+      "sha256": "b52751581e654fa8683a8bb7a42c6e87bea6a44969f7237d50bdacb120983bde"
+    },
+    {
+      "sensor": "camera_27",
+      "view": "view_1",
+      "role": "reference",
+      "position": 1,
+      "repo_path": "camera_27/view_1/capture_000001.png",
+      "local_path": "camera_27/view_1/capture_000001.png",
+      "bytes": 3163266,
+      "sha256": "832636bf90acf953a88c6be6946d044f717528795c2cdba6d2725f5272fdba8e"
+    },
+    {
+      "sensor": "camera_27",
+      "view": "view_1",
+      "role": "reference",
+      "position": 2,
+      "repo_path": "camera_27/view_1/capture_000002.png",
+      "local_path": "camera_27/view_1/capture_000002.png",
+      "bytes": 3167263,
+      "sha256": "f6facdc49beb2314a2a4f0ae3fc25a43d1465eb0b38142ac9061f669add4cee5"
+    },
+    {
+      "sensor": "camera_27",
+      "view": "view_1",
+      "role": "reference",
+      "position": 3,
+      "repo_path": "camera_27/view_1/capture_000003.png",
+      "local_path": "camera_27/view_1/capture_000003.png",
+      "bytes": 3163459,
+      "sha256": "7e61748fc48ec37d84c767bd15014e3ea59f090f7e85d5a3d5552e8007d9a1ce"
+    },
+    {
+      "sensor": "camera_27",
+      "view": "view_1",
+      "role": "reference",
+      "position": 4,
+      "repo_path": "camera_27/view_1/capture_000004.png",
+      "local_path": "camera_27/view_1/capture_000004.png",
+      "bytes": 3164312,
+      "sha256": "b4b4e34893094354aeda11c41ed2d4492c52cafac83c4551dbae3edfb625cca8"
+    },
+    {
+      "sensor": "camera_27",
+      "view": "view_2",
+      "role": "query",
+      "position": 0,
+      "repo_path": "camera_27/view_2/capture_000000.png",
+      "local_path": "camera_27/view_2/capture_000000.png",
+      "bytes": 3246614,
+      "sha256": "899dfc4aaec242c081e41e8e4eefa73a964b5b51b085ca7b10c33b09cc3069b2"
+    },
+    {
+      "sensor": "camera_27",
+      "view": "view_2",
+      "role": "query",
+      "position": 1,
+      "repo_path": "camera_27/view_2/capture_000001.png",
+      "local_path": "camera_27/view_2/capture_000001.png",
+      "bytes": 3231217,
+      "sha256": "bbb8a0f85e5a06565f6c9e011df7a52f508b91facbfe64feb798fd577b12ffb8"
+    },
+    {
+      "sensor": "camera_27",
+      "view": "view_2",
+      "role": "query",
+      "position": 2,
+      "repo_path": "camera_27/view_2/capture_000002.png",
+      "local_path": "camera_27/view_2/capture_000002.png",
+      "bytes": 3234690,
+      "sha256": "59c5bbd809ed7aab68e3d7ed465bcb9bbe4b3eee45cd90f4e947456b496dae3e"
+    },
+    {
+      "sensor": "camera_27",
+      "view": "view_2",
+      "role": "query",
+      "position": 3,
+      "repo_path": "camera_27/view_2/capture_000003.png",
+      "local_path": "camera_27/view_2/capture_000003.png",
+      "bytes": 3379952,
+      "sha256": "e46ac1f80e379d4c52e5e1dbe6f84a80f575a67181c5cb0dc256bd3b8add99fe"
+    },
+    {
+      "sensor": "camera_30",
+      "view": "view_1",
+      "role": "reference",
+      "position": 0,
+      "repo_path": "camera_30/view_1/capture_000000.png",
+      "local_path": "camera_30/view_1/capture_000000.png",
+      "bytes": 2539110,
+      "sha256": "5acd394119daf2014d1dc9a0d0c2844a1f338c51f589097b73c963d3a88c4e8d"
+    },
+    {
+      "sensor": "camera_30",
+      "view": "view_1",
+      "role": "reference",
+      "position": 1,
+      "repo_path": "camera_30/view_1/capture_000001.png",
+      "local_path": "camera_30/view_1/capture_000001.png",
+      "bytes": 2732658,
+      "sha256": "a4a30bc7b5ad2f3de6bf70ebb1eb191a91fd56b703ce1e2260fb19db27e11036"
+    },
+    {
+      "sensor": "camera_30",
+      "view": "view_1",
+      "role": "reference",
+      "position": 2,
+      "repo_path": "camera_30/view_1/capture_000002.png",
+      "local_path": "camera_30/view_1/capture_000002.png",
+      "bytes": 2753953,
+      "sha256": "2d09f7d92abb05a35b82a92db386d5cdd36d840bf68a9bb82f7302633b3b97b8"
+    },
+    {
+      "sensor": "camera_30",
+      "view": "view_1",
+      "role": "reference",
+      "position": 3,
+      "repo_path": "camera_30/view_1/capture_000003.png",
+      "local_path": "camera_30/view_1/capture_000003.png",
+      "bytes": 2840914,
+      "sha256": "3794a473e430d9d39c97f546e1a5256f19ab26b1f023b3a33aee2983be7055dd"
+    },
+    {
+      "sensor": "camera_30",
+      "view": "view_1",
+      "role": "reference",
+      "position": 4,
+      "repo_path": "camera_30/view_1/capture_000004.png",
+      "local_path": "camera_30/view_1/capture_000004.png",
+      "bytes": 2675787,
+      "sha256": "697dcd7cc00fc5e528bee93d300b044c521ef2b9e7ee0c065da2b53bc21b1931"
+    },
+    {
+      "sensor": "camera_30",
+      "view": "view_2",
+      "role": "query",
+      "position": 0,
+      "repo_path": "camera_30/view_2/capture_000000.png",
+      "local_path": "camera_30/view_2/capture_000000.png",
+      "bytes": 3316161,
+      "sha256": "ad1f2f4c7db74716fbd3f50cfef50744eedcfd5595480522dd3bbc5a745c3ea3"
+    },
+    {
+      "sensor": "camera_30",
+      "view": "view_2",
+      "role": "query",
+      "position": 1,
+      "repo_path": "camera_30/view_2/capture_000001.png",
+      "local_path": "camera_30/view_2/capture_000001.png",
+      "bytes": 3309825,
+      "sha256": "5d6cca96dcd3c24c7fad4c9cf928002ca3956be6bf06d62dfdfec7ebd8caa13d"
+    },
+    {
+      "sensor": "camera_30",
+      "view": "view_2",
+      "role": "query",
+      "position": 2,
+      "repo_path": "camera_30/view_2/capture_000002.png",
+      "local_path": "camera_30/view_2/capture_000002.png",
+      "bytes": 3313031,
+      "sha256": "2d5a7e2ef573f4c5725643996f713fb4191626fa577faf1c96e118b316f65baa"
+    },
+    {
+      "sensor": "camera_30",
+      "view": "view_2",
+      "role": "query",
+      "position": 3,
+      "repo_path": "camera_30/view_2/capture_000003.png",
+      "local_path": "camera_30/view_2/capture_000003.png",
+      "bytes": 3338483,
+      "sha256": "83a5f488c5b7e8de974688e5a27e0432ac92abc5618118b2836f1d4848212543"
+    },
+    {
+      "sensor": "camera_32",
+      "view": "view_1",
+      "role": "reference",
+      "position": 0,
+      "repo_path": "camera_32/view_1/capture_000000.png",
+      "local_path": "camera_32/view_1/capture_000000.png",
+      "bytes": 2849484,
+      "sha256": "ed5b75179ec10ccbe1fc3d935311dbccb15ef5509f8f1a3be8d24292056c4fcd"
+    },
+    {
+      "sensor": "camera_32",
+      "view": "view_1",
+      "role": "reference",
+      "position": 1,
+      "repo_path": "camera_32/view_1/capture_000001.png",
+      "local_path": "camera_32/view_1/capture_000001.png",
+      "bytes": 2180213,
+      "sha256": "8c1b4895cb3e6f7d557eaf0a50d2f1946a83f94b7dbe264b670e2f636a0d4b06"
+    },
+    {
+      "sensor": "camera_32",
+      "view": "view_1",
+      "role": "reference",
+      "position": 2,
+      "repo_path": "camera_32/view_1/capture_000002.png",
+      "local_path": "camera_32/view_1/capture_000002.png",
+      "bytes": 2382564,
+      "sha256": "991704fd91666a4e9ee9421f8d9538ad93dcaf5a38a6d787dcf2029d8e68ab46"
+    },
+    {
+      "sensor": "camera_32",
+      "view": "view_1",
+      "role": "reference",
+      "position": 3,
+      "repo_path": "camera_32/view_1/capture_000003.png",
+      "local_path": "camera_32/view_1/capture_000003.png",
+      "bytes": 2768605,
+      "sha256": "f415c80e5d7dcaa403bace48b8d2d6741150c10f5010305a2ec98cfcc7a2dac9"
+    },
+    {
+      "sensor": "camera_32",
+      "view": "view_1",
+      "role": "reference",
+      "position": 4,
+      "repo_path": "camera_32/view_1/capture_000004.png",
+      "local_path": "camera_32/view_1/capture_000004.png",
+      "bytes": 2790910,
+      "sha256": "85d0bb4ef08366cc6875d78fed2ee75dabad95935c87449bbe0c851fbaa6ebb0"
+    },
+    {
+      "sensor": "camera_32",
+      "view": "view_2",
+      "role": "query",
+      "position": 0,
+      "repo_path": "camera_32/view_2/capture_000000.png",
+      "local_path": "camera_32/view_2/capture_000000.png",
+      "bytes": 3010144,
+      "sha256": "73d1f6c9b23aa424809e6ef36781e19cd0ee06c851c21930e3c8b5b3b7e944ab"
+    },
+    {
+      "sensor": "camera_32",
+      "view": "view_2",
+      "role": "query",
+      "position": 1,
+      "repo_path": "camera_32/view_2/capture_000001.png",
+      "local_path": "camera_32/view_2/capture_000001.png",
+      "bytes": 3136998,
+      "sha256": "870de1f561b1921fd1c02bc6d25234bab2ad0bae467bc15092ac65326d5ad916"
+    },
+    {
+      "sensor": "camera_32",
+      "view": "view_2",
+      "role": "query",
+      "position": 2,
+      "repo_path": "camera_32/view_2/capture_000002.png",
+      "local_path": "camera_32/view_2/capture_000002.png",
+      "bytes": 2976394,
+      "sha256": "6fd329cce742a95e2600f2dd1a1da8dd23fcc654c80226f3f393beb2a512b475"
+    },
+    {
+      "sensor": "camera_32",
+      "view": "view_2",
+      "role": "query",
+      "position": 3,
+      "repo_path": "camera_32/view_2/capture_000003.png",
+      "local_path": "camera_32/view_2/capture_000003.png",
+      "bytes": 2987507,
+      "sha256": "60f4243c658e092e9b7b45d0d3ba8d154d22c48315efe102e1a02e650a8f86b4"
+    },
+    {
+      "sensor": "camera_33",
+      "view": "view_1",
+      "role": "reference",
+      "position": 0,
+      "repo_path": "camera_33/view_1/capture_000000.png",
+      "local_path": "camera_33/view_1/capture_000000.png",
+      "bytes": 2600966,
+      "sha256": "1dbd088a7833f2a9258760b460b11a2ec35585c63eb5aaae0bcfc72feed13708"
+    },
+    {
+      "sensor": "camera_33",
+      "view": "view_1",
+      "role": "reference",
+      "position": 1,
+      "repo_path": "camera_33/view_1/capture_000001.png",
+      "local_path": "camera_33/view_1/capture_000001.png",
+      "bytes": 2608442,
+      "sha256": "760a6b50f34e9d7813b3be3e748427cdb905b09aaebbf4b4a8f96a3a868c4545"
+    },
+    {
+      "sensor": "camera_33",
+      "view": "view_1",
+      "role": "reference",
+      "position": 2,
+      "repo_path": "camera_33/view_1/capture_000002.png",
+      "local_path": "camera_33/view_1/capture_000002.png",
+      "bytes": 2633602,
+      "sha256": "fb6a1ef71346adc9cf106c0dd926e45871f4b3897deee2deee8bca4c420a22e7"
+    },
+    {
+      "sensor": "camera_33",
+      "view": "view_1",
+      "role": "reference",
+      "position": 3,
+      "repo_path": "camera_33/view_1/capture_000003.png",
+      "local_path": "camera_33/view_1/capture_000003.png",
+      "bytes": 2742322,
+      "sha256": "43b69e43d0b01555fc23f194ee2b29cf710211889e109f54ffa0fa2cbe4e28f6"
+    },
+    {
+      "sensor": "camera_33",
+      "view": "view_1",
+      "role": "reference",
+      "position": 4,
+      "repo_path": "camera_33/view_1/capture_000004.png",
+      "local_path": "camera_33/view_1/capture_000004.png",
+      "bytes": 2683490,
+      "sha256": "d4748c82f54d90b3ed7108e837e7e2e7255382fc14278d26e12bda3d78f22fb3"
+    },
+    {
+      "sensor": "camera_33",
+      "view": "view_2",
+      "role": "query",
+      "position": 0,
+      "repo_path": "camera_33/view_2/capture_000000.png",
+      "local_path": "camera_33/view_2/capture_000000.png",
+      "bytes": 3236316,
+      "sha256": "75e2230325b06bfe514cc7dd213139d58c80baadc1ddf66c0f9d766c2807c1ce"
+    },
+    {
+      "sensor": "camera_33",
+      "view": "view_2",
+      "role": "query",
+      "position": 1,
+      "repo_path": "camera_33/view_2/capture_000001.png",
+      "local_path": "camera_33/view_2/capture_000001.png",
+      "bytes": 3212276,
+      "sha256": "474969dc8f03c9c5c7cf95c4dbc7e7d17133bc8d2a2ffc82ab27ff972acc0453"
+    },
+    {
+      "sensor": "camera_33",
+      "view": "view_2",
+      "role": "query",
+      "position": 2,
+      "repo_path": "camera_33/view_2/capture_000002.png",
+      "local_path": "camera_33/view_2/capture_000002.png",
+      "bytes": 3211005,
+      "sha256": "ceb5ba70200e1b418a1d1eb3b73dfd91d5804bc8d2543ad29edc731c508f5c2a"
+    },
+    {
+      "sensor": "camera_33",
+      "view": "view_2",
+      "role": "query",
+      "position": 3,
+      "repo_path": "camera_33/view_2/capture_000003.png",
+      "local_path": "camera_33/view_2/capture_000003.png",
+      "bytes": 3068520,
+      "sha256": "cf544b971aefc664a07cd983b66fc0191e1c110917ccd9b11800b0ba46473326"
+    },
+    {
+      "sensor": "camera_35",
+      "view": "view_1",
+      "role": "reference",
+      "position": 0,
+      "repo_path": "camera_35/view_1/capture_000000.png",
+      "local_path": "camera_35/view_1/capture_000000.png",
+      "bytes": 2928222,
+      "sha256": "de10540ad83344af1c90533c41ffced8a659dcda1d6a7ecdc66eac7b5516e4ea"
+    },
+    {
+      "sensor": "camera_35",
+      "view": "view_1",
+      "role": "reference",
+      "position": 1,
+      "repo_path": "camera_35/view_1/capture_000001.png",
+      "local_path": "camera_35/view_1/capture_000001.png",
+      "bytes": 2945810,
+      "sha256": "5aa6cff38aa97a37d71426d82c50472eb347aba7e0c3db63b96514718e6a8365"
+    },
+    {
+      "sensor": "camera_35",
+      "view": "view_1",
+      "role": "reference",
+      "position": 2,
+      "repo_path": "camera_35/view_1/capture_000002.png",
+      "local_path": "camera_35/view_1/capture_000002.png",
+      "bytes": 2963833,
+      "sha256": "49f60391d6bea0992eec96e9f0d90092a4ae7fb809761b8f2c7910f7aa2481b3"
+    },
+    {
+      "sensor": "camera_35",
+      "view": "view_1",
+      "role": "reference",
+      "position": 3,
+      "repo_path": "camera_35/view_1/capture_000003.png",
+      "local_path": "camera_35/view_1/capture_000003.png",
+      "bytes": 2812163,
+      "sha256": "8507e4659a4977000cf9b9d696cee9df810b14eb7e60008f6f865540bd569581"
+    },
+    {
+      "sensor": "camera_35",
+      "view": "view_1",
+      "role": "reference",
+      "position": 4,
+      "repo_path": "camera_35/view_1/capture_000004.png",
+      "local_path": "camera_35/view_1/capture_000004.png",
+      "bytes": 2910722,
+      "sha256": "c69e664a8ecd18ecaa40b42ebac950af18cbe5992b08529d844f908b240e64d9"
+    },
+    {
+      "sensor": "camera_35",
+      "view": "view_2",
+      "role": "query",
+      "position": 0,
+      "repo_path": "camera_35/view_2/capture_000000.png",
+      "local_path": "camera_35/view_2/capture_000000.png",
+      "bytes": 3243264,
+      "sha256": "ec95b096b9365200f65e648ea48cf8499558050c33a832c1b1fe13c90705e605"
+    },
+    {
+      "sensor": "camera_35",
+      "view": "view_2",
+      "role": "query",
+      "position": 1,
+      "repo_path": "camera_35/view_2/capture_000001.png",
+      "local_path": "camera_35/view_2/capture_000001.png",
+      "bytes": 2731052,
+      "sha256": "a75ab6bd028ff0f9de2ac7014ecf1b1ba4769c13aa4e16c4cde788643092282c"
+    },
+    {
+      "sensor": "camera_35",
+      "view": "view_2",
+      "role": "query",
+      "position": 2,
+      "repo_path": "camera_35/view_2/capture_000002.png",
+      "local_path": "camera_35/view_2/capture_000002.png",
+      "bytes": 3250163,
+      "sha256": "d0e52f5f49f11cb90f85ced81d14607bfc9f4a008a4fdca429ecf906f9934976"
+    },
+    {
+      "sensor": "camera_35",
+      "view": "view_2",
+      "role": "query",
+      "position": 3,
+      "repo_path": "camera_35/view_2/capture_000003.png",
+      "local_path": "camera_35/view_2/capture_000003.png",
+      "bytes": 3278287,
+      "sha256": "c01df885d6b1ad1661fa30d21e6cc7f798db73b5be83396f74459bb78023cccc"
+    }
+  ]
+}

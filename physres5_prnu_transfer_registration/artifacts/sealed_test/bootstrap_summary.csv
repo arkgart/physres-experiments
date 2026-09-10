@@ -1,0 +1,11 @@
+endpoint,estimate,lo95,hi95,n_devices,treatment,baseline
+adaptive_stress,0.1375,0.09375,0.18541666666666667,20,webcam_empirical_cutoff,classic_ncc
+adaptive_clean,0.2375,0.15,0.325,20,webcam_empirical_cutoff,classic_ncc
+adaptive_jpeg70,0.1375,0.05,0.2375,20,webcam_empirical_cutoff,classic_ncc
+adaptive_jpeg30,0.1875,0.0875,0.2875,20,webcam_empirical_cutoff,classic_ncc
+adaptive_h264_crf23,0.1625,0.0875,0.2375,20,webcam_empirical_cutoff,classic_ncc
+adaptive_h264_crf35,0.2125,0.1,0.325,20,webcam_empirical_cutoff,classic_ncc
+adaptive_crop80,0.0125,-0.0875,0.1125,20,webcam_empirical_cutoff,classic_ncc
+adaptive_scale50,0.1125,0.05,0.1875,20,webcam_empirical_cutoff,classic_ncc
+registration_crop80,0.275,0.15,0.40031249999997276,20,factor_0.8,factor_1_raw_same_support
+registration_scale50,-0.05,-0.125,0.025,20,factor_0.5,factor_1_raw_same_support

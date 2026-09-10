@@ -1,0 +1,26 @@
+{
+  "status": "SYNTHETIC_SOFTWARE_ACCEPTANCE_ONLY__NO_PHYSICAL_EVIDENCE",
+  "artifacts": {
+    "synthetic_draft_schedule.jsonl": {
+      "sha256": "8f66b85151afa7896794ce5c9e31daa2da62c0a0e9730fdece3523e818aa3286",
+      "bytes": 5671133
+    },
+    "synthetic_fold_specific_scores.csv": {
+      "sha256": "f082969be2e3ca2ce46db4103e14a434198afb066e87fc6e86c5624bfb4d5070",
+      "bytes": 2312092
+    },
+    "synthetic_outer_oof_predictions.csv": {
+      "sha256": "db5f5f56eff5cc0f628a05c697753a20167ab190c54f2d10242837317e05c9cc",
+      "bytes": 659597
+    },
+    "synthetic_analysis.json": {
+      "sha256": "0c8a28e319a16ddc2284dd122333972812b44bcdfe6347d79a3369dbe5f183a0",
+      "bytes": 83557
+    }
+  },
+  "code": {
+    "design.py": "01f8b6d1a6396338da488d14a55e7600fecc233bde88e0dbbfb93fff2c2b8b9d",
+    "fusion.py": "3377baa63d87de48d9a73be1d735db820e737ffd865aacc3cca456cdd073d63f",
+    "synthetic_dry_run.py": "b9559af5e4150d66c524c91c77615298769bc1871d316a2f339fe29363ce5fa7"
+  }
+}

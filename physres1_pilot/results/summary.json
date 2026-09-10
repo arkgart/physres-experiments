@@ -1,0 +1,80 @@
+{
+  "scope": "resource-bounded ten-camera CHI ISO pilot; not the preregistered 20-camera confirmation",
+  "seed": 20260812,
+  "devices": [
+    "IC_190",
+    "IC_191",
+    "IC_192",
+    "IC_193",
+    "IC_194",
+    "IC_195",
+    "IC_196",
+    "IC_197",
+    "IC_198",
+    "IC_199"
+  ],
+  "image_count": 620,
+  "crop": [
+    512,
+    512
+  ],
+  "bins": 15,
+  "primitive_count": 123,
+  "best_budget": 16,
+  "best_alpha": 0.0045000000000000005,
+  "witness_bins_zero_based": [
+    5,
+    11
+  ],
+  "calibration_tv": 0.3944444444444445,
+  "calibration_interval_gap": 0.3888888888888889,
+  "test_d_star": 0.26111111111111107,
+  "test_d_interval": 0.22916666666666674,
+  "epsilon_interval": 0.03194444444444433,
+  "epsilon_B": 0.055555555555555525,
+  "certificate_error": 0.08749999999999986,
+  "certified_mixture_tv_lower_bound": 0.17361111111111122,
+  "calibration_lp_tv": 0.37622222222222224,
+  "test_frozen_lp_tv": 0.34183333333333327,
+  "test_frozen_lp_improvement": -0.0807222222222222,
+  "test_frozen_lp_positive_improvement": 0.0,
+  "test_real_robust_scale": 1.488054550244846,
+  "test_best_spoof_robust_scale": 2.8393890191868465,
+  "median_device_scale_ratio": 0.4030677034752293,
+  "fraction_devices_scale_ratio_gt_one": 0.0,
+  "mean_gap_in_real_scales": 0.8502855252040522,
+  "min_test_psnr_db": 53.98287258776116,
+  "max_test_clipped_fraction": 0.0,
+  "leakage_auc": 0.719375,
+  "leakage_auc_u95": 0.8155546911140081,
+  "same_device_pair_correlation_median": 0.1985341750534094,
+  "product_null_pair_correlation_median": 0.002951848163229121,
+  "same_vs_product_pair_auc": 0.9824999999999999,
+  "linearization_exact_correlation": 0.9865180374403458,
+  "linearization_rmse": 0.0017967838266221576,
+  "linearization_max_abs_error": 0.004163561224285535,
+  "split_half_correlation_median": 0.7115628317077639,
+  "wrong_camera_correlation_max": 0.029619571997712948,
+  "gates": {
+    "split_half_valid": true,
+    "linearization_correlation_0p99": false,
+    "quality_psnr_50": true,
+    "quality_clipping_0p001": true,
+    "leakage_u95_le_0p55": false,
+    "mean_match_0p1_scale": false,
+    "underdispersion_ratio_1p10_and_75pct": false,
+    "interval_error_0p01": false,
+    "certificate_error_0p01": false,
+    "mixture_improvement_0p005": true
+  },
+  "versions": {
+    "python": "3.14.0 (v3.14.0:ebf955df7a8, Oct  7 2025, 08:20:14) [Clang 16.0.0 (clang-1600.0.26.6)]",
+    "platform": "macOS-26.1-arm64-arm-64bit-Mach-O",
+    "numpy": "2.5.2",
+    "pandas": "2.3.3"
+  },
+  "hashes": {
+    "manifest_sha256": "074b611b1fa57f0feca8e2f11e7de1005d7627615051a4794321929fa2f2dfba",
+    "script_sha256": "74e3efa87763eb56f3fb913a2464e876f57181d170a1527a82b16f883303ea68"
+  }
+}

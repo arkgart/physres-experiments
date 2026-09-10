@@ -1,0 +1,844 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/physres6/schemas/original_media.schema.json",
+  "title": "Ten-island PAD+PRNU original-media manifest row (draft)",
+  "description": "Core signed-original fields required by PHYSRES5-ARM-B-10I-R2-TEMPLATE. DRAFT_NOT_FROZEN rows are design artifacts, not authorization to capture or score study media. Pending observations are explicitly null until ingest.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "design_status",
+    "protocol_revision",
+    "generator_version",
+    "randomization_seed",
+    "scheduled_cell_id",
+    "attempt_id",
+    "clip_id",
+    "island_id",
+    "subject_id",
+    "capture_unit_id",
+    "source_unit_id",
+    "source_id",
+    "display_id",
+    "operator_id",
+    "room_id",
+    "session_id",
+    "block_id",
+    "scheduled_take_id",
+    "technical_take_id",
+    "take_number",
+    "prompt_id",
+    "schedule_order_id",
+    "schedule_order",
+    "global_schedule_order",
+    "early_late",
+    "matched_triplet_id",
+    "class_order_in_triplet",
+    "scheduled_class",
+    "observed_class",
+    "scheduled_light",
+    "observed_light",
+    "scheduled_eis",
+    "observed_eis",
+    "requested_eis",
+    "source_session_id",
+    "start_utc",
+    "end_utc",
+    "clock_offset_ms",
+    "original_path",
+    "original_bytes",
+    "original_sha256",
+    "parent_source_sha256",
+    "matched_source_sha256",
+    "width",
+    "height",
+    "nominal_fps",
+    "measured_fps",
+    "decoded_frames",
+    "target_frame_offsets_ms",
+    "duration_seconds",
+    "container",
+    "codec",
+    "codec_profile",
+    "codec_level",
+    "pixel_format",
+    "bitrate_bps",
+    "gop",
+    "rotation_degrees",
+    "color_primaries",
+    "color_transfer",
+    "color_space",
+    "color_range",
+    "camera_module_id",
+    "firmware_version",
+    "camera_app_version",
+    "focus_policy",
+    "exposure_policy",
+    "white_balance_policy",
+    "effects_policy",
+    "eis_evidence",
+    "motion_path_check",
+    "geometry_check",
+    "face_detected_target_frames",
+    "median_face_width_fraction",
+    "median_face_center_x_offset_fraction",
+    "median_face_center_y_offset_fraction",
+    "lux_pre",
+    "lux_post",
+    "lux_meter_id",
+    "spatial_uniformity_max_deviation",
+    "display_serial",
+    "display_settings",
+    "display_luminance_cdm2",
+    "source_session_match",
+    "prompt_match",
+    "consent_code",
+    "capture_status",
+    "qc_flags",
+    "retake_reason",
+    "operator_signature",
+    "ingest_utc"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0-draft"
+    },
+    "design_status": {
+      "enum": [
+        "DRAFT_NOT_FROZEN",
+        "FROZEN_BEFORE_E"
+      ],
+      "description": "Only a separately signed freeze record can authorize FROZEN_BEFORE_E."
+    },
+    "protocol_revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generator_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "randomization_seed": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9223372036854775807
+    },
+    "scheduled_cell_id": {
+      "type": "string",
+      "pattern": "^I(?:0[1-9]|10)-P0[1-5]-C0[12]-P[12]-(?:NORMAL|LOW)-EIS_(?:OFF|ON)-(?:BONA_FIDE|DP0[12])-R[12]$",
+      "description": "Immutable analytic cell identifier; deliberately excludes T0/T1."
+    },
+    "attempt_id": {
+      "type": "string",
+      "pattern": "^I(?:0[1-9]|10)-P0[1-5]-C0[12]-P[12]-(?:NORMAL|LOW)-EIS_(?:OFF|ON)-(?:BONA_FIDE|DP0[12])-R[12]-T[01]$",
+      "description": "Physical original attempt identifier: scheduled_cell_id plus T0 or T1."
+    },
+    "clip_id": {
+      "type": "string",
+      "pattern": "^I(?:0[1-9]|10)-P0[1-5]-C0[12]-P[12]-(?:NORMAL|LOW)-EIS_(?:OFF|ON)-(?:BONA_FIDE|DP0[12])-R[12]-T[01]$",
+      "description": "Backward-compatible alias; validation requires equality with attempt_id."
+    },
+    "island_id": {
+      "type": "string",
+      "pattern": "^I(?:0[1-9]|10)$"
+    },
+    "subject_id": {
+      "type": "string",
+      "pattern": "^I(?:0[1-9]|10)-P0[1-5]$"
+    },
+    "capture_unit_id": {
+      "type": "string",
+      "pattern": "^I(?:0[1-9]|10)-C0[12]$"
+    },
+    "source_unit_id": {
+      "type": "string",
+      "pattern": "^I(?:0[1-9]|10)-SRC01$"
+    },
+    "source_id": {
+      "type": "string",
+      "pattern": "^I(?:0[1-9]|10)-SRC-P0[1-5]-P[12]-(?:NORMAL|LOW)-EIS_(?:OFF|ON)$"
+    },
+    "display_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^I(?:0[1-9]|10)-DP0[12]$"
+    },
+    "operator_id": {
+      "type": "string",
+      "pattern": "^I(?:0[1-9]|10)-O0[12]$"
+    },
+    "room_id": {
+      "type": "string",
+      "pattern": "^I(?:0[1-9]|10)-ROOM01$"
+    },
+    "session_id": {
+      "enum": [
+        "P1",
+        "P2"
+      ]
+    },
+    "block_id": {
+      "type": "string",
+      "pattern": "^I(?:0[1-9]|10)-P[12]-B(?:0[1-9]|1[0-9]|20)$"
+    },
+    "scheduled_take_id": {
+      "enum": [
+        "R1",
+        "R2"
+      ]
+    },
+    "technical_take_id": {
+      "enum": [
+        "T0",
+        "T1"
+      ]
+    },
+    "take_number": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 2
+    },
+    "prompt_id": {
+      "type": "string",
+      "pattern": "^[0-9]{4}$"
+    },
+    "schedule_order_id": {
+      "type": "string",
+      "pattern": "^I(?:0[1-9]|10)-P[12]-O[0-9]{4}$"
+    },
+    "schedule_order": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 240
+    },
+    "global_schedule_order": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 4800
+    },
+    "early_late": {
+      "enum": [
+        "EARLY",
+        "LATE"
+      ]
+    },
+    "matched_triplet_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "class_order_in_triplet": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 3
+    },
+    "scheduled_class": {
+      "enum": [
+        "BONA_FIDE",
+        "REPLAY_DP01",
+        "REPLAY_DP02"
+      ]
+    },
+    "observed_class": {
+      "enum": [
+        "BONA_FIDE",
+        "REPLAY_DP01",
+        "REPLAY_DP02",
+        null
+      ]
+    },
+    "scheduled_light": {
+      "enum": [
+        "NORMAL",
+        "LOW"
+      ]
+    },
+    "observed_light": {
+      "enum": [
+        "NORMAL",
+        "LOW",
+        null
+      ]
+    },
+    "scheduled_eis": {
+      "enum": [
+        "EIS_OFF",
+        "EIS_ON"
+      ]
+    },
+    "observed_eis": {
+      "enum": [
+        "EIS_OFF",
+        "EIS_ON",
+        null
+      ]
+    },
+    "requested_eis": {
+      "enum": [
+        "EIS_OFF",
+        "EIS_ON"
+      ]
+    },
+    "source_session_id": {
+      "enum": [
+        "P1",
+        "P2"
+      ]
+    },
+    "start_utc": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "end_utc": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "clock_offset_ms": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "original_path": {
+      "$ref": "#/$defs/nullableNonemptyString"
+    },
+    "original_bytes": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "original_sha256": {
+      "$ref": "#/$defs/nullableSha256"
+    },
+    "parent_source_sha256": {
+      "$ref": "#/$defs/nullableSha256"
+    },
+    "matched_source_sha256": {
+      "$ref": "#/$defs/nullableSha256",
+      "description": "Null in the draft schedule; mandatory after ingest for both bona fide and replay originals."
+    },
+    "width": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "height": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "nominal_fps": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "exclusiveMinimum": 0
+    },
+    "measured_fps": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "exclusiveMinimum": 0
+    },
+    "decoded_frames": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "target_frame_offsets_ms": {
+      "oneOf": [
+        {"type": "null"},
+        {
+          "type": "array",
+          "minItems": 9,
+          "maxItems": 9,
+          "items": {"type": "number"}
+        }
+      ]
+    },
+    "duration_seconds": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "exclusiveMinimum": 0
+    },
+    "container": {
+      "$ref": "#/$defs/nullableNonemptyString"
+    },
+    "codec": {
+      "$ref": "#/$defs/nullableNonemptyString"
+    },
+    "codec_profile": {
+      "$ref": "#/$defs/nullableNonemptyString"
+    },
+    "codec_level": {
+      "$ref": "#/$defs/nullableNonemptyString"
+    },
+    "pixel_format": {
+      "$ref": "#/$defs/nullableNonemptyString"
+    },
+    "bitrate_bps": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "gop": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "rotation_degrees": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "color_primaries": {
+      "$ref": "#/$defs/nullableNonemptyString"
+    },
+    "color_transfer": {
+      "$ref": "#/$defs/nullableNonemptyString"
+    },
+    "color_space": {
+      "$ref": "#/$defs/nullableNonemptyString"
+    },
+    "color_range": {
+      "$ref": "#/$defs/nullableNonemptyString"
+    },
+    "camera_module_id": {
+      "$ref": "#/$defs/nullableNonemptyString"
+    },
+    "firmware_version": {
+      "$ref": "#/$defs/nullableNonemptyString"
+    },
+    "camera_app_version": {
+      "$ref": "#/$defs/nullableNonemptyString"
+    },
+    "focus_policy": {
+      "$ref": "#/$defs/nullableNonemptyString"
+    },
+    "exposure_policy": {
+      "$ref": "#/$defs/nullableNonemptyString"
+    },
+    "white_balance_policy": {
+      "$ref": "#/$defs/nullableNonemptyString"
+    },
+    "effects_policy": {
+      "$ref": "#/$defs/nullableNonemptyString"
+    },
+    "eis_evidence": {
+      "$ref": "#/$defs/nullableStringOrObject"
+    },
+    "motion_path_check": {
+      "$ref": "#/$defs/nullableCheck"
+    },
+    "geometry_check": {
+      "$ref": "#/$defs/nullableCheck"
+    },
+    "face_detected_target_frames": {
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "maximum": 9
+    },
+    "median_face_width_fraction": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "median_face_center_x_offset_fraction": {
+      "type": ["number", "null"],
+      "minimum": -1,
+      "maximum": 1
+    },
+    "median_face_center_y_offset_fraction": {
+      "type": ["number", "null"],
+      "minimum": -1,
+      "maximum": 1
+    },
+    "lux_pre": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "lux_post": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "lux_meter_id": {
+      "$ref": "#/$defs/nullableNonemptyString"
+    },
+    "spatial_uniformity_max_deviation": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "display_serial": {
+      "$ref": "#/$defs/nullableNonemptyString"
+    },
+    "display_settings": {
+      "$ref": "#/$defs/nullableStringOrObject"
+    },
+    "display_luminance_cdm2": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "source_session_match": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "prompt_match": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "consent_code": {
+      "$ref": "#/$defs/nullableNonemptyString"
+    },
+    "capture_status": {
+      "enum": [
+        "SCHEDULED",
+        "CAPTURED_PENDING_INGEST",
+        "INGESTED_PENDING_QC",
+        "QC_PASS",
+        "QC_FAIL",
+        "MISSING"
+      ]
+    },
+    "qc_flags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "retake_reason": {
+      "$ref": "#/$defs/nullableNonemptyString"
+    },
+    "operator_signature": {
+      "$ref": "#/$defs/nullableNonemptyString"
+    },
+    "ingest_utc": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "capture_status": {
+            "enum": [
+              "INGESTED_PENDING_QC",
+              "QC_PASS",
+              "QC_FAIL"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "original_path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "original_bytes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "original_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "matched_source_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "ingest_utc": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "capture_status": {
+            "const": "QC_PASS"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "observed_class": {
+            "enum": ["BONA_FIDE", "REPLAY_DP01", "REPLAY_DP02"]
+          },
+          "observed_light": {
+            "enum": ["NORMAL", "LOW"]
+          },
+          "observed_eis": {
+            "enum": ["EIS_OFF", "EIS_ON"]
+          },
+          "start_utc": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "end_utc": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "clock_offset_ms": {
+            "type": "number"
+          },
+          "width": {
+            "const": 1920
+          },
+          "height": {
+            "const": 1080
+          },
+          "nominal_fps": {
+            "type": "number",
+            "minimum": 29.5,
+            "maximum": 30.5
+          },
+          "measured_fps": {
+            "type": "number",
+            "minimum": 29.5,
+            "maximum": 30.5
+          },
+          "decoded_frames": {
+            "type": "integer",
+            "minimum": 350
+          },
+          "target_frame_offsets_ms": {
+            "type": "array",
+            "minItems": 9,
+            "maxItems": 9,
+            "items": {"type": "number", "minimum": -50, "maximum": 50}
+          },
+          "duration_seconds": {
+            "type": "number",
+            "minimum": 11.75,
+            "maximum": 12.25
+          },
+          "container": {"type": "string", "minLength": 1},
+          "codec": {"type": "string", "minLength": 1},
+          "codec_profile": {"type": "string", "minLength": 1},
+          "codec_level": {"type": "string", "minLength": 1},
+          "pixel_format": {"type": "string", "minLength": 1},
+          "bitrate_bps": {"type": "integer", "minimum": 1},
+          "gop": {"type": "integer", "minimum": 1},
+          "rotation_degrees": {"const": 0},
+          "color_primaries": {"type": "string", "minLength": 1},
+          "color_transfer": {"type": "string", "minLength": 1},
+          "color_space": {"type": "string", "minLength": 1},
+          "color_range": {"type": "string", "minLength": 1},
+          "camera_module_id": {"type": "string", "minLength": 1},
+          "firmware_version": {"type": "string", "minLength": 1},
+          "camera_app_version": {"type": "string", "minLength": 1},
+          "focus_policy": {"type": "string", "minLength": 1},
+          "exposure_policy": {"type": "string", "minLength": 1},
+          "white_balance_policy": {"type": "string", "minLength": 1},
+          "effects_policy": {"type": "string", "minLength": 1},
+          "eis_evidence": {
+            "oneOf": [
+              {"type": "string", "minLength": 1},
+              {"type": "object", "minProperties": 1}
+            ]
+          },
+          "motion_path_check": {
+            "oneOf": [
+              {"type": "string", "minLength": 1},
+              {"type": "boolean"},
+              {"type": "object", "minProperties": 1}
+            ]
+          },
+          "geometry_check": {
+            "oneOf": [
+              {"type": "string", "minLength": 1},
+              {"type": "boolean"},
+              {"type": "object", "minProperties": 1}
+            ]
+          },
+          "face_detected_target_frames": {
+            "type": "integer",
+            "minimum": 7,
+            "maximum": 9
+          },
+          "median_face_width_fraction": {
+            "type": "number",
+            "minimum": 0.25,
+            "maximum": 0.55
+          },
+          "median_face_center_x_offset_fraction": {
+            "type": "number",
+            "minimum": -0.15,
+            "maximum": 0.15
+          },
+          "median_face_center_y_offset_fraction": {
+            "type": "number",
+            "minimum": -0.15,
+            "maximum": 0.15
+          },
+          "lux_pre": {"type": "number", "minimum": 0},
+          "lux_post": {"type": "number", "minimum": 0},
+          "lux_meter_id": {"type": "string", "minLength": 1},
+          "spatial_uniformity_max_deviation": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 0.15
+          },
+          "source_session_match": {"const": true},
+          "prompt_match": {"const": true},
+          "consent_code": {"type": "string", "minLength": 1},
+          "operator_signature": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "scheduled_class": {"const": "BONA_FIDE"},
+          "capture_status": {
+            "enum": ["INGESTED_PENDING_QC", "QC_PASS", "QC_FAIL"]
+          }
+        },
+        "required": ["scheduled_class", "capture_status"]
+      },
+      "then": {
+        "properties": {
+          "display_id": {"type": "null"},
+          "display_serial": {"type": "null"},
+          "display_settings": {"type": "null"},
+          "display_luminance_cdm2": {"type": "null"},
+          "parent_source_sha256": {"type": "null"},
+          "matched_source_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "scheduled_class": {"const": "REPLAY_DP01"},
+          "capture_status": {
+            "enum": ["INGESTED_PENDING_QC", "QC_PASS", "QC_FAIL"]
+          }
+        },
+        "required": ["scheduled_class", "capture_status"]
+      },
+      "then": {
+        "properties": {
+          "display_id": {"type": "string", "pattern": "^I(?:0[1-9]|10)-DP01$"},
+          "display_serial": {"type": "string", "minLength": 1},
+          "display_settings": {
+            "oneOf": [
+              {"type": "string", "minLength": 1},
+              {"type": "object", "minProperties": 1}
+            ]
+          },
+          "display_luminance_cdm2": {"type": "number", "minimum": 135, "maximum": 165},
+          "parent_source_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "matched_source_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "scheduled_class": {"const": "REPLAY_DP02"},
+          "capture_status": {
+            "enum": ["INGESTED_PENDING_QC", "QC_PASS", "QC_FAIL"]
+          }
+        },
+        "required": ["scheduled_class", "capture_status"]
+      },
+      "then": {
+        "properties": {
+          "display_id": {"type": "string", "pattern": "^I(?:0[1-9]|10)-DP02$"},
+          "display_serial": {"type": "string", "minLength": 1},
+          "display_settings": {
+            "oneOf": [
+              {"type": "string", "minLength": 1},
+              {"type": "object", "minProperties": 1}
+            ]
+          },
+          "display_luminance_cdm2": {"type": "number", "minimum": 135, "maximum": 165},
+          "parent_source_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "matched_source_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "nullableNonemptyString": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "nullableSha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "nullableStringOrObject": {
+      "type": [
+        "string",
+        "object",
+        "null"
+      ]
+    },
+    "nullableCheck": {
+      "type": [
+        "string",
+        "boolean",
+        "object",
+        "null"
+      ]
+    }
+  }
+}

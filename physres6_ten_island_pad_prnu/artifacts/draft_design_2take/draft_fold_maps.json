@@ -1,0 +1,402 @@
+{
+  "design_status": "DRAFT_NOT_FROZEN",
+  "fold_map_version": "fixed-adjacent-pairs-1.0.0-draft",
+  "outer_folds": [
+    {
+      "inner_folds": [
+        {
+          "inner_fold_id": "OF1-IF1",
+          "training_islands": [
+            "I05",
+            "I06",
+            "I07",
+            "I08",
+            "I09",
+            "I10"
+          ],
+          "validation_islands": [
+            "I03",
+            "I04"
+          ]
+        },
+        {
+          "inner_fold_id": "OF1-IF2",
+          "training_islands": [
+            "I03",
+            "I04",
+            "I07",
+            "I08",
+            "I09",
+            "I10"
+          ],
+          "validation_islands": [
+            "I05",
+            "I06"
+          ]
+        },
+        {
+          "inner_fold_id": "OF1-IF3",
+          "training_islands": [
+            "I03",
+            "I04",
+            "I05",
+            "I06",
+            "I09",
+            "I10"
+          ],
+          "validation_islands": [
+            "I07",
+            "I08"
+          ]
+        },
+        {
+          "inner_fold_id": "OF1-IF4",
+          "training_islands": [
+            "I03",
+            "I04",
+            "I05",
+            "I06",
+            "I07",
+            "I08"
+          ],
+          "validation_islands": [
+            "I09",
+            "I10"
+          ]
+        }
+      ],
+      "outer_fold_id": "OF1",
+      "test_islands": [
+        "I01",
+        "I02"
+      ],
+      "training_islands": [
+        "I03",
+        "I04",
+        "I05",
+        "I06",
+        "I07",
+        "I08",
+        "I09",
+        "I10"
+      ]
+    },
+    {
+      "inner_folds": [
+        {
+          "inner_fold_id": "OF2-IF1",
+          "training_islands": [
+            "I05",
+            "I06",
+            "I07",
+            "I08",
+            "I09",
+            "I10"
+          ],
+          "validation_islands": [
+            "I01",
+            "I02"
+          ]
+        },
+        {
+          "inner_fold_id": "OF2-IF2",
+          "training_islands": [
+            "I01",
+            "I02",
+            "I07",
+            "I08",
+            "I09",
+            "I10"
+          ],
+          "validation_islands": [
+            "I05",
+            "I06"
+          ]
+        },
+        {
+          "inner_fold_id": "OF2-IF3",
+          "training_islands": [
+            "I01",
+            "I02",
+            "I05",
+            "I06",
+            "I09",
+            "I10"
+          ],
+          "validation_islands": [
+            "I07",
+            "I08"
+          ]
+        },
+        {
+          "inner_fold_id": "OF2-IF4",
+          "training_islands": [
+            "I01",
+            "I02",
+            "I05",
+            "I06",
+            "I07",
+            "I08"
+          ],
+          "validation_islands": [
+            "I09",
+            "I10"
+          ]
+        }
+      ],
+      "outer_fold_id": "OF2",
+      "test_islands": [
+        "I03",
+        "I04"
+      ],
+      "training_islands": [
+        "I01",
+        "I02",
+        "I05",
+        "I06",
+        "I07",
+        "I08",
+        "I09",
+        "I10"
+      ]
+    },
+    {
+      "inner_folds": [
+        {
+          "inner_fold_id": "OF3-IF1",
+          "training_islands": [
+            "I03",
+            "I04",
+            "I07",
+            "I08",
+            "I09",
+            "I10"
+          ],
+          "validation_islands": [
+            "I01",
+            "I02"
+          ]
+        },
+        {
+          "inner_fold_id": "OF3-IF2",
+          "training_islands": [
+            "I01",
+            "I02",
+            "I07",
+            "I08",
+            "I09",
+            "I10"
+          ],
+          "validation_islands": [
+            "I03",
+            "I04"
+          ]
+        },
+        {
+          "inner_fold_id": "OF3-IF3",
+          "training_islands": [
+            "I01",
+            "I02",
+            "I03",
+            "I04",
+            "I09",
+            "I10"
+          ],
+          "validation_islands": [
+            "I07",
+            "I08"
+          ]
+        },
+        {
+          "inner_fold_id": "OF3-IF4",
+          "training_islands": [
+            "I01",
+            "I02",
+            "I03",
+            "I04",
+            "I07",
+            "I08"
+          ],
+          "validation_islands": [
+            "I09",
+            "I10"
+          ]
+        }
+      ],
+      "outer_fold_id": "OF3",
+      "test_islands": [
+        "I05",
+        "I06"
+      ],
+      "training_islands": [
+        "I01",
+        "I02",
+        "I03",
+        "I04",
+        "I07",
+        "I08",
+        "I09",
+        "I10"
+      ]
+    },
+    {
+      "inner_folds": [
+        {
+          "inner_fold_id": "OF4-IF1",
+          "training_islands": [
+            "I03",
+            "I04",
+            "I05",
+            "I06",
+            "I09",
+            "I10"
+          ],
+          "validation_islands": [
+            "I01",
+            "I02"
+          ]
+        },
+        {
+          "inner_fold_id": "OF4-IF2",
+          "training_islands": [
+            "I01",
+            "I02",
+            "I05",
+            "I06",
+            "I09",
+            "I10"
+          ],
+          "validation_islands": [
+            "I03",
+            "I04"
+          ]
+        },
+        {
+          "inner_fold_id": "OF4-IF3",
+          "training_islands": [
+            "I01",
+            "I02",
+            "I03",
+            "I04",
+            "I09",
+            "I10"
+          ],
+          "validation_islands": [
+            "I05",
+            "I06"
+          ]
+        },
+        {
+          "inner_fold_id": "OF4-IF4",
+          "training_islands": [
+            "I01",
+            "I02",
+            "I03",
+            "I04",
+            "I05",
+            "I06"
+          ],
+          "validation_islands": [
+            "I09",
+            "I10"
+          ]
+        }
+      ],
+      "outer_fold_id": "OF4",
+      "test_islands": [
+        "I07",
+        "I08"
+      ],
+      "training_islands": [
+        "I01",
+        "I02",
+        "I03",
+        "I04",
+        "I05",
+        "I06",
+        "I09",
+        "I10"
+      ]
+    },
+    {
+      "inner_folds": [
+        {
+          "inner_fold_id": "OF5-IF1",
+          "training_islands": [
+            "I03",
+            "I04",
+            "I05",
+            "I06",
+            "I07",
+            "I08"
+          ],
+          "validation_islands": [
+            "I01",
+            "I02"
+          ]
+        },
+        {
+          "inner_fold_id": "OF5-IF2",
+          "training_islands": [
+            "I01",
+            "I02",
+            "I05",
+            "I06",
+            "I07",
+            "I08"
+          ],
+          "validation_islands": [
+            "I03",
+            "I04"
+          ]
+        },
+        {
+          "inner_fold_id": "OF5-IF3",
+          "training_islands": [
+            "I01",
+            "I02",
+            "I03",
+            "I04",
+            "I07",
+            "I08"
+          ],
+          "validation_islands": [
+            "I05",
+            "I06"
+          ]
+        },
+        {
+          "inner_fold_id": "OF5-IF4",
+          "training_islands": [
+            "I01",
+            "I02",
+            "I03",
+            "I04",
+            "I05",
+            "I06"
+          ],
+          "validation_islands": [
+            "I07",
+            "I08"
+          ]
+        }
+      ],
+      "outer_fold_id": "OF5",
+      "test_islands": [
+        "I09",
+        "I10"
+      ],
+      "training_islands": [
+        "I01",
+        "I02",
+        "I03",
+        "I04",
+        "I05",
+        "I06",
+        "I07",
+        "I08"
+      ]
+    }
+  ],
+  "protocol_revision": "PHYSRES5-ARM-B-10I-R2-TEMPLATE"
+}

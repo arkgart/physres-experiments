@@ -1,0 +1,380 @@
+{
+  "protocol_id": "PHYSRES4-PRNUBENCH-R1",
+  "status": "COMPLETE_DISTINCT_VIEW_UNSEEN_DEVICE_REPLICATION",
+  "primary_method": "gaussian_weighting",
+  "secondary_confirmatory_method": "empirical_cutoff",
+  "baseline_method": "classic_ncc",
+  "decision": {
+    "gaussian_weighting": "NO-GO-ARM-A",
+    "empirical_cutoff": "NO-GO-ARM-A"
+  },
+  "gates": {
+    "gaussian_weighting": {
+      "stress_delta_ge_0p05": false,
+      "stress_delta_ci_low_gt_zero": false,
+      "clean_delta_ge_minus_0p01": false,
+      "no_stress_condition_delta_below_minus_0p05": false,
+      "aligned_shift_ci_low_gt_zero": true,
+      "minimum_20_sensors": true
+    },
+    "empirical_cutoff": {
+      "stress_delta_ge_0p05": false,
+      "stress_delta_ci_low_gt_zero": false,
+      "clean_delta_ge_minus_0p01": false,
+      "no_stress_condition_delta_below_minus_0p05": false,
+      "aligned_shift_ci_low_gt_zero": false,
+      "minimum_20_sensors": true
+    }
+  },
+  "n_sensors": 20,
+  "n_queries": 80,
+  "n_gallery_targets": 20,
+  "bootstrap_replicates": 20000,
+  "bootstrap_seed": 20260814,
+  "completeness": {
+    "score_rows": 33600,
+    "query_condition_method_groups": 1680,
+    "nonfinite_scores": 0,
+    "incomplete_gallery_groups": 0,
+    "strict_top_ties": 0
+  },
+  "conditions": [
+    "clean",
+    "jpeg70",
+    "jpeg30",
+    "h264_crf23",
+    "h264_crf35",
+    "crop80",
+    "scale50"
+  ],
+  "stress_families": {
+    "jpeg": [
+      "jpeg70",
+      "jpeg30"
+    ],
+    "h264": [
+      "h264_crf23",
+      "h264_crf35"
+    ],
+    "crop": [
+      "crop80"
+    ],
+    "scale": [
+      "scale50"
+    ]
+  },
+  "stress_aggregation": "Equal weight to each sensor and each of six stress conditions.",
+  "method_semantics": {
+    "classic_ncc": "Direct globally centered spatial NCC.",
+    "empirical_cutoff": "Frozen dot product over individually normalized radial-band NCC features.",
+    "gaussian_weighting": "Frozen dot product over individually normalized radial-band NCC features."
+  },
+  "method_metrics": [
+    {
+      "condition": "clean",
+      "method": "classic_ncc",
+      "device_macro_rank1": 0.6875,
+      "device_macro_mrr": 0.7902335858585858,
+      "same_model_device_macro_rank1": 0.7625,
+      "same_model_device_macro_mrr": 0.8528273809523809,
+      "same_model_pair_auc": 0.9443497474747475,
+      "n_sensors": 20,
+      "n_queries": 80
+    },
+    {
+      "condition": "clean",
+      "method": "empirical_cutoff",
+      "device_macro_rank1": 0.1,
+      "device_macro_mrr": 0.231242829345577,
+      "same_model_device_macro_rank1": 0.1125,
+      "same_model_device_macro_mrr": 0.31028707403707406,
+      "same_model_pair_auc": 0.5627998737373736,
+      "n_sensors": 20,
+      "n_queries": 80
+    },
+    {
+      "condition": "clean",
+      "method": "gaussian_weighting",
+      "device_macro_rank1": 0.225,
+      "device_macro_mrr": 0.3844641681203213,
+      "same_model_device_macro_rank1": 0.25,
+      "same_model_device_macro_mrr": 0.452251221001221,
+      "same_model_pair_auc": 0.6896938131313133,
+      "n_sensors": 20,
+      "n_queries": 80
+    },
+    {
+      "condition": "jpeg70",
+      "method": "classic_ncc",
+      "device_macro_rank1": 0.65,
+      "device_macro_mrr": 0.7706051587301588,
+      "same_model_device_macro_rank1": 0.7375,
+      "same_model_device_macro_mrr": 0.8400297619047619,
+      "same_model_pair_auc": 0.937405303030303,
+      "n_sensors": 20,
+      "n_queries": 80
+    },
+    {
+      "condition": "jpeg70",
+      "method": "empirical_cutoff",
+      "device_macro_rank1": 0.0875,
+      "device_macro_mrr": 0.21866284316603588,
+      "same_model_device_macro_rank1": 0.1625,
+      "same_model_device_macro_mrr": 0.3347746350871351,
+      "same_model_pair_auc": 0.5585227272727273,
+      "n_sensors": 20,
+      "n_queries": 80
+    },
+    {
+      "condition": "jpeg70",
+      "method": "gaussian_weighting",
+      "device_macro_rank1": 0.175,
+      "device_macro_mrr": 0.35465321008326034,
+      "same_model_device_macro_rank1": 0.2625,
+      "same_model_device_macro_mrr": 0.4583922327672327,
+      "same_model_pair_auc": 0.6710227272727272,
+      "n_sensors": 20,
+      "n_queries": 80
+    },
+    {
+      "condition": "jpeg30",
+      "method": "classic_ncc",
+      "device_macro_rank1": 0.4125,
+      "device_macro_mrr": 0.5481895239156269,
+      "same_model_device_macro_rank1": 0.55,
+      "same_model_device_macro_mrr": 0.6866617063492063,
+      "same_model_pair_auc": 0.8191287878787878,
+      "n_sensors": 20,
+      "n_queries": 80
+    },
+    {
+      "condition": "jpeg30",
+      "method": "empirical_cutoff",
+      "device_macro_rank1": 0.175,
+      "device_macro_mrr": 0.3339640419564955,
+      "same_model_device_macro_rank1": 0.25,
+      "same_model_device_macro_mrr": 0.4520331057831057,
+      "same_model_pair_auc": 0.6963383838383838,
+      "n_sensors": 20,
+      "n_queries": 80
+    },
+    {
+      "condition": "jpeg30",
+      "method": "gaussian_weighting",
+      "device_macro_rank1": 0.2375,
+      "device_macro_mrr": 0.40838677458162753,
+      "same_model_device_macro_rank1": 0.2875,
+      "same_model_device_macro_mrr": 0.5096180555555556,
+      "same_model_pair_auc": 0.7645833333333333,
+      "n_sensors": 20,
+      "n_queries": 80
+    },
+    {
+      "condition": "h264_crf23",
+      "method": "classic_ncc",
+      "device_macro_rank1": 0.65,
+      "device_macro_mrr": 0.7575198412698413,
+      "same_model_device_macro_rank1": 0.7375,
+      "same_model_device_macro_mrr": 0.8276190476190477,
+      "same_model_pair_auc": 0.9193181818181818,
+      "n_sensors": 20,
+      "n_queries": 80
+    },
+    {
+      "condition": "h264_crf23",
+      "method": "empirical_cutoff",
+      "device_macro_rank1": 0.1125,
+      "device_macro_mrr": 0.23986905144219386,
+      "same_model_device_macro_rank1": 0.15,
+      "same_model_device_macro_mrr": 0.3321081002331002,
+      "same_model_pair_auc": 0.5454229797979798,
+      "n_sensors": 20,
+      "n_queries": 80
+    },
+    {
+      "condition": "h264_crf23",
+      "method": "gaussian_weighting",
+      "device_macro_rank1": 0.1625,
+      "device_macro_mrr": 0.3249996615012095,
+      "same_model_device_macro_rank1": 0.2125,
+      "same_model_device_macro_mrr": 0.4181685675435676,
+      "same_model_pair_auc": 0.6585700757575758,
+      "n_sensors": 20,
+      "n_queries": 80
+    },
+    {
+      "condition": "h264_crf35",
+      "method": "classic_ncc",
+      "device_macro_rank1": 0.375,
+      "device_macro_mrr": 0.5009560565423569,
+      "same_model_device_macro_rank1": 0.4375,
+      "same_model_device_macro_mrr": 0.5981197274947275,
+      "same_model_pair_auc": 0.759375,
+      "n_sensors": 20,
+      "n_queries": 80
+    },
+    {
+      "condition": "h264_crf35",
+      "method": "empirical_cutoff",
+      "device_macro_rank1": 0.15,
+      "device_macro_mrr": 0.30711469467709784,
+      "same_model_device_macro_rank1": 0.225,
+      "same_model_device_macro_mrr": 0.4267025682650683,
+      "same_model_pair_auc": 0.6493371212121213,
+      "n_sensors": 20,
+      "n_queries": 80
+    },
+    {
+      "condition": "h264_crf35",
+      "method": "gaussian_weighting",
+      "device_macro_rank1": 0.2,
+      "device_macro_mrr": 0.35905812222907807,
+      "same_model_device_macro_rank1": 0.25,
+      "same_model_device_macro_mrr": 0.45591495310245306,
+      "same_model_pair_auc": 0.6972695707070707,
+      "n_sensors": 20,
+      "n_queries": 80
+    },
+    {
+      "condition": "crop80",
+      "method": "classic_ncc",
+      "device_macro_rank1": 0.075,
+      "device_macro_mrr": 0.2172236045688058,
+      "same_model_device_macro_rank1": 0.1625,
+      "same_model_device_macro_mrr": 0.32674356893106893,
+      "same_model_pair_auc": 0.4986111111111111,
+      "n_sensors": 20,
+      "n_queries": 80
+    },
+    {
+      "condition": "crop80",
+      "method": "empirical_cutoff",
+      "device_macro_rank1": 0.025,
+      "device_macro_mrr": 0.14447762248071844,
+      "same_model_device_macro_rank1": 0.075,
+      "same_model_device_macro_mrr": 0.24750714563214565,
+      "same_model_pair_auc": 0.4119633838383838,
+      "n_sensors": 20,
+      "n_queries": 80
+    },
+    {
+      "condition": "crop80",
+      "method": "gaussian_weighting",
+      "device_macro_rank1": 0.025,
+      "device_macro_mrr": 0.1364703134735062,
+      "same_model_device_macro_rank1": 0.075,
+      "same_model_device_macro_mrr": 0.25021350177600177,
+      "same_model_pair_auc": 0.4221275252525253,
+      "n_sensors": 20,
+      "n_queries": 80
+    },
+    {
+      "condition": "scale50",
+      "method": "classic_ncc",
+      "device_macro_rank1": 0.6625,
+      "device_macro_mrr": 0.773217216810967,
+      "same_model_device_macro_rank1": 0.725,
+      "same_model_device_macro_mrr": 0.8334523809523811,
+      "same_model_pair_auc": 0.9271622474747475,
+      "n_sensors": 20,
+      "n_queries": 80
+    },
+    {
+      "condition": "scale50",
+      "method": "empirical_cutoff",
+      "device_macro_rank1": 0.1,
+      "device_macro_mrr": 0.23532269045668813,
+      "same_model_device_macro_rank1": 0.1125,
+      "same_model_device_macro_mrr": 0.3165961469086469,
+      "same_model_pair_auc": 0.5624842171717171,
+      "n_sensors": 20,
+      "n_queries": 80
+    },
+    {
+      "condition": "scale50",
+      "method": "gaussian_weighting",
+      "device_macro_rank1": 0.3625,
+      "device_macro_mrr": 0.522863409058262,
+      "same_model_device_macro_rank1": 0.425,
+      "same_model_device_macro_mrr": 0.5984925144300145,
+      "same_model_pair_auc": 0.7973800505050506,
+      "n_sensors": 20,
+      "n_queries": 80
+    }
+  ],
+  "paired_device_deltas": [
+    {
+      "method": "gaussian_weighting",
+      "stress_delta": -0.2770833333333333,
+      "stress_delta_lo95": -0.38125000000000003,
+      "stress_delta_hi95": -0.17291666666666664,
+      "stress_delta_one_sided_lo97p5": -0.38125000000000003,
+      "clean_delta": -0.4625,
+      "clean_delta_lo95": -0.6125,
+      "clean_delta_hi95": -0.3,
+      "aligned_minus_shifted": 0.15988598094590106,
+      "aligned_minus_shifted_lo95": 0.09471061514230185,
+      "aligned_minus_shifted_hi95": 0.22898292997833497
+    },
+    {
+      "method": "empirical_cutoff",
+      "stress_delta": -0.36249999999999993,
+      "stress_delta_lo95": -0.4541666666666666,
+      "stress_delta_hi95": -0.2729166666666666,
+      "stress_delta_one_sided_lo97p5": -0.4541666666666666,
+      "clean_delta": -0.5875,
+      "clean_delta_lo95": -0.7125,
+      "clean_delta_hi95": -0.45,
+      "aligned_minus_shifted": 0.41751087194060366,
+      "aligned_minus_shifted_lo95": -0.05486445813456347,
+      "aligned_minus_shifted_hi95": 0.9163065730877573
+    }
+  ],
+  "claim_boundary": "View 1 and view 2 contain distinct office scenes/acquisitions, but the public metadata do not prove a 48-hour or multi-day independent-session gap. This is distinct-view, unseen-device replication, not a temporal-session replication.",
+  "unavailable_conditions": {
+    "stabilization": "Requires native moving video with real or logged transforms; not simulated from PRNU-Bench stills.",
+    "low_light": "Requires genuine controlled low-light capture; digital darkening is not accepted as low light."
+  },
+  "h264_boundary": "Real FFmpeg/libx264 encode/decode of still frames; not native moving-video capture.",
+  "spatial_control": "Eight fixed displacements, each compared with its aligned control on identical non-wrapping common support.",
+  "fusion_boundary": "No strict PAD+PRNU fusion number is computed because the current PAD corpus lacks physical unit IDs and independent enrollment sessions; see fusion_feasibility.md.",
+  "runtime_seconds": 1173.6117839813232,
+  "software": {
+    "python": "3.14.0 (v3.14.0:ebf955df7a8, Oct  7 2025, 08:20:14) [Clang 16.0.0 (clang-1600.0.26.6)]",
+    "platform": "macOS-26.1-arm64-arm-64bit-Mach-O",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "scikit_learn": "1.8.0",
+    "pywavelets": "1.8.0",
+    "pillow": "12.0.0",
+    "libjpeg": "6.2",
+    "ffmpeg": [
+      "ffmpeg version 7.1 Copyright (c) 2000-2024 the FFmpeg developers",
+      "built with Apple clang version 13.1.6 (clang-1316.0.21.2.5)",
+      "configuration: --prefix=/Volumes/tempdisk/sw --extra-cflags=-fno-stack-check --arch=arm64 --cc=/usr/bin/clang --enable-gpl --enable-libvmaf --enable-libopenjpeg --enable-libopus --enable-libmp3lame --enable-libx264 --enable-libx265 --enable-libvpx --enable-libwebp --enable-libass --enable-libfreetype --enable-fontconfig --enable-libtheora --enable-libvorbis --enable-libsnappy --enable-libaom --enable-libvidstab --enable-libzimg --enable-libsvtav1 --enable-libharfbuzz --enable-libkvazaar --pkg-config-flags=--static --enable-ffplay --enable-postproc --enable-neon --enable-runtime-cpudetect --disable-indev=qtkit --disable-indev=x11grab_xcb"
+    ]
+  },
+  "hashes": {
+    "locked_config_sha256": "66a68aaa6761e6b0837d3b657a1ca9f4dedd1def6f0fc5e113e5561314f3cfcc",
+    "input_manifest_sha256": "9f264387655e9f895195e703e2bba1ce9a06dfa1fae4a4fc9e492a5a7c66f84e",
+    "frozen_weights_sha256": "f86e0d592445bc1151bdaba2628c15861b76ed25b7fc6651e70ee2c3bdd45199",
+    "analysis_script_sha256": "cc15b02ce212b2504de028b65810c6e72de476b3cfba8aec2f2cbaaa6d376777",
+    "feature_cache_sha256": "4e2d325bb43bb51700eef6e8d1702d986b5e4ea7cb28b1c2b351b1da1ac77b7c",
+    "ffmpeg_binary_sha256": "6d175a4743ca50256e89a8cdd731100f9cee33bd79aeea46894d209410dc6617",
+    "prnu_vendor_functions_sha256": "2147e2c0467980100841da716ca12e1c25681c181beae2ff82f55f41f758e3af",
+    "preregistration_current_sha256": "3e06823c684a9e7721000767666d7e01e086a700a2dda78f2cf9402461a71d41",
+    "outcome_blind_amendment_sha256": "60ffc2abc809e48e3c941f183f0e6725ca39e97a46ea9aca522cf4495d99b1cb",
+    "result_artifacts": {
+      "pair_scores.csv": "1167b32bc09f891f1c7ea6d2ee15d7f615d0c0984cc0c3bdf8ddd5131859cf8f",
+      "query_metrics.csv": "00e3c3c20344b70dfd43d55990e980048675dfb601ead1d6c5f751b34bc0964a",
+      "method_metrics.csv": "edbb43fe62eff5a24fa1b3d44ae3614a0942a050fcfdf49793e583edcf4fbf75",
+      "sensor_stress_metrics.csv": "8fe993695afcb7b993afca7c49cb829c7b9d0a5db4e2f51a3780df4dd9672462",
+      "family_metrics.csv": "ba0bf805fe1b075e802f6454be5b64737a5417684cb91c40700219075f735687",
+      "spatial_falsification.csv": "a84756bbfb764c543ea8f9fd3a5a616731c302a560e9ff3bfd7427a6fca2cf2c",
+      "transform_provenance.csv": "21af19baa2c29d709cd566273a0ed8682eba44293a48804b8176fb04879e9ae0",
+      "paired_device_bootstrap_summary.csv": "0c93d449ca1cd70ae8b920956470f74d72790611e1963b40e652b9c5a4e0c3ef",
+      "paired_device_bootstrap_replicates.csv": "8ae237732f2e9638f46d63a33d5b9c09095848a39ba3a6b38ca7cac64a3c9070"
+    }
+  }
+}

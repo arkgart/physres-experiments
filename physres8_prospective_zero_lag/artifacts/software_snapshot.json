@@ -1,0 +1,26 @@
+{
+  "created_utc": "2026-08-24T15:07:52.556587Z",
+  "files_sha256": {
+    "analyze_results.py": "a9c844408cded8df26050b75054464a369a8e18469b885c3a2d35dc56a86af50",
+    "assets/PHYSRES8_four_color_registration_target.svg": "f9000d008c7f7e25e21eec9031f0e646230b3975c0ce4e4b2adb5734b8aca9f7",
+    "capture_protocol.md": "6c28bf44efed888d7606ea04cf7b3d2b724491bcdb6c14dc1bb980a632e43538",
+    "generate_package.py": "44b47072ec5d566ab7ad1000729c8bfc1a9c171f4b20955006642e8ad1e35f54",
+    "physical_scorer.py": "ffb21d464166d822066c7f60126965dbc1a8824cf0d44a059b91a822f72e091a",
+    "prnu_extractor.py": "b4bee23e51419c629d2a8d840cf6f1048d1864573e03e1b47fc95469a329bd71",
+    "registration.py": "5589087eb75ecaae3018981869d738c7487d6883531f8aca480c3f43e8f3cc03",
+    "study_config.yaml": "40daf05775532473a1d9d3e413a247e5d25b67a4bc87691f49fc8fe80534024e",
+    "validate_package.py": "b98c4f9da6c8162ead69673258231ba42eda4980ebd2e27aa2dc415e6238ed74"
+  },
+  "protocol_version": "PHYSRES8-PROSPECTIVE-R1",
+  "runtime": {
+    "Pillow": "12.0.0",
+    "PyYAML": "6.0.3",
+    "numpy": "2.3.5",
+    "platform": "macOS-26.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.0",
+    "scipy": "1.16.3"
+  },
+  "status": "DRAFT_SOFTWARE_SNAPSHOT_NOT_FORMAL_FREEZE",
+  "template_hashes_sha256": "48e443b429e866ada869b682543375886ebf07c09ad80c1b2417fe896ac794d3",
+  "warning": "This snapshot precedes physical development capture and is not a preregistration or signed freeze."
+}

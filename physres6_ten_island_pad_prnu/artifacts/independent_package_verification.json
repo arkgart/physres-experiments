@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "generated_utc": "2026-08-21T07:26:05.790981+00:00",
+  "scope": "draft design and synthetic software outputs only; no physical media/results",
+  "failures": [],
+  "design_one_take": {
+    "rows": 2400,
+    "takes": 1,
+    "full_factorial": true,
+    "source_prompt_matching": true,
+    "operator_balance": true,
+    "schedule_file_sha256": "8f66b85151afa7896794ce5c9e31daa2da62c0a0e9730fdece3523e818aa3286",
+    "fold_file_sha256": "c10a4d490e03465f1e9cf25269f780862d1dd53412027f028d30c8b354db3c7d"
+  },
+  "design_two_take": {
+    "rows": 4800,
+    "takes": 2,
+    "full_factorial": true,
+    "source_prompt_matching": true,
+    "operator_balance": true,
+    "schedule_file_sha256": "e96aed5335b83c54da6320e9d8c0ec5c7c04bb37388547139712b8b0027124ed",
+    "fold_file_sha256": "c10a4d490e03465f1e9cf25269f780862d1dd53412027f028d30c8b354db3c7d"
+  },
+  "power_decision": "BLOCK_FREEZE__AMEND_POWER_CLAUSE",
+  "synthetic": {
+    "rows": 2400,
+    "auc_pad": 0.76319453125,
+    "auc_fusion": 0.9293265624999999,
+    "delta_auc": 0.16613203124999987,
+    "bpcer_delta": -0.42625,
+    "bootstrap_lower_95": 0.15009751953125006,
+    "bootstrap_upper_95": 0.18183439453125,
+    "condition_count": 10,
+    "status": "SYNTHETIC_SOFTWARE_ACCEPTANCE_ONLY__NO_PHYSICAL_EVIDENCE",
+    "verdict": "SYNTHETIC_PIPELINE_PASS",
+    "schedule_contract_verified": true,
+    "pad_receipts_verified": true,
+    "pad_receipts_prove_training_execution": false
+  },
+  "freeze_status": "TEMPLATE_NOT_FROZEN",
+  "verifier_code_sha256": "c9d6932adab792e569e98e00c2becf6041aca28bfc39def611814e650193c728"
+}

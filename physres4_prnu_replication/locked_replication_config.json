@@ -1,0 +1,135 @@
+{
+  "protocol_id": "PHYSRES4-PRNUBENCH-R1",
+  "protocol_status": "LOCKED_BEFORE_PHYSRES4_PAYLOAD_DOWNLOAD_OR_SCORING",
+  "lock_timestamp_local": "2026-08-13T18:07:00-04:00",
+  "seed": 20260814,
+  "dataset": {
+    "id": "unibuc-cs/PRNU",
+    "revision": "3cd515c8e989c9f7b1f2c8b8af232a6f341714dd",
+    "license": "CC-BY-SA-4.0",
+    "official_evaluation_partition_only": true,
+    "prior_pilot_sensors_excluded": ["camera_19", "camera_21"],
+    "confirmatory_sensors": [
+      "camera_2", "camera_3", "camera_4", "camera_5", "camera_6",
+      "camera_8", "camera_9", "camera_11", "camera_13", "camera_15",
+      "camera_16", "camera_22", "camera_23", "camera_25", "camera_26",
+      "camera_27", "camera_30", "camera_32", "camera_33", "camera_35"
+    ],
+    "selection_rule": "lowest numeric sensor IDs in the official evaluation partition, excluding prior pilot sensors 19 and 21, with both views and at least five lexicographic files per view",
+    "reference_files_per_sensor": 5,
+    "query_files_per_sensor": 4,
+    "reference_rule": "first five lexicographically sorted PNG files in view_1",
+    "query_rule": "first four lexicographically sorted PNG files in view_2",
+    "claim_boundary": "View 1 and view 2 contain distinct office scenes/acquisitions, but the public metadata do not prove a 48-hour or multi-day independent-session gap. This is distinct-view, unseen-device replication, not a temporal-session replication."
+  },
+  "analysis_canvas": {
+    "height": 1080,
+    "width": 1920,
+    "rule": "top-left common native canvas; no content- or outcome-dependent crop"
+  },
+  "prnu_extraction": {
+    "implementation": "/Users/rick/Downloads/physres1_pilot/vendor/prnu-python/prnu/functions.py",
+    "wavelet": "db4",
+    "levels": 4,
+    "sigma": 5.0,
+    "fingerprint_estimator": "extract_multiple_aligned with processes=1",
+    "radial_bands": 20,
+    "epsilon": 1e-20
+  },
+  "methods": {
+    "primary": "gaussian_weighting",
+    "secondary_confirmatory": "empirical_cutoff",
+    "baseline": "classic_ncc",
+    "definitions": "PHYSRES3 CHI discriminative band-effect definitions, frozen using PHYSRES1 CHI calibration cameras only; no PRNU-Bench PHYSRES4 query is used to fit any weight",
+    "condition_specific_weights": true,
+    "method_formulas_source": "/Users/rick/Downloads/physres3_prnu_heat_transfer/prnu_heat_experiment.py"
+  },
+  "conditions": {
+    "clean": {
+      "kind": "original PNG"
+    },
+    "jpeg70": {
+      "kind": "real file encode/decode",
+      "format": "JPEG",
+      "quality": 70,
+      "subsampling": 2,
+      "optimize": false,
+      "progressive": false
+    },
+    "jpeg30": {
+      "kind": "real file encode/decode",
+      "format": "JPEG",
+      "quality": 30,
+      "subsampling": 2,
+      "optimize": false,
+      "progressive": false
+    },
+    "h264_crf23": {
+      "kind": "real FFmpeg/libx264 intra-coded MP4 derivative followed by decode",
+      "codec": "libx264",
+      "crf": 23,
+      "preset": "medium",
+      "pix_fmt": "yuv420p",
+      "frames": 2,
+      "gop": 1,
+      "bf": 0,
+      "note": "This tests an H.264 encode/decode path on still content; it is not native moving-video acquisition."
+    },
+    "h264_crf35": {
+      "kind": "real FFmpeg/libx264 intra-coded MP4 derivative followed by decode",
+      "codec": "libx264",
+      "crf": 35,
+      "preset": "medium",
+      "pix_fmt": "yuv420p",
+      "frames": 2,
+      "gop": 1,
+      "bf": 0,
+      "note": "This tests an H.264 encode/decode path on still content; it is not native moving-video acquisition."
+    },
+    "crop80": {
+      "kind": "center crop to 80 percent of each axis, Lanczos resize to original canvas"
+    },
+    "scale50": {
+      "kind": "Lanczos downsample to 50 percent then Lanczos restore to original canvas"
+    }
+  },
+  "unavailable_confirmatory_conditions": {
+    "stabilization": "Requires native moving video with real or logged transforms; not simulated from PRNU-Bench stills.",
+    "low_light": "Requires genuine controlled low-light capture; digital darkening is not accepted as low light."
+  },
+  "endpoint": {
+    "primary": "device-macro stress rank-1 for Gaussian minus classic NCC",
+    "stress_conditions": ["jpeg70", "jpeg30", "h264_crf23", "h264_crf35", "crop80", "scale50"],
+    "secondary": [
+      "empirical-cutoff minus NCC device-macro stress rank-1",
+      "clean rank-1 and clean noninferiority",
+      "per-condition rank-1 and MRR",
+      "same-model rank-1",
+      "aligned-minus-shifted coordinate falsification"
+    ],
+    "strict_ties_are_failures": true
+  },
+  "bootstrap": {
+    "replicates": 20000,
+    "cluster": "physical sensor",
+    "paired_across_methods": true,
+    "seed": 20260814,
+    "interval": "percentile 95 percent"
+  },
+  "decision_gates": {
+    "primary_delta_at_least": 0.05,
+    "primary_ci_low_greater_than": 0.0,
+    "clean_delta_at_least": -0.01,
+    "no_stress_condition_delta_below": -0.05,
+    "aligned_shift_control_ci_low_greater_than": 0.0,
+    "minimum_valid_sensors": 20
+  },
+  "anti_leakage": [
+    "No method parameter, weight, crop, transform, exclusion, score direction, or threshold is fit using PHYSRES4 query images.",
+    "All 20 sensors are absent from the PHYSRES3 PRNU-Bench pilot and CHI development set.",
+    "Every query is evaluated against the complete 20-sensor gallery.",
+    "All derived versions of a query remain one sensor/query cluster.",
+    "Input and output payloads are checksum-pinned.",
+    "Every method and every failed query remains in the report."
+  ]
+}

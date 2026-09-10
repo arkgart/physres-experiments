@@ -1,0 +1,19 @@
+{
+  "crop_box_xyxy": [
+    191,
+    61,
+    766,
+    636
+  ],
+  "cropped_gallery_shape": [
+    575,
+    575
+  ],
+  "data_origin": "SYNTHETIC_SOFTWARE_TEST_ONLY",
+  "extractor_status": "PASS",
+  "protocol_version": "PHYSRES8-SCORER-R1",
+  "registered_16_frame_ncc": 0.8292691636500877,
+  "registration_status": "PASS",
+  "shift_16_frame_ncc": 0.00039871459800635076,
+  "status": "PASS"
+}

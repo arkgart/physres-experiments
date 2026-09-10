@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "protocol_id": "PHYSRES5-PRNU-TRANSFER-REG-R1",
+  "status": "SEALED_TEST_SCORED_ONCE_WITH_FROZEN_DEVELOPMENT_CHOICES",
+  "study_status": "RESULTS_AWARE_FOLLOWON_WITH_FRESH_PIXEL_SEALED_TEST",
+  "primary_method": "classic_ncc",
+  "rank_convention": "Exact score ties receive the worst rank within the tied block; tied rank-1 is therefore not counted as rank-1.",
+  "selected_adaptive_candidate": "webcam_empirical_cutoff",
+  "selected_registration": {
+    "crop80": 0.8,
+    "scale50": 0.5
+  },
+  "n_devices": 20,
+  "n_queries": 80,
+  "conditions": [
+    "clean",
+    "jpeg70",
+    "jpeg30",
+    "h264_crf23",
+    "h264_crf35",
+    "crop80",
+    "scale50"
+  ],
+  "methods": [
+    "classic_ncc",
+    "legacy_chi_empirical_cutoff",
+    "legacy_chi_gaussian",
+    "uniform_band_sum",
+    "webcam_empirical_cutoff",
+    "webcam_gaussian"
+  ],
+  "strict_top_ties": {
+    "method_query_condition_groups": 0,
+    "registration_query_factor_groups": 0
+  },
+  "crop_gap_diagnostic": {
+    "clean_same_support_rank1": 0.5875,
+    "raw_crop_same_support_rank1": 0.075,
+    "registered_crop_same_support_rank1": 0.35,
+    "gap_closure_defined": true,
+    "fraction_clean_to_raw_crop_gap_closed": 0.5365853658536583
+  },
+  "decision_gates": {
+    "adaptive_promotion": {
+      "selected_method": "webcam_empirical_cutoff",
+      "stress_delta_ge_0p05": true,
+      "stress_delta_ci_low_gt_zero": true,
+      "clean_delta_ge_minus_0p01": true,
+      "no_stress_condition_delta_below_minus_0p05": true,
+      "minimum_20_devices": true,
+      "all_required_gates_pass": true
+    },
+    "crop_registration": {
+      "selected_factor": 0.8,
+      "rank1_delta_ge_0p20": true,
+      "rank1_delta_ci_low_gt_zero": true,
+      "fraction_clean_to_raw_gap_closed_ge_0p50": true,
+      "minimum_20_devices": true,
+      "all_required_gates_pass": true
+    },
+    "scale_matched_operator": {
+      "selected_factor": 0.5,
+      "noninferiority_ci_low_ge_minus_0p025": false,
+      "improvement_ci_low_gt_zero": false,
+      "minimum_20_devices": true,
+      "noninferiority_pass": false,
+      "improvement_supported": false
+    }
+  },
+  "claim_boundary": "Fresh Hama-C-400-to-Hama-C-400 distinct-view transfer. Public metadata do not establish a dated independent-session interval. No untouched Trust Tyro test webcam remains in this partition.",
+  "interpretation_rule": "Legacy-versus-refit spectral comparisons diagnose compatibility with the pipeline-mismatch hypothesis; they cannot isolate extractor, resolution, camera domain, and codec as separate causes.",
+  "hashes": {
+    "locked_config_sha256": "c02b41a66cf5b26edc27f4f469792cda7a3361268c86cde972e23490e89aaa0d",
+    "protocol_sha256": "f0e67f6973907172bdb208c3979b33ba629a9c4fa1fc95ac62e336b946964da8",
+    "pre_payload_amendment_sha256": "32e4d9cc958c339e4f4901c8245b3a2437b9d8e7be7e85c49d8222d64c08211f",
+    "frozen_dev_choices_sha256": "28c9226f7866c86ff8d7382d2665aad0455bb37aa37006e5d26a7dd95abf428c",
+    "sealed_test_open_receipt_sha256": "c992a28f0f4ca1f10ca59115130cd034a927278fdd5be047982e976ca74dc59b",
+    "sealed_test_manifest_sha256": "8a3fe4197620fb420f9f89787df4965e6f1b4ba03391103df6d5a06a84aa656a",
+    "sealed_test_feature_cache_sha256": "6dda8406ce25d23371e6a2a580d41c5a23ecc350da3e7825abd39828d7fbdd4c",
+    "experiment_script_sha256": "08691d754a4eda575ec140f58069b8a5b1588c1b1e74dbc306e2097f77944d29",
+    "legacy_weights_sha256": "f86e0d592445bc1151bdaba2628c15861b76ed25b7fc6651e70ee2c3bdd45199",
+    "vendor_prnu_sha256": "2147e2c0467980100841da716ca12e1c25681c181beae2ff82f55f41f758e3af",
+    "ffmpeg_sha256": "6d175a4743ca50256e89a8cdd731100f9cee33bd79aeea46894d209410dc6617",
+    "result_artifacts": {
+      "pair_scores.csv": "7d13dcb82b130b6f70ab40d9cfb65859d66ea878de9966a3697eaa61d4233aaa",
+      "query_metrics.csv": "dba675499ea788e06532958033fdd86300d2d027f86d2895cf72df2476e24d7e",
+      "method_metrics.csv": "d36811638becfb0a85b940aa4ece842d5fe65e539447a3199c463da9dfab09b9",
+      "aggregate_metrics.csv": "1cb980295b0a41274b94d5bffc82f562885eaffba13ad24e6eca9ed1fef8cc98",
+      "registration_pair_scores.csv": "9f522cf3f540d29946f7ccee648ad1a29e5edc0bc44d0de348eabd5328b55101",
+      "registration_query_metrics.csv": "ccd102e7d9e376a18bef586efa75975a8b56cfca796a5a6fb8d13cb115743032",
+      "registration_factor_metrics.csv": "a8600f7f24544e3c4fc263ce37c1a0c12c209d9e207fc2c8ec05b39c64370589",
+      "clean_support_query_metrics.csv": "35b03d94b19915e1d5c4adf7883860c9792b07268c0fc2d91834d40b0c170e90",
+      "bootstrap_summary.csv": "b6c795f66805944b48f91a41ca593730abcfb2ba4a46d97aa39adc1c43ac2665",
+      "weight_transfer_diagnostics.csv": "be3568c6dab892f092a074f321fdfca85b6e9da86ada189d65e1185ea8a55b35",
+      "transform_provenance.csv": "3a074605ff88562238d3295223d674cc4053972a7bbd6cc9c45cd71db031a1da",
+      "bootstrap_replicates.npz": "0ebdd7ad83cbdfda8d2d9cfa059e5653284f7113bf3e696612c00876091d1a66"
+    }
+  },
+  "runtime_seconds_scoring_only": 0.5602710247039795
+}

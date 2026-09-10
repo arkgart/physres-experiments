@@ -1,0 +1,140 @@
+{
+  "protocol": {
+    "reference": "all five camera_19/view_1 images",
+    "calibration": "first five lexicographic images per query class",
+    "sealed_test": "last five lexicographic images per query class",
+    "positive_sensor": "camera_19",
+    "hard_negative_sensor": "camera_21",
+    "same_model": "Hama C-400",
+    "fit_rule": "all parameters, inverse filters, method directions, and thresholds use calibration only",
+    "generalization_scope": "pair-specific camera_19-versus-camera_21 calibration; sealed query outcomes never enter fitting; not unseen-negative-sensor generalization",
+    "bootstrap_unit": "paired query index (one positive and one hard negative)"
+  },
+  "paper_symbols_are_phenomenological": true,
+  "paper_symbol_disclaimer": "Gaussian/G/B2/B4/Pochhammer curves are phenomenological radial priors. The experiment does not identify JPEG or camera processing with the paper's Bernstein forward operator and does not claim exact backward inversion.",
+  "dataset": {
+    "id": "unibuc-cs/PRNU",
+    "revision": "3cd515c8e989c9f7b1f2c8b8af232a6f341714dd",
+    "license": "CC-BY-SA-4.0",
+    "source": "https://huggingface.co/datasets/unibuc-cs/PRNU",
+    "citation": {
+      "title": "PRNU-Bench: A Novel Benchmark and Model for PRNU-Based Camera Identification",
+      "authors": [
+        "Florinel Alin Croitoru",
+        "Vlad Hondru",
+        "Radu Tudor Ionescu"
+      ],
+      "year": 2025,
+      "arxiv": "2509.17581",
+      "doi": "10.48550/arXiv.2509.17581"
+    },
+    "manifest_path": "/Users/rick/Downloads/physres3_prnu_heat_transfer/data/prnu_bench/manifest.json",
+    "manifest_sha256": "9e7517fe94de26486c62bed4f390337ae71d4866af8bcb8c0d650cae94e113f6"
+  },
+  "config": {
+    "data_root": "/Users/rick/Downloads/physres3_prnu_heat_transfer/data/prnu_bench",
+    "artifact_root": "/Users/rick/Downloads/physres3_prnu_heat_transfer/artifacts/prnu_bench_validation",
+    "bands": 24,
+    "bootstrap_replicates": 5000,
+    "seed": 20260813,
+    "wavelet_levels": 4,
+    "wavelet_sigma": 5.0,
+    "shift_y": 37,
+    "shift_x": 53
+  },
+  "degradations": {
+    "jpeg70": {
+      "quality": 70,
+      "subsampling": 2
+    },
+    "jpeg30": {
+      "quality": 30,
+      "subsampling": 2
+    },
+    "severe": {
+      "gaussian_sigma": 1.2,
+      "downsample_scale": 0.35,
+      "resampling": "Pillow LANCZOS",
+      "jpeg_quality": 10,
+      "jpeg_subsampling": 2
+    }
+  },
+  "software": {
+    "python": "3.14.0 (v3.14.0:ebf955df7a8, Oct  7 2025, 08:20:14) [Clang 16.0.0 (clang-1600.0.26.6)]",
+    "platform": "macOS-26.1-arm64-arm-64bit-Mach-O",
+    "numpy": "2.5.2",
+    "pandas": "2.3.3",
+    "pillow": "12.0.0",
+    "pywavelets": "1.8.0"
+  },
+  "code": {
+    "analysis_path": "/Users/rick/Downloads/physres3_prnu_heat_transfer/prnu_bench_validation.py",
+    "analysis_sha256": "03cbdb2b882f527f58bb91d38840be947fc441d8f070be1a2297984b467a40d3",
+    "prnu_vendor_path": "/Users/rick/Downloads/physres1_pilot/vendor/prnu-python",
+    "prnu_vendor_functions_sha256": "2147e2c0467980100841da716ca12e1c25681c181beae2ff82f55f41f758e3af",
+    "prnu_vendor_license": "MIT"
+  },
+  "input_verification": {
+    "selected_payloads_verified": 25,
+    "selected_payload_bytes": 76249956,
+    "camera_19_model": [
+      "web camera",
+      "Hama C-400"
+    ],
+    "camera_21_model": [
+      "web camera",
+      "Hama C-400"
+    ],
+    "both_sensors_in_official_test_devices": true,
+    "manifest_revision": "3cd515c8e989c9f7b1f2c8b8af232a6f341714dd",
+    "manifest_license": "CC-BY-SA-4.0",
+    "metadata_sha256": "654a3a3f40f8b95783f684b9c9d63f55ccf997182c76cfa7e994881116d406d7",
+    "test_devices_sha256": "e4b606dd2eec2a5f6825071eb87e656a0f7c1680c54f7d7c84ac67dbb565d9c0"
+  },
+  "outputs": {
+    "feature_cache_v2.npz": {
+      "bytes": 7824168,
+      "sha256": "d83242fa88f0a052754f379e85ad0713933b11bbfadea2a527c0b73abc0f1c21"
+    },
+    "fitted_parameters.csv": {
+      "bytes": 5556,
+      "sha256": "9f8cb040099911e6adf3ab6777dc82349bfe149d110f20e64ea21400b2d4ffc4"
+    },
+    "method_metrics.csv": {
+      "bytes": 13931,
+      "sha256": "a4d204155f7f44bc028241ce751bc5b34a5c2b8f682a96d13b4a9b11c8c3275e"
+    },
+    "paired_query_bootstrap_replicates.csv": {
+      "bytes": 15413091,
+      "sha256": "9181d99ab26a3a7172ba45ebd321ee6fa0b0ffd2618d0207e44cecc826ac42c9"
+    },
+    "paired_query_bootstrap_summary.csv": {
+      "bytes": 10070,
+      "sha256": "b4975a87abde9219a82979948d342cd73f2de90876bdc27981b6689bb41b1258"
+    },
+    "query_scores.csv": {
+      "bytes": 101235,
+      "sha256": "728b79bc13b5d9182022035a405115a3862750ceab938c036ed61e3bfe3cadaa"
+    },
+    "radial_transfer_and_filters.csv": {
+      "bytes": 26981,
+      "sha256": "194cf89bf2122339ada140d513456f3241d265155397238b07eff2f215466130"
+    },
+    "reference_fingerprint.npy": {
+      "bytes": 8294528,
+      "sha256": "057000d9a34f4a63bdfcd672b69a458a3ee7b285e5f5745aa9a5eafdbea27ce5"
+    },
+    "spatial_falsification.csv": {
+      "bytes": 26711,
+      "sha256": "5e1c0380f8f0d56574db71c7e8b3838f0b8756e86d441e4569cb761faf02c0cd"
+    },
+    "spatial_falsification_summary.csv": {
+      "bytes": 6543,
+      "sha256": "9361bcd9a4b6e73ac70a8be3e59e854016baa917a72402b427c95eb5ace2e80d"
+    },
+    "summary.json": {
+      "bytes": 5269,
+      "sha256": "0f3be77f6d6fa6d2477b08e2c7070d5f850f65e43496ff70f76176c37395268a"
+    }
+  }
+}

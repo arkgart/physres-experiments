@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "protocol_id": "PHYSRES5-PRNU-TRANSFER-REG-R1",
+  "split": "development",
+  "status": "PAYLOAD_VERIFIED",
+  "verified_at_utc": "2026-08-20T05:32:43.217893+00:00",
+  "file_count": 180,
+  "total_bytes": 541236267,
+  "locked_config_sha256": "c02b41a66cf5b26edc27f4f469792cda7a3361268c86cde972e23490e89aaa0d",
+  "manifest_sha256": "7b6b08fc099b16df03c0a6984ccad4057a07098a9c77aee8078324f188431fdf",
+  "frozen_dev_choices_sha256": null,
+  "sealed_test_open_receipt_sha256": null
+}

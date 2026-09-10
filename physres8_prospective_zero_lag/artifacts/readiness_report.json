@@ -1,0 +1,253 @@
+{
+  "checks": [
+    {
+      "details": {
+        "columns": 19,
+        "rows": 60
+      },
+      "name": "schema:devices.csv",
+      "status": "PASS"
+    },
+    {
+      "details": {
+        "columns": 6,
+        "rows": 30
+      },
+      "name": "schema:operators.csv",
+      "status": "PASS"
+    },
+    {
+      "details": {
+        "columns": 6,
+        "rows": 45
+      },
+      "name": "schema:subjects.csv",
+      "status": "PASS"
+    },
+    {
+      "details": {
+        "columns": 18,
+        "rows": 60
+      },
+      "name": "schema:sessions.csv",
+      "status": "PASS"
+    },
+    {
+      "details": {
+        "columns": 26,
+        "rows": 3900
+      },
+      "name": "schema:capture_plan.csv",
+      "status": "PASS"
+    },
+    {
+      "details": {
+        "columns": 45,
+        "rows": 0
+      },
+      "name": "schema:captures.csv",
+      "status": "PASS"
+    },
+    {
+      "details": {
+        "columns": 20,
+        "rows": 0
+      },
+      "name": "schema:registrations.csv",
+      "status": "PASS"
+    },
+    {
+      "details": {
+        "columns": 13,
+        "rows": 1080
+      },
+      "name": "schema:trials.csv",
+      "status": "PASS"
+    },
+    {
+      "details": {
+        "columns": 5,
+        "rows": 1080
+      },
+      "name": "schema:trial_key.private.csv",
+      "status": "PASS"
+    },
+    {
+      "details": {
+        "columns": 12,
+        "rows": 0
+      },
+      "name": "schema:scores.csv",
+      "status": "PASS"
+    },
+    {
+      "details": 60,
+      "name": "unique:device IDs",
+      "status": "PASS"
+    },
+    {
+      "details": 30,
+      "name": "unique:operator IDs",
+      "status": "PASS"
+    },
+    {
+      "details": 45,
+      "name": "unique:subject IDs",
+      "status": "PASS"
+    },
+    {
+      "details": 60,
+      "name": "unique:session IDs",
+      "status": "PASS"
+    },
+    {
+      "details": 3900,
+      "name": "unique:capture-plan IDs",
+      "status": "PASS"
+    },
+    {
+      "details": 1080,
+      "name": "unique:trial IDs",
+      "status": "PASS"
+    },
+    {
+      "details": 1080,
+      "name": "unique:trial-key IDs",
+      "status": "PASS"
+    },
+    {
+      "details": {
+        "dev": 10,
+        "sealed_test": 20
+      },
+      "name": "design:target_camera_counts",
+      "status": "PASS"
+    },
+    {
+      "details": {
+        "dev": 5,
+        "sealed_test": 10
+      },
+      "name": "design:same_model_physical_pairs",
+      "status": "PASS"
+    },
+    {
+      "details": {
+        "displays": 30,
+        "pairs": 15
+      },
+      "name": "independence:two_pair_exclusive_displays",
+      "status": "PASS"
+    },
+    {
+      "details": {
+        "pairs": 15,
+        "rows": 30
+      },
+      "name": "independence:pair_exclusive_operators",
+      "status": "PASS"
+    },
+    {
+      "details": {
+        "pairs": 15,
+        "rows": 45
+      },
+      "name": "independence:pair_exclusive_subjects",
+      "status": "PASS"
+    },
+    {
+      "details": {
+        "targets": 30
+      },
+      "name": "sessions:two_session_structure",
+      "status": "PASS"
+    },
+    {
+      "details": {
+        "dev": 1300,
+        "sealed_test": 2600
+      },
+      "name": "capture_plan:physical_file_counts",
+      "status": "PASS"
+    },
+    {
+      "details": {
+        "dev": 360,
+        "sealed_test": 720
+      },
+      "name": "capture_plan:probe_clip_counts",
+      "status": "PASS"
+    },
+    {
+      "details": {
+        "targets": 30
+      },
+      "name": "capture_plan:per_target_matrix",
+      "status": "PASS"
+    },
+    {
+      "details": 480,
+      "name": "capture_plan:replay_lineage_and_mate_recorder",
+      "status": "PASS"
+    },
+    {
+      "details": {
+        "primary": {
+          "dev": 90,
+          "sealed_test": 180
+        },
+        "trials": 1080
+      },
+      "name": "trials:complete_prefrozen_plan",
+      "status": "PASS"
+    },
+    {
+      "details": {
+        "dev": 5,
+        "sealed_test": 10,
+        "unit": "same_model_physical_pair"
+      },
+      "name": "independence:analysis_components",
+      "status": "PASS"
+    },
+    {
+      "details": "captures.csv contains no physical files",
+      "name": "physical:capture_manifest",
+      "status": "PENDING"
+    },
+    {
+      "details": "populate HMAC-SHA256 identifiers without storing raw serials/key",
+      "name": "physical:serial_hmac_inventory",
+      "status": "PENDING"
+    },
+    {
+      "details": "record two sessions 7\u201314 days apart",
+      "name": "physical:session_timestamps",
+      "status": "PENDING"
+    },
+    {
+      "details": "capture native files, hash bytes, and probe media metadata",
+      "name": "physical:file_hashes_and_ffprobe",
+      "status": "PENDING"
+    },
+    {
+      "details": "estimate Session-A transforms without PRNU or labels",
+      "name": "physical:registration_records",
+      "status": "PENDING"
+    },
+    {
+      "details": "finish 10-device development phase and sign freeze before sealed capture",
+      "name": "freeze:development_then_sealed",
+      "status": "PENDING"
+    }
+  ],
+  "counts": {
+    "checks_failed": 0,
+    "checks_passed": 29,
+    "checks_pending": 6
+  },
+  "physical_ready": false,
+  "protocol_version": "PHYSRES8-PROSPECTIVE-R1",
+  "schema_valid": true,
+  "status": "SOFTWARE_READY_AWAITING_PHYSICAL_CAPTURE"
+}

@@ -1,0 +1,201 @@
+comparison,description,left_out_component,delta_AUC,delta_mean_paired_margin
+delta_order_pad,Primary Δorder: ordered PAD minus identical-frame shuffled PAD,RC_049be60ce660,0.013717421124828544,0.010179087631473127
+delta_order_pad,Primary Δorder: ordered PAD minus identical-frame shuffled PAD,RC_3275f2262ff3,0.012755102040816424,0.010769533044419966
+delta_order_pad,Primary Δorder: ordered PAD minus identical-frame shuffled PAD,RC_4085791628de,0.01913265306122447,0.009617384803716211
+delta_order_pad,Primary Δorder: ordered PAD minus identical-frame shuffled PAD,RC_4433898301c3,0.015306122448979553,0.023992772103387683
+delta_order_pad,Primary Δorder: ordered PAD minus identical-frame shuffled PAD,RC_4a7ca44fb49d,0.01658163265306134,0.021758049152845516
+delta_order_pad,Primary Δorder: ordered PAD minus identical-frame shuffled PAD,RC_52b67e1766d1,0.010973936899862813,0.017483107362075367
+delta_order_pad,Primary Δorder: ordered PAD minus identical-frame shuffled PAD,RC_5790f65d5327,0.015306122448979553,0.0239333062928635
+delta_order_pad,Primary Δorder: ordered PAD minus identical-frame shuffled PAD,RC_69af65de6ed7,0.015306122448979664,0.026361687788307275
+delta_order_pad,Primary Δorder: ordered PAD minus identical-frame shuffled PAD,RC_6c4778b65670,0.015306122448979664,0.02624633150851574
+delta_order_pad,Primary Δorder: ordered PAD minus identical-frame shuffled PAD,RC_725c615f8a01,0.015306122448979664,0.017599363884708286
+delta_order_pad,Primary Δorder: ordered PAD minus identical-frame shuffled PAD,RC_7df4361cb621,0.012755102040816313,0.00882867662629172
+delta_order_pad,Primary Δorder: ordered PAD minus identical-frame shuffled PAD,RC_7f4b4f720237,0.01658163265306123,0.020644916405836433
+delta_order_pad,Primary Δorder: ordered PAD minus identical-frame shuffled PAD,RC_87be5c272ad1,0.012755102040816313,0.02119550954623728
+delta_order_pad,Primary Δorder: ordered PAD minus identical-frame shuffled PAD,RC_95ed93fff9d2,0.015306122448979553,0.024067021446118497
+delta_order_pad,Primary Δorder: ordered PAD minus identical-frame shuffled PAD,RC_9dc19aeee6c2,0.01658163265306123,0.03745141042585809
+delta_order_pad,Primary Δorder: ordered PAD minus identical-frame shuffled PAD,RC_a80c96382d7d,0.015306122448979664,0.022509938332373913
+delta_order_pad,Primary Δorder: ordered PAD minus identical-frame shuffled PAD,RC_c08cde6497e8,0.01658163265306123,0.034313631502222774
+delta_order_pad,Primary Δorder: ordered PAD minus identical-frame shuffled PAD,RC_c9484c4f01fd,0.019204389574759895,0.02624538383555408
+delta_order_pad,Primary Δorder: ordered PAD minus identical-frame shuffled PAD,RC_d72221afa231,0.011479591836734637,0.014366134348045678
+delta_order_pad,Primary Δorder: ordered PAD minus identical-frame shuffled PAD,RC_dcfb6c504a90,0.015306122448979442,0.019661077490016776
+delta_order_pad,Primary Δorder: ordered PAD minus identical-frame shuffled PAD,RC_e2101895156c,0.015306122448979553,0.01941581510655599
+delta_order_pad,Primary Δorder: ordered PAD minus identical-frame shuffled PAD,RC_e608f2c3ac2c,0.01658163265306123,0.009316560625379333
+delta_order_pad,Primary Δorder: ordered PAD minus identical-frame shuffled PAD,RC_f20ac2aa0521,0.017832647462277085,0.022164300644770263
+delta_order_pad,Primary Δorder: ordered PAD minus identical-frame shuffled PAD,RC_f9007c1c82ee,0.017857142857142905,0.04274168774962117
+delta_order_pad,Primary Δorder: ordered PAD minus identical-frame shuffled PAD,RC_fa7c4d513fc3,0.01658163265306123,0.014688201040520488
+delta_fusion_primary,Primary Δfusion: nested ordered PAD+PRNU minus ordered PAD,RC_049be60ce660,0.001371742112482921,-0.08204921663746134
+delta_fusion_primary,Primary Δfusion: nested ordered PAD+PRNU minus ordered PAD,RC_3275f2262ff3,0.0012755102040816757,-0.09562558956950484
+delta_fusion_primary,Primary Δfusion: nested ordered PAD+PRNU minus ordered PAD,RC_4085791628de,0.0012755102040815647,-0.09210968515171758
+delta_fusion_primary,Primary Δfusion: nested ordered PAD+PRNU minus ordered PAD,RC_4433898301c3,0.0012755102040816757,-0.095047134844503
+delta_fusion_primary,Primary Δfusion: nested ordered PAD+PRNU minus ordered PAD,RC_4a7ca44fb49d,-0.0025510204081633514,-0.09203269580759965
+delta_fusion_primary,Primary Δfusion: nested ordered PAD+PRNU minus ordered PAD,RC_52b67e1766d1,0.0,-0.12025319232004472
+delta_fusion_primary,Primary Δfusion: nested ordered PAD+PRNU minus ordered PAD,RC_5790f65d5327,0.003826530612244916,-0.08575791176808467
+delta_fusion_primary,Primary Δfusion: nested ordered PAD+PRNU minus ordered PAD,RC_69af65de6ed7,-0.003826530612244916,-0.10070973735273281
+delta_fusion_primary,Primary Δfusion: nested ordered PAD+PRNU minus ordered PAD,RC_6c4778b65670,0.003826530612244805,-0.09392518996703036
+delta_fusion_primary,Primary Δfusion: nested ordered PAD+PRNU minus ordered PAD,RC_725c615f8a01,0.0012755102040816757,-0.10820663873422665
+delta_fusion_primary,Primary Δfusion: nested ordered PAD+PRNU minus ordered PAD,RC_7df4361cb621,0.0012755102040815647,-0.09126426027961854
+delta_fusion_primary,Primary Δfusion: nested ordered PAD+PRNU minus ordered PAD,RC_7f4b4f720237,0.0025510204081633514,-0.08390801860796548
+delta_fusion_primary,Primary Δfusion: nested ordered PAD+PRNU minus ordered PAD,RC_87be5c272ad1,0.0025510204081632404,-0.1270627200637675
+delta_fusion_primary,Primary Δfusion: nested ordered PAD+PRNU minus ordered PAD,RC_95ed93fff9d2,0.0063775510204081565,-0.08941970300788626
+delta_fusion_primary,Primary Δfusion: nested ordered PAD+PRNU minus ordered PAD,RC_9dc19aeee6c2,0.0025510204081632404,-0.08166302658753866
+delta_fusion_primary,Primary Δfusion: nested ordered PAD+PRNU minus ordered PAD,RC_a80c96382d7d,0.0,-0.09326861135686637
+delta_fusion_primary,Primary Δfusion: nested ordered PAD+PRNU minus ordered PAD,RC_c08cde6497e8,0.0012755102040816757,-0.08762837865128792
+delta_fusion_primary,Primary Δfusion: nested ordered PAD+PRNU minus ordered PAD,RC_c9484c4f01fd,-0.006858710562414272,-0.15310564157079476
+delta_fusion_primary,Primary Δfusion: nested ordered PAD+PRNU minus ordered PAD,RC_d72221afa231,0.005102040816326592,-0.11252581206826684
+delta_fusion_primary,Primary Δfusion: nested ordered PAD+PRNU minus ordered PAD,RC_dcfb6c504a90,0.0025510204081633514,-0.08586545059923112
+delta_fusion_primary,Primary Δfusion: nested ordered PAD+PRNU minus ordered PAD,RC_e2101895156c,0.0012755102040815647,-0.1327878183965674
+delta_fusion_primary,Primary Δfusion: nested ordered PAD+PRNU minus ordered PAD,RC_e608f2c3ac2c,0.0012755102040815647,-0.0747771821902865
+delta_fusion_primary,Primary Δfusion: nested ordered PAD+PRNU minus ordered PAD,RC_f20ac2aa0521,0.001371742112482921,-0.08031345817426483
+delta_fusion_primary,Primary Δfusion: nested ordered PAD+PRNU minus ordered PAD,RC_f9007c1c82ee,0.0,-0.0969609691603055
+delta_fusion_primary,Primary Δfusion: nested ordered PAD+PRNU minus ordered PAD,RC_fa7c4d513fc3,0.0,-0.12751486559307623
+delta_fusion_vs_unordered,Primary fusion minus strongest unordered RGB comparator,RC_049be60ce660,-0.012345679012345623,-0.0518361696227434
+delta_fusion_vs_unordered,Primary fusion minus strongest unordered RGB comparator,RC_3275f2262ff3,-0.008928571428571397,-0.06784607235099172
+delta_fusion_vs_unordered,Primary fusion minus strongest unordered RGB comparator,RC_4085791628de,-0.005102040816326592,-0.06783507722408277
+delta_fusion_vs_unordered,Primary fusion minus strongest unordered RGB comparator,RC_4433898301c3,-0.010204081632652962,-0.06305736318317168
+delta_fusion_vs_unordered,Primary fusion minus strongest unordered RGB comparator,RC_4a7ca44fb49d,-0.0063775510204081565,-0.06735472265062681
+delta_fusion_vs_unordered,Primary fusion minus strongest unordered RGB comparator,RC_52b67e1766d1,-0.009602194787379892,-0.11009775722013937
+delta_fusion_vs_unordered,Primary fusion minus strongest unordered RGB comparator,RC_5790f65d5327,-0.007653061224489832,-0.06047304454655511
+delta_fusion_vs_unordered,Primary fusion minus strongest unordered RGB comparator,RC_69af65de6ed7,-0.02168367346938771,-0.10396897944641048
+delta_fusion_vs_unordered,Primary fusion minus strongest unordered RGB comparator,RC_6c4778b65670,-0.008928571428571397,-0.059291712232768745
+delta_fusion_vs_unordered,Primary fusion minus strongest unordered RGB comparator,RC_725c615f8a01,-0.012755102040816313,-0.11232089989549676
+delta_fusion_vs_unordered,Primary fusion minus strongest unordered RGB comparator,RC_7df4361cb621,-0.008928571428571508,-0.06552389780570511
+delta_fusion_vs_unordered,Primary fusion minus strongest unordered RGB comparator,RC_7f4b4f720237,-0.0025510204081632404,-0.04749312218727564
+delta_fusion_vs_unordered,Primary fusion minus strongest unordered RGB comparator,RC_87be5c272ad1,-0.003826530612244916,-0.1026928757315051
+delta_fusion_vs_unordered,Primary fusion minus strongest unordered RGB comparator,RC_95ed93fff9d2,-0.003826530612244916,-0.061537040443336855
+delta_fusion_vs_unordered,Primary fusion minus strongest unordered RGB comparator,RC_9dc19aeee6c2,-0.007653061224489832,-0.03412369648593461
+delta_fusion_vs_unordered,Primary fusion minus strongest unordered RGB comparator,RC_a80c96382d7d,-0.0063775510204081565,-0.06971607995975337
+delta_fusion_vs_unordered,Primary fusion minus strongest unordered RGB comparator,RC_c08cde6497e8,-0.010204081632653073,-0.06310625102912049
+delta_fusion_vs_unordered,Primary fusion minus strongest unordered RGB comparator,RC_c9484c4f01fd,-0.012345679012345734,-0.11215851565030732
+delta_fusion_vs_unordered,Primary fusion minus strongest unordered RGB comparator,RC_d72221afa231,-0.012755102040816313,-0.09269573852906765
+delta_fusion_vs_unordered,Primary fusion minus strongest unordered RGB comparator,RC_dcfb6c504a90,-0.007653061224489832,-0.04589360624089922
+delta_fusion_vs_unordered,Primary fusion minus strongest unordered RGB comparator,RC_e2101895156c,-0.012755102040816535,-0.1150314123715146
+delta_fusion_vs_unordered,Primary fusion minus strongest unordered RGB comparator,RC_e608f2c3ac2c,-0.008928571428571508,-0.057817725111087404
+delta_fusion_vs_unordered,Primary fusion minus strongest unordered RGB comparator,RC_f20ac2aa0521,-0.012345679012345623,-0.08104235375369129
+delta_fusion_vs_unordered,Primary fusion minus strongest unordered RGB comparator,RC_f9007c1c82ee,-0.011479591836734637,-0.05679128363551045
+delta_fusion_vs_unordered,Primary fusion minus strongest unordered RGB comparator,RC_fa7c4d513fc3,-0.012755102040816313,-0.1253429638413297
+delta_fusion_unordered_secondary,Secondary nested unordered PAD+PRNU minus unordered PAD,RC_049be60ce660,-0.005486968449931351,-0.0775507054043314
+delta_fusion_unordered_secondary,Secondary nested unordered PAD+PRNU minus unordered PAD,RC_3275f2262ff3,-0.0025510204081631294,-0.0928506730381311
+delta_fusion_unordered_secondary,Secondary nested unordered PAD+PRNU minus unordered PAD,RC_4085791628de,-0.0012755102040816757,-0.09042588031208809
+delta_fusion_unordered_secondary,Secondary nested unordered PAD+PRNU minus unordered PAD,RC_4433898301c3,-0.003826530612244694,-0.0908713127408991
+delta_fusion_unordered_secondary,Secondary nested unordered PAD+PRNU minus unordered PAD,RC_4a7ca44fb49d,-0.0012755102040816757,-0.08993425373029185
+delta_fusion_unordered_secondary,Secondary nested unordered PAD+PRNU minus unordered PAD,RC_52b67e1766d1,-0.00411522633744843,-0.12351975930424963
+delta_fusion_unordered_secondary,Secondary nested unordered PAD+PRNU minus unordered PAD,RC_5790f65d5327,-0.0012755102040815647,-0.08417195024207014
+delta_fusion_unordered_secondary,Secondary nested unordered PAD+PRNU minus unordered PAD,RC_69af65de6ed7,-0.008928571428571397,-0.10783848427041653
+delta_fusion_unordered_secondary,Secondary nested unordered PAD+PRNU minus unordered PAD,RC_6c4778b65670,-0.0025510204081631294,-0.08928290746312051
+delta_fusion_unordered_secondary,Secondary nested unordered PAD+PRNU minus unordered PAD,RC_725c615f8a01,-0.0012755102040816757,-0.11523054047243453
+delta_fusion_unordered_secondary,Secondary nested unordered PAD+PRNU minus unordered PAD,RC_7df4361cb621,-0.0025510204081633514,-0.08858855812612854
+delta_fusion_unordered_secondary,Secondary nested unordered PAD+PRNU minus unordered PAD,RC_7f4b4f720237,1.1102230246251565e-16,-0.07873872028353257
+delta_fusion_unordered_secondary,Secondary nested unordered PAD+PRNU minus unordered PAD,RC_87be5c272ad1,0.0012755102040815647,-0.12701436534647792
+delta_fusion_unordered_secondary,Secondary nested unordered PAD+PRNU minus unordered PAD,RC_95ed93fff9d2,0.0,-0.08707482805499556
+delta_fusion_unordered_secondary,Secondary nested unordered PAD+PRNU minus unordered PAD,RC_9dc19aeee6c2,-0.0025510204081633514,-0.07287235212240928
+delta_fusion_unordered_secondary,Secondary nested unordered PAD+PRNU minus unordered PAD,RC_a80c96382d7d,-0.0025510204081633514,-0.09155818974054553
+delta_fusion_unordered_secondary,Secondary nested unordered PAD+PRNU minus unordered PAD,RC_c08cde6497e8,-0.0025510204081633514,-0.08457876744558801
+delta_fusion_unordered_secondary,Secondary nested unordered PAD+PRNU minus unordered PAD,RC_c9484c4f01fd,-0.004115226337448541,-0.1505587721205095
+delta_fusion_unordered_secondary,Secondary nested unordered PAD+PRNU minus unordered PAD,RC_d72221afa231,-1.1102230246251565e-16,-0.11193598401797766
+delta_fusion_unordered_secondary,Secondary nested unordered PAD+PRNU minus unordered PAD,RC_dcfb6c504a90,0.0012755102040816757,-0.07897784459376433
+delta_fusion_unordered_secondary,Secondary nested unordered PAD+PRNU minus unordered PAD,RC_e2101895156c,-0.003826530612245027,-0.13478471168084272
+delta_fusion_unordered_secondary,Secondary nested unordered PAD+PRNU minus unordered PAD,RC_e608f2c3ac2c,1.1102230246251565e-16,-0.07398610722139587
+delta_fusion_unordered_secondary,Secondary nested unordered PAD+PRNU minus unordered PAD,RC_f20ac2aa0521,-0.002743484224965842,-0.08491997122838169
+delta_fusion_unordered_secondary,Secondary nested unordered PAD+PRNU minus unordered PAD,RC_f9007c1c82ee,-0.003826530612244916,-0.08909402772462016
+delta_fusion_unordered_secondary,Secondary nested unordered PAD+PRNU minus unordered PAD,RC_fa7c4d513fc3,-0.005102040816326592,-0.13338689831522688
+delta_prnu_order,Ordered temporal PRNU minus shuffled temporal PRNU,RC_049be60ce660,-0.004115226337448541,0.1002211378595721
+delta_prnu_order,Ordered temporal PRNU minus shuffled temporal PRNU,RC_3275f2262ff3,-0.0012755102040815647,0.10261379648877822
+delta_prnu_order,Ordered temporal PRNU minus shuffled temporal PRNU,RC_4085791628de,0.012755102040816313,0.11610977824038438
+delta_prnu_order,Ordered temporal PRNU minus shuffled temporal PRNU,RC_4433898301c3,0.030612244897959107,0.1413851131792463
+delta_prnu_order,Ordered temporal PRNU minus shuffled temporal PRNU,RC_4a7ca44fb49d,-0.0140306122448981,0.08367074251752304
+delta_prnu_order,Ordered temporal PRNU minus shuffled temporal PRNU,RC_52b67e1766d1,-0.002743484224965731,0.11555598643775633
+delta_prnu_order,Ordered temporal PRNU minus shuffled temporal PRNU,RC_5790f65d5327,0.0063775510204081565,0.0990871970819337
+delta_prnu_order,Ordered temporal PRNU minus shuffled temporal PRNU,RC_69af65de6ed7,0.0063775510204081565,0.10633699604210078
+delta_prnu_order,Ordered temporal PRNU minus shuffled temporal PRNU,RC_6c4778b65670,0.011479591836734748,0.10851952056705405
+delta_prnu_order,Ordered temporal PRNU minus shuffled temporal PRNU,RC_725c615f8a01,0.0,0.09725961281343198
+delta_prnu_order,Ordered temporal PRNU minus shuffled temporal PRNU,RC_7df4361cb621,0.0012755102040815647,0.1078975351811372
+delta_prnu_order,Ordered temporal PRNU minus shuffled temporal PRNU,RC_7f4b4f720237,0.012755102040816313,0.11516925794845612
+delta_prnu_order,Ordered temporal PRNU minus shuffled temporal PRNU,RC_87be5c272ad1,0.012755102040816313,0.09996322642264321
+delta_prnu_order,Ordered temporal PRNU minus shuffled temporal PRNU,RC_95ed93fff9d2,0.017857142857142905,0.12111627205435893
+delta_prnu_order,Ordered temporal PRNU minus shuffled temporal PRNU,RC_9dc19aeee6c2,0.011479591836734637,0.11057739624404128
+delta_prnu_order,Ordered temporal PRNU minus shuffled temporal PRNU,RC_a80c96382d7d,-0.0025510204081633514,0.09830991812497203
+delta_prnu_order,Ordered temporal PRNU minus shuffled temporal PRNU,RC_c08cde6497e8,0.0025510204081632404,0.08567939153712467
+delta_prnu_order,Ordered temporal PRNU minus shuffled temporal PRNU,RC_c9484c4f01fd,0.023319615912208436,0.10762413385751846
+delta_prnu_order,Ordered temporal PRNU minus shuffled temporal PRNU,RC_d72221afa231,0.0063775510204081565,0.10991619526286078
+delta_prnu_order,Ordered temporal PRNU minus shuffled temporal PRNU,RC_dcfb6c504a90,0.015306122448979553,0.11494392445836854
+delta_prnu_order,Ordered temporal PRNU minus shuffled temporal PRNU,RC_e2101895156c,0.01658163265306123,0.11445977666711593
+delta_prnu_order,Ordered temporal PRNU minus shuffled temporal PRNU,RC_e608f2c3ac2c,0.015306122448979553,0.1204086582386007
+delta_prnu_order,Ordered temporal PRNU minus shuffled temporal PRNU,RC_f20ac2aa0521,-0.001371742112482921,0.09389767833459595
+delta_prnu_order,Ordered temporal PRNU minus shuffled temporal PRNU,RC_f9007c1c82ee,0.003826530612244916,0.0925832977622788
+delta_prnu_order,Ordered temporal PRNU minus shuffled temporal PRNU,RC_fa7c4d513fc3,-0.0012755102040815647,0.07253799649467929
+delta_zero_lag_vs_shift,Post-hoc zero-lag NCC minus deterministic spatial-shift control,RC_049be60ce660,0.35253772290809327,0.015419384019049718
+delta_zero_lag_vs_shift,Post-hoc zero-lag NCC minus deterministic spatial-shift control,RC_3275f2262ff3,0.3392857142857143,0.015056231713239042
+delta_zero_lag_vs_shift,Post-hoc zero-lag NCC minus deterministic spatial-shift control,RC_4085791628de,0.3660714285714286,0.01543500266591089
+delta_zero_lag_vs_shift,Post-hoc zero-lag NCC minus deterministic spatial-shift control,RC_4433898301c3,0.35841836734693866,0.015171489546721739
+delta_zero_lag_vs_shift,Post-hoc zero-lag NCC minus deterministic spatial-shift control,RC_4a7ca44fb49d,0.3443877551020409,0.014937110305286857
+delta_zero_lag_vs_shift,Post-hoc zero-lag NCC minus deterministic spatial-shift control,RC_52b67e1766d1,0.3443072702331963,0.013533303818671448
+delta_zero_lag_vs_shift,Post-hoc zero-lag NCC minus deterministic spatial-shift control,RC_5790f65d5327,0.3737244897959183,0.015285721173855377
+delta_zero_lag_vs_shift,Post-hoc zero-lag NCC minus deterministic spatial-shift control,RC_69af65de6ed7,0.3660714285714286,0.014752372243980063
+delta_zero_lag_vs_shift,Post-hoc zero-lag NCC minus deterministic spatial-shift control,RC_6c4778b65670,0.3520408163265306,0.015066668916381597
+delta_zero_lag_vs_shift,Post-hoc zero-lag NCC minus deterministic spatial-shift control,RC_725c615f8a01,0.340561224489796,0.014735379112564818
+delta_zero_lag_vs_shift,Post-hoc zero-lag NCC minus deterministic spatial-shift control,RC_7df4361cb621,0.34183673469387754,0.014700849651437642
+delta_zero_lag_vs_shift,Post-hoc zero-lag NCC minus deterministic spatial-shift control,RC_7f4b4f720237,0.3839285714285714,0.01557332820073365
+delta_zero_lag_vs_shift,Post-hoc zero-lag NCC minus deterministic spatial-shift control,RC_87be5c272ad1,0.35459183673469397,0.01363509492841251
+delta_zero_lag_vs_shift,Post-hoc zero-lag NCC minus deterministic spatial-shift control,RC_95ed93fff9d2,0.32908163265306123,0.014983396478152725
+delta_zero_lag_vs_shift,Post-hoc zero-lag NCC minus deterministic spatial-shift control,RC_9dc19aeee6c2,0.3609693877551019,0.015216768527593924
+delta_zero_lag_vs_shift,Post-hoc zero-lag NCC minus deterministic spatial-shift control,RC_a80c96382d7d,0.34566326530612235,0.014890326559055539
+delta_zero_lag_vs_shift,Post-hoc zero-lag NCC minus deterministic spatial-shift control,RC_c08cde6497e8,0.3584183673469389,0.01537039291959499
+delta_zero_lag_vs_shift,Post-hoc zero-lag NCC minus deterministic spatial-shift control,RC_c9484c4f01fd,0.374485596707819,0.013452251808183909
+delta_zero_lag_vs_shift,Post-hoc zero-lag NCC minus deterministic spatial-shift control,RC_d72221afa231,0.3622448979591837,0.014988433297718847
+delta_zero_lag_vs_shift,Post-hoc zero-lag NCC minus deterministic spatial-shift control,RC_dcfb6c504a90,0.36862244897959173,0.015213947355449958
+delta_zero_lag_vs_shift,Post-hoc zero-lag NCC minus deterministic spatial-shift control,RC_e2101895156c,0.3431122448979592,0.014934660486275831
+delta_zero_lag_vs_shift,Post-hoc zero-lag NCC minus deterministic spatial-shift control,RC_e608f2c3ac2c,0.3354591836734694,0.014907627227849638
+delta_zero_lag_vs_shift,Post-hoc zero-lag NCC minus deterministic spatial-shift control,RC_f20ac2aa0521,0.3374485596707819,0.014666653149442882
+delta_zero_lag_vs_shift,Post-hoc zero-lag NCC minus deterministic spatial-shift control,RC_f9007c1c82ee,0.32397959183673475,0.013556260163452922
+delta_zero_lag_vs_shift,Post-hoc zero-lag NCC minus deterministic spatial-shift control,RC_fa7c4d513fc3,0.34183673469387765,0.01418088165516949
+delta_selfie_vs_early_aggregate,Separate-selfie aggregate PRNU minus early-video aggregate PRNU,RC_049be60ce660,-0.15912208504801095,-0.9212087939116393
+delta_selfie_vs_early_aggregate,Separate-selfie aggregate PRNU minus early-video aggregate PRNU,RC_3275f2262ff3,-0.14030612244897955,-0.8581889399502691
+delta_selfie_vs_early_aggregate,Separate-selfie aggregate PRNU minus early-video aggregate PRNU,RC_4085791628de,-0.1377551020408162,-0.8081449328306731
+delta_selfie_vs_early_aggregate,Separate-selfie aggregate PRNU minus early-video aggregate PRNU,RC_4433898301c3,-0.1556122448979591,-0.898558491590602
+delta_selfie_vs_early_aggregate,Separate-selfie aggregate PRNU minus early-video aggregate PRNU,RC_4a7ca44fb49d,-0.15306122448979598,-0.8756983476697364
+delta_selfie_vs_early_aggregate,Separate-selfie aggregate PRNU minus early-video aggregate PRNU,RC_52b67e1766d1,-0.1536351165980796,-0.8973577361233457
+delta_selfie_vs_early_aggregate,Separate-selfie aggregate PRNU minus early-video aggregate PRNU,RC_5790f65d5327,-0.1658163265306123,-0.8914827608507008
+delta_selfie_vs_early_aggregate,Separate-selfie aggregate PRNU minus early-video aggregate PRNU,RC_69af65de6ed7,-0.1377551020408163,-0.8758747728616958
+delta_selfie_vs_early_aggregate,Separate-selfie aggregate PRNU minus early-video aggregate PRNU,RC_6c4778b65670,-0.18494897959183676,-0.9298795159080835
+delta_selfie_vs_early_aggregate,Separate-selfie aggregate PRNU minus early-video aggregate PRNU,RC_725c615f8a01,-0.16836734693877553,-0.9252487738822041
+delta_selfie_vs_early_aggregate,Separate-selfie aggregate PRNU minus early-video aggregate PRNU,RC_7df4361cb621,-0.15433673469387754,-0.9151724788895883
+delta_selfie_vs_early_aggregate,Separate-selfie aggregate PRNU minus early-video aggregate PRNU,RC_7f4b4f720237,-0.15816326530612224,-0.8944334654460016
+delta_selfie_vs_early_aggregate,Separate-selfie aggregate PRNU minus early-video aggregate PRNU,RC_87be5c272ad1,-0.1556122448979591,-0.8253892271276935
+delta_selfie_vs_early_aggregate,Separate-selfie aggregate PRNU minus early-video aggregate PRNU,RC_95ed93fff9d2,-0.18112244897959184,-0.9324787225867318
+delta_selfie_vs_early_aggregate,Separate-selfie aggregate PRNU minus early-video aggregate PRNU,RC_9dc19aeee6c2,-0.17219387755102045,-0.934950847641699
+delta_selfie_vs_early_aggregate,Separate-selfie aggregate PRNU minus early-video aggregate PRNU,RC_a80c96382d7d,-0.17091836734693877,-0.9215720373913423
+delta_selfie_vs_early_aggregate,Separate-selfie aggregate PRNU minus early-video aggregate PRNU,RC_c08cde6497e8,-0.1466836734693877,-0.8508533190503745
+delta_selfie_vs_early_aggregate,Separate-selfie aggregate PRNU minus early-video aggregate PRNU,RC_c9484c4f01fd,-0.13443072702331949,-0.7055434447099739
+delta_selfie_vs_early_aggregate,Separate-selfie aggregate PRNU minus early-video aggregate PRNU,RC_d72221afa231,-0.1645408163265305,-0.8614976031863347
+delta_selfie_vs_early_aggregate,Separate-selfie aggregate PRNU minus early-video aggregate PRNU,RC_dcfb6c504a90,-0.1836734693877552,-0.9396660993944375
+delta_selfie_vs_early_aggregate,Separate-selfie aggregate PRNU minus early-video aggregate PRNU,RC_e2101895156c,-0.14158163265306123,-0.8056810576019767
+delta_selfie_vs_early_aggregate,Separate-selfie aggregate PRNU minus early-video aggregate PRNU,RC_e608f2c3ac2c,-0.14030612244897955,-0.7636224939059824
+delta_selfie_vs_early_aggregate,Separate-selfie aggregate PRNU minus early-video aggregate PRNU,RC_f20ac2aa0521,-0.15912208504801095,-0.9312468423396656
+delta_selfie_vs_early_aggregate,Separate-selfie aggregate PRNU minus early-video aggregate PRNU,RC_f9007c1c82ee,-0.13265306122448972,-0.7374892664185595
+delta_selfie_vs_early_aggregate,Separate-selfie aggregate PRNU minus early-video aggregate PRNU,RC_fa7c4d513fc3,-0.16709183673469385,-0.8509647055879552
+delta_posthoc_zero_lag_fusion,Post-hoc ordered PAD+zero-lag NCC minus ordered PAD,RC_049be60ce660,0.016460905349794275,-0.014352623852218915
+delta_posthoc_zero_lag_fusion,Post-hoc ordered PAD+zero-lag NCC minus ordered PAD,RC_3275f2262ff3,0.014030612244897989,-0.020708653227558438
+delta_posthoc_zero_lag_fusion,Post-hoc ordered PAD+zero-lag NCC minus ordered PAD,RC_4085791628de,0.015306122448979553,-0.011401076427678847
+delta_posthoc_zero_lag_fusion,Post-hoc ordered PAD+zero-lag NCC minus ordered PAD,RC_4433898301c3,0.015306122448979664,-0.01989219966203537
+delta_posthoc_zero_lag_fusion,Post-hoc ordered PAD+zero-lag NCC minus ordered PAD,RC_4a7ca44fb49d,0.008928571428571397,-0.02780429730825773
+delta_posthoc_zero_lag_fusion,Post-hoc ordered PAD+zero-lag NCC minus ordered PAD,RC_52b67e1766d1,0.016460905349794275,-0.053428746408560546
+delta_posthoc_zero_lag_fusion,Post-hoc ordered PAD+zero-lag NCC minus ordered PAD,RC_5790f65d5327,0.01913265306122458,-0.016014135429236687
+delta_posthoc_zero_lag_fusion,Post-hoc ordered PAD+zero-lag NCC minus ordered PAD,RC_69af65de6ed7,0.007653061224489832,-0.029820707076483988
+delta_posthoc_zero_lag_fusion,Post-hoc ordered PAD+zero-lag NCC minus ordered PAD,RC_6c4778b65670,0.015306122448979553,-0.02554991260395023
+delta_posthoc_zero_lag_fusion,Post-hoc ordered PAD+zero-lag NCC minus ordered PAD,RC_725c615f8a01,0.015306122448979553,-0.023090372487704958
+delta_posthoc_zero_lag_fusion,Post-hoc ordered PAD+zero-lag NCC minus ordered PAD,RC_7df4361cb621,0.014030612244897878,-0.02184235392252054
+delta_posthoc_zero_lag_fusion,Post-hoc ordered PAD+zero-lag NCC minus ordered PAD,RC_7f4b4f720237,0.015306122448979664,-0.00935689576754295
+delta_posthoc_zero_lag_fusion,Post-hoc ordered PAD+zero-lag NCC minus ordered PAD,RC_87be5c272ad1,0.007653061224489721,-0.08593198649670986
+delta_posthoc_zero_lag_fusion,Post-hoc ordered PAD+zero-lag NCC minus ordered PAD,RC_95ed93fff9d2,0.017857142857142905,-0.01712011637770461
+delta_posthoc_zero_lag_fusion,Post-hoc ordered PAD+zero-lag NCC minus ordered PAD,RC_9dc19aeee6c2,0.015306122448979664,-0.009518357176784509
+delta_posthoc_zero_lag_fusion,Post-hoc ordered PAD+zero-lag NCC minus ordered PAD,RC_a80c96382d7d,0.015306122448979553,-0.023828187702330084
+delta_posthoc_zero_lag_fusion,Post-hoc ordered PAD+zero-lag NCC minus ordered PAD,RC_c08cde6497e8,0.015306122448979553,-0.000630269342642098
+delta_posthoc_zero_lag_fusion,Post-hoc ordered PAD+zero-lag NCC minus ordered PAD,RC_c9484c4f01fd,0.008230452674897193,-0.10569749425613173
+delta_posthoc_zero_lag_fusion,Post-hoc ordered PAD+zero-lag NCC minus ordered PAD,RC_d72221afa231,0.015306122448979553,-0.02785026817171299
+delta_posthoc_zero_lag_fusion,Post-hoc ordered PAD+zero-lag NCC minus ordered PAD,RC_dcfb6c504a90,0.015306122448979664,-0.010151583067557146
+delta_posthoc_zero_lag_fusion,Post-hoc ordered PAD+zero-lag NCC minus ordered PAD,RC_e2101895156c,0.014030612244897878,-0.028990860002510832
+delta_posthoc_zero_lag_fusion,Post-hoc ordered PAD+zero-lag NCC minus ordered PAD,RC_e608f2c3ac2c,0.014030612244897878,-0.009210903892847178
+delta_posthoc_zero_lag_fusion,Post-hoc ordered PAD+zero-lag NCC minus ordered PAD,RC_f20ac2aa0521,0.016460905349794164,-0.019135938306213962
+delta_posthoc_zero_lag_fusion,Post-hoc ordered PAD+zero-lag NCC minus ordered PAD,RC_f9007c1c82ee,0.014030612244897878,-0.025156677195470545
+delta_posthoc_zero_lag_fusion,Post-hoc ordered PAD+zero-lag NCC minus ordered PAD,RC_fa7c4d513fc3,0.014030612244897878,-0.03687568590387058

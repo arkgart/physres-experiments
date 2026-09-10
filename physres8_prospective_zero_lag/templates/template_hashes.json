@@ -1,0 +1,13 @@
+{
+  "capture_plan.csv": "6e792981c94978af7d55ac7150dd6f988f576215e05e474a7316e548e3e07dd1",
+  "captures.csv": "8a3d397eed8fe1e08350f91e8fe1a6ad98d5f3e267f14381c2bc37ed05908e31",
+  "devices.csv": "ef60e2e2d897662e72eb63d50aeb6711814153d0cd718a00a31243054dc43f1b",
+  "operators.csv": "d790b642e92713092f2cad1dc0cc2a56b3c4275f97a7927c9b90e8d1af03681c",
+  "registrations.csv": "20739cb72e4afaa5a4a478c161b48397c321faed47bf1700622f5026a603efc0",
+  "scores.csv": "7cb0b738ad64baafe6bd97edcaa51068531f5e58909738e52bdfab31ed7f5494",
+  "sessions.csv": "52c283daea0250ef7448ead07a4efc5acc4cf2d162da1026dbb6ef6f280e75f6",
+  "subjects.csv": "45e93e2d15039c10328827fb675670fc1e9e240b5fabdfceb3813e58dcde57e0",
+  "template_summary.json": "2bde6e3ab3057b520a8aa151409a399ff33398a1b45b95435c3c2179260bedbc",
+  "trial_key.private.csv": "52a24829ed203fdf685b8ac4d50219f7019697c0d6bcdb536163ce045fdd2a03",
+  "trials.csv": "eb3efe71413ff6a66eb91882d002579c4d98f6e03869f3f03d6e8903ac1d3ec6"
+}

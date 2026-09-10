@@ -1,0 +1,14 @@
+{
+  "data_origin": "SYNTHETIC_SOFTWARE_TEST_ONLY",
+  "ffmpeg": "/Users/rick/Downloads/physres2_real_pad/vendor/imageio_ffmpeg/binaries/ffmpeg-macos-aarch64-v7.1",
+  "fingerprint_sha256": "5c59344649cf4876d043dcf1f817c4ac71f9a0c8e81843b84b9fc3d104f407de",
+  "fingerprint_std": 0.2930229902267456,
+  "frames": 4,
+  "protocol_version": "PHYSRES8-EXTRACTOR-R1",
+  "residual_std": 0.6188055276870728,
+  "shape": [
+    352,
+    352
+  ],
+  "status": "PASS"
+}

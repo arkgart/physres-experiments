@@ -1,0 +1,28 @@
+{
+  "pair_exclusive_displays": {
+    "dev": 10,
+    "sealed_test": 20
+  },
+  "pairs": {
+    "dev": 5,
+    "sealed_test": 10
+  },
+  "planned_physical_files": {
+    "dev": 1300,
+    "sealed_test": 2600
+  },
+  "planned_primary_trials": {
+    "dev": 90,
+    "sealed_test": 180
+  },
+  "planned_probe_clips": {
+    "dev": 360,
+    "sealed_test": 720
+  },
+  "protocol_version": "PHYSRES8-PROSPECTIVE-R1",
+  "status": "AWAITING_PHYSICAL_CAPTURE",
+  "target_cameras": {
+    "dev": 10,
+    "sealed_test": 20
+  }
+}

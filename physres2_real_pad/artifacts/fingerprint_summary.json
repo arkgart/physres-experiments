@@ -1,0 +1,11 @@
+{
+  "candidate_pair_auc": 0.8843333333333334,
+  "rank1_accuracy": 0.7666666666666667,
+  "rank1_gallery_size": 6,
+  "full_gallery_rank1_accuracy": 0.7,
+  "full_gallery_size": 30,
+  "same_source_link_tpr": 0.7,
+  "nonmatch_pair_fpr": 0.06,
+  "same_source_distance_median": 0.29414682539682535,
+  "nonmatch_distance_median": 0.3918650793650793
+}

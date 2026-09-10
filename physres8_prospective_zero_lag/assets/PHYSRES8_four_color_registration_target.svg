@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1400 990">
+  <rect width="1400" height="990" fill="#ffffff"/>
+  <rect x="18" y="18" width="1364" height="954" fill="none" stroke="#111111" stroke-width="8"/>
+
+  <!-- Fixed marker order: red TL, green TR, blue BR, magenta BL. -->
+  <circle cx="205" cy="170" r="85" fill="#eb2323" stroke="#111111" stroke-width="6"/>
+  <circle cx="1195" cy="170" r="85" fill="#14be2d" stroke="#111111" stroke-width="6"/>
+  <circle cx="1195" cy="820" r="85" fill="#2341eb" stroke="#111111" stroke-width="6"/>
+  <circle cx="205" cy="820" r="85" fill="#dc1ed2" stroke="#111111" stroke-width="6"/>
+
+  <g transform="translate(420 270)">
+    <rect width="560" height="420" fill="#f8f8f8" stroke="#111111" stroke-width="5"/>
+    <g fill="#222222">
+      <rect x="0" y="0" width="70" height="70"/><rect x="140" y="0" width="70" height="70"/><rect x="280" y="0" width="70" height="70"/><rect x="420" y="0" width="70" height="70"/>
+      <rect x="70" y="70" width="70" height="70"/><rect x="210" y="70" width="70" height="70"/><rect x="350" y="70" width="70" height="70"/><rect x="490" y="70" width="70" height="70"/>
+      <rect x="0" y="140" width="70" height="70"/><rect x="140" y="140" width="70" height="70"/><rect x="280" y="140" width="70" height="70"/><rect x="420" y="140" width="70" height="70"/>
+      <rect x="70" y="210" width="70" height="70"/><rect x="210" y="210" width="70" height="70"/><rect x="350" y="210" width="70" height="70"/><rect x="490" y="210" width="70" height="70"/>
+      <rect x="0" y="280" width="70" height="70"/><rect x="140" y="280" width="70" height="70"/><rect x="280" y="280" width="70" height="70"/><rect x="420" y="280" width="70" height="70"/>
+      <rect x="70" y="350" width="70" height="70"/><rect x="210" y="350" width="70" height="70"/><rect x="350" y="350" width="70" height="70"/><rect x="490" y="350" width="70" height="70"/>
+    </g>
+  </g>
+
+  <text x="700" y="85" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="bold" fill="#111111">PHYSRES8 STILL ↔ VIDEO REGISTRATION R1</text>
+  <text x="700" y="930" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#111111">Print at 100% on matte A4/A3 • fill ≥70% of frame • lock camera on tripod before switching modes</text>
+</svg>

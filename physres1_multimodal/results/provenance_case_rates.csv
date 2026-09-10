@@ -1,0 +1,10 @@
+case,is_attack,samples,contradiction_detection_rate,inconclusive_rate
+authorized_edit,0,80,0.0,0.0
+compromised_signer,1,80,0.0,0.0
+manifest_field_edit,1,80,1.0,0.0
+manifest_transplant,1,80,1.0,0.0
+metadata_tamper,1,80,1.0,0.0
+pixel_tamper,1,80,1.0,0.0
+signed_original,0,80,0.0,0.0
+stale_replay,1,80,1.0,0.0
+unsigned_legacy,0,80,0.0,1.0

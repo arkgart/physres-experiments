@@ -1,0 +1,13 @@
+family,method,rank1
+crop,classic_ncc,0.075
+crop,empirical_cutoff,0.025
+crop,gaussian_weighting,0.025
+h264,classic_ncc,0.5125
+h264,empirical_cutoff,0.13125
+h264,gaussian_weighting,0.18125
+jpeg,classic_ncc,0.53125
+jpeg,empirical_cutoff,0.13125
+jpeg,gaussian_weighting,0.20625
+scale,classic_ncc,0.6625
+scale,empirical_cutoff,0.1
+scale,gaussian_weighting,0.3625

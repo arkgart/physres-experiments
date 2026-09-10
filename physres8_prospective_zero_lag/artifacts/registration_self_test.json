@@ -1,0 +1,58 @@
+{
+  "diagnostics": {
+    "determinant": 0.5184435296575481,
+    "fiducial_rms_px": 0.04386531750470238,
+    "passed_geometry_gate": true,
+    "passed_overlap_gate": true,
+    "protocol_version": "PHYSRES8-REGISTRATION-R1",
+    "roi_overlap_fraction": 1.0,
+    "rotation_deg": 1.2046747011976402,
+    "scale": 0.7200302282943043,
+    "source_height": 720,
+    "source_width": 960,
+    "target_height": 500,
+    "target_width": 640
+  },
+  "estimated_matrix": [
+    [
+      0.7198710810768789,
+      -0.015137908929372463,
+      -20.007451902560888
+    ],
+    [
+      0.015137908929372463,
+      0.7198710810768787,
+      -7.012849204789859
+    ]
+  ],
+  "fixed_nonwrapping_shift_ncc": 0.005816445508211908,
+  "max_abs_matrix_error": 0.012849204789858959,
+  "missing_marker_rejected": true,
+  "protocol_version": "PHYSRES8-REGISTRATION-R1",
+  "registered_16_frame_fisher_mean_ncc": 0.7131266237687032,
+  "registered_zero_lag_ncc": 0.7794288398019579,
+  "replicate_max_abs_matrix_error": 0.012849204789858959,
+  "replicate_stability": {
+    "passed": true,
+    "relative_scale_mad": 0.0,
+    "rotation_mad_deg": 0.0,
+    "translation_x_mad_px": 0.0,
+    "translation_y_mad_px": 0.0
+  },
+  "shift_16_frame_fisher_mean_ncc": 0.004977170360301758,
+  "status": "PASS",
+  "true_matrix": [
+    [
+      0.7198420921018888,
+      -0.015078542316017008,
+      -20.0
+    ],
+    [
+      0.015078542316017008,
+      0.7198420921018888,
+      -7.0
+    ]
+  ],
+  "unregistered_16_frame_fisher_mean_ncc": 0.0032400976336654508,
+  "unregistered_center_crop_ncc": 0.004542293110717123
+}

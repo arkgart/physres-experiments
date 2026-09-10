@@ -1,0 +1,1206 @@
+{
+  "status": "TEMPLATE_NOT_VERIFIED",
+  "protocol_revision": "PHYSRES5-ARM-B-10I-R3-DRAFT",
+  "islands": [
+    {
+      "island_id": "I01",
+      "capture_units": [
+        {
+          "capture_unit_id": "I01-C01",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "camera_module": null,
+          "native_mode": "1920x1080_30fps",
+          "firmware": null,
+          "os": null,
+          "camera_app_and_version": null,
+          "native_eis_off_on_verified": false,
+          "fixed_ois_policy": null
+        },
+        {
+          "capture_unit_id": "I01-C02",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "camera_module": null,
+          "native_mode": "1920x1080_30fps",
+          "firmware": null,
+          "os": null,
+          "camera_app_and_version": null,
+          "native_eis_off_on_verified": false,
+          "fixed_ois_policy": null
+        }
+      ],
+      "displays": [
+        {
+          "display_id": "I01-DP01",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "panel_technology": null,
+          "physical_width_mm": null,
+          "physical_height_mm": null,
+          "native_resolution": null,
+          "refresh_rate_hz": null,
+          "color_mode": null,
+          "brightness_setting_percent": null,
+          "playback_app_and_version": null,
+          "white_luminance_target_cdm2": 150,
+          "scale_percent": 100,
+          "native_resolution_verified": false,
+          "frame_interpolation_disabled": false,
+          "dynamic_contrast_disabled": false,
+          "automatic_brightness_disabled": false
+        },
+        {
+          "display_id": "I01-DP02",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "panel_technology": null,
+          "physical_width_mm": null,
+          "physical_height_mm": null,
+          "native_resolution": null,
+          "refresh_rate_hz": null,
+          "color_mode": null,
+          "brightness_setting_percent": null,
+          "playback_app_and_version": null,
+          "white_luminance_target_cdm2": 150,
+          "scale_percent": 100,
+          "native_resolution_verified": false,
+          "frame_interpolation_disabled": false,
+          "dynamic_contrast_disabled": false,
+          "automatic_brightness_disabled": false
+        }
+      ],
+      "source_unit": {
+        "source_unit_id": "I01-SRC01",
+        "manufacturer": null,
+        "model": null,
+        "serial": null,
+        "capture_policy_sha256": null
+      },
+      "subject_ids": [
+        "I01-P01",
+        "I01-P02",
+        "I01-P03",
+        "I01-P04",
+        "I01-P05"
+      ],
+      "operators": [
+        {
+          "operator_id": "I01-O01",
+          "pseudonym": null
+        },
+        {
+          "operator_id": "I01-O02",
+          "pseudonym": null
+        }
+      ],
+      "room_id": "I01-ROOM01",
+      "room_or_bay_description": null,
+      "exclusive_platform_account_id": null,
+      "exclusive_mounting_kit_id": null,
+      "exclusive_media_store_id": null,
+      "lux_meter": {
+        "manufacturer": null,
+        "model": null,
+        "serial": null,
+        "calibration_certificate_sha256": null,
+        "calibration_date": null,
+        "calibration_due_date": null
+      },
+      "capture_geometry": {
+        "camera_face_distance_cm": null,
+        "camera_height_cm": null,
+        "camera_yaw_pitch_roll_tolerance_deg": null,
+        "display_camera_distance_cm": null,
+        "display_viewing_angle_deg": null,
+        "replay_scaling_letterbox_policy": null,
+        "face_framing_target_sha256": null,
+        "motion_metronome_spec_sha256": null
+      }
+    },
+    {
+      "island_id": "I02",
+      "capture_units": [
+        {
+          "capture_unit_id": "I02-C01",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "camera_module": null,
+          "native_mode": "1920x1080_30fps",
+          "firmware": null,
+          "os": null,
+          "camera_app_and_version": null,
+          "native_eis_off_on_verified": false,
+          "fixed_ois_policy": null
+        },
+        {
+          "capture_unit_id": "I02-C02",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "camera_module": null,
+          "native_mode": "1920x1080_30fps",
+          "firmware": null,
+          "os": null,
+          "camera_app_and_version": null,
+          "native_eis_off_on_verified": false,
+          "fixed_ois_policy": null
+        }
+      ],
+      "displays": [
+        {
+          "display_id": "I02-DP01",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "panel_technology": null,
+          "physical_width_mm": null,
+          "physical_height_mm": null,
+          "native_resolution": null,
+          "refresh_rate_hz": null,
+          "color_mode": null,
+          "brightness_setting_percent": null,
+          "playback_app_and_version": null,
+          "white_luminance_target_cdm2": 150,
+          "scale_percent": 100,
+          "native_resolution_verified": false,
+          "frame_interpolation_disabled": false,
+          "dynamic_contrast_disabled": false,
+          "automatic_brightness_disabled": false
+        },
+        {
+          "display_id": "I02-DP02",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "panel_technology": null,
+          "physical_width_mm": null,
+          "physical_height_mm": null,
+          "native_resolution": null,
+          "refresh_rate_hz": null,
+          "color_mode": null,
+          "brightness_setting_percent": null,
+          "playback_app_and_version": null,
+          "white_luminance_target_cdm2": 150,
+          "scale_percent": 100,
+          "native_resolution_verified": false,
+          "frame_interpolation_disabled": false,
+          "dynamic_contrast_disabled": false,
+          "automatic_brightness_disabled": false
+        }
+      ],
+      "source_unit": {
+        "source_unit_id": "I02-SRC01",
+        "manufacturer": null,
+        "model": null,
+        "serial": null,
+        "capture_policy_sha256": null
+      },
+      "subject_ids": [
+        "I02-P01",
+        "I02-P02",
+        "I02-P03",
+        "I02-P04",
+        "I02-P05"
+      ],
+      "operators": [
+        {
+          "operator_id": "I02-O01",
+          "pseudonym": null
+        },
+        {
+          "operator_id": "I02-O02",
+          "pseudonym": null
+        }
+      ],
+      "room_id": "I02-ROOM01",
+      "room_or_bay_description": null,
+      "exclusive_platform_account_id": null,
+      "exclusive_mounting_kit_id": null,
+      "exclusive_media_store_id": null,
+      "lux_meter": {
+        "manufacturer": null,
+        "model": null,
+        "serial": null,
+        "calibration_certificate_sha256": null,
+        "calibration_date": null,
+        "calibration_due_date": null
+      },
+      "capture_geometry": {
+        "camera_face_distance_cm": null,
+        "camera_height_cm": null,
+        "camera_yaw_pitch_roll_tolerance_deg": null,
+        "display_camera_distance_cm": null,
+        "display_viewing_angle_deg": null,
+        "replay_scaling_letterbox_policy": null,
+        "face_framing_target_sha256": null,
+        "motion_metronome_spec_sha256": null
+      }
+    },
+    {
+      "island_id": "I03",
+      "capture_units": [
+        {
+          "capture_unit_id": "I03-C01",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "camera_module": null,
+          "native_mode": "1920x1080_30fps",
+          "firmware": null,
+          "os": null,
+          "camera_app_and_version": null,
+          "native_eis_off_on_verified": false,
+          "fixed_ois_policy": null
+        },
+        {
+          "capture_unit_id": "I03-C02",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "camera_module": null,
+          "native_mode": "1920x1080_30fps",
+          "firmware": null,
+          "os": null,
+          "camera_app_and_version": null,
+          "native_eis_off_on_verified": false,
+          "fixed_ois_policy": null
+        }
+      ],
+      "displays": [
+        {
+          "display_id": "I03-DP01",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "panel_technology": null,
+          "physical_width_mm": null,
+          "physical_height_mm": null,
+          "native_resolution": null,
+          "refresh_rate_hz": null,
+          "color_mode": null,
+          "brightness_setting_percent": null,
+          "playback_app_and_version": null,
+          "white_luminance_target_cdm2": 150,
+          "scale_percent": 100,
+          "native_resolution_verified": false,
+          "frame_interpolation_disabled": false,
+          "dynamic_contrast_disabled": false,
+          "automatic_brightness_disabled": false
+        },
+        {
+          "display_id": "I03-DP02",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "panel_technology": null,
+          "physical_width_mm": null,
+          "physical_height_mm": null,
+          "native_resolution": null,
+          "refresh_rate_hz": null,
+          "color_mode": null,
+          "brightness_setting_percent": null,
+          "playback_app_and_version": null,
+          "white_luminance_target_cdm2": 150,
+          "scale_percent": 100,
+          "native_resolution_verified": false,
+          "frame_interpolation_disabled": false,
+          "dynamic_contrast_disabled": false,
+          "automatic_brightness_disabled": false
+        }
+      ],
+      "source_unit": {
+        "source_unit_id": "I03-SRC01",
+        "manufacturer": null,
+        "model": null,
+        "serial": null,
+        "capture_policy_sha256": null
+      },
+      "subject_ids": [
+        "I03-P01",
+        "I03-P02",
+        "I03-P03",
+        "I03-P04",
+        "I03-P05"
+      ],
+      "operators": [
+        {
+          "operator_id": "I03-O01",
+          "pseudonym": null
+        },
+        {
+          "operator_id": "I03-O02",
+          "pseudonym": null
+        }
+      ],
+      "room_id": "I03-ROOM01",
+      "room_or_bay_description": null,
+      "exclusive_platform_account_id": null,
+      "exclusive_mounting_kit_id": null,
+      "exclusive_media_store_id": null,
+      "lux_meter": {
+        "manufacturer": null,
+        "model": null,
+        "serial": null,
+        "calibration_certificate_sha256": null,
+        "calibration_date": null,
+        "calibration_due_date": null
+      },
+      "capture_geometry": {
+        "camera_face_distance_cm": null,
+        "camera_height_cm": null,
+        "camera_yaw_pitch_roll_tolerance_deg": null,
+        "display_camera_distance_cm": null,
+        "display_viewing_angle_deg": null,
+        "replay_scaling_letterbox_policy": null,
+        "face_framing_target_sha256": null,
+        "motion_metronome_spec_sha256": null
+      }
+    },
+    {
+      "island_id": "I04",
+      "capture_units": [
+        {
+          "capture_unit_id": "I04-C01",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "camera_module": null,
+          "native_mode": "1920x1080_30fps",
+          "firmware": null,
+          "os": null,
+          "camera_app_and_version": null,
+          "native_eis_off_on_verified": false,
+          "fixed_ois_policy": null
+        },
+        {
+          "capture_unit_id": "I04-C02",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "camera_module": null,
+          "native_mode": "1920x1080_30fps",
+          "firmware": null,
+          "os": null,
+          "camera_app_and_version": null,
+          "native_eis_off_on_verified": false,
+          "fixed_ois_policy": null
+        }
+      ],
+      "displays": [
+        {
+          "display_id": "I04-DP01",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "panel_technology": null,
+          "physical_width_mm": null,
+          "physical_height_mm": null,
+          "native_resolution": null,
+          "refresh_rate_hz": null,
+          "color_mode": null,
+          "brightness_setting_percent": null,
+          "playback_app_and_version": null,
+          "white_luminance_target_cdm2": 150,
+          "scale_percent": 100,
+          "native_resolution_verified": false,
+          "frame_interpolation_disabled": false,
+          "dynamic_contrast_disabled": false,
+          "automatic_brightness_disabled": false
+        },
+        {
+          "display_id": "I04-DP02",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "panel_technology": null,
+          "physical_width_mm": null,
+          "physical_height_mm": null,
+          "native_resolution": null,
+          "refresh_rate_hz": null,
+          "color_mode": null,
+          "brightness_setting_percent": null,
+          "playback_app_and_version": null,
+          "white_luminance_target_cdm2": 150,
+          "scale_percent": 100,
+          "native_resolution_verified": false,
+          "frame_interpolation_disabled": false,
+          "dynamic_contrast_disabled": false,
+          "automatic_brightness_disabled": false
+        }
+      ],
+      "source_unit": {
+        "source_unit_id": "I04-SRC01",
+        "manufacturer": null,
+        "model": null,
+        "serial": null,
+        "capture_policy_sha256": null
+      },
+      "subject_ids": [
+        "I04-P01",
+        "I04-P02",
+        "I04-P03",
+        "I04-P04",
+        "I04-P05"
+      ],
+      "operators": [
+        {
+          "operator_id": "I04-O01",
+          "pseudonym": null
+        },
+        {
+          "operator_id": "I04-O02",
+          "pseudonym": null
+        }
+      ],
+      "room_id": "I04-ROOM01",
+      "room_or_bay_description": null,
+      "exclusive_platform_account_id": null,
+      "exclusive_mounting_kit_id": null,
+      "exclusive_media_store_id": null,
+      "lux_meter": {
+        "manufacturer": null,
+        "model": null,
+        "serial": null,
+        "calibration_certificate_sha256": null,
+        "calibration_date": null,
+        "calibration_due_date": null
+      },
+      "capture_geometry": {
+        "camera_face_distance_cm": null,
+        "camera_height_cm": null,
+        "camera_yaw_pitch_roll_tolerance_deg": null,
+        "display_camera_distance_cm": null,
+        "display_viewing_angle_deg": null,
+        "replay_scaling_letterbox_policy": null,
+        "face_framing_target_sha256": null,
+        "motion_metronome_spec_sha256": null
+      }
+    },
+    {
+      "island_id": "I05",
+      "capture_units": [
+        {
+          "capture_unit_id": "I05-C01",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "camera_module": null,
+          "native_mode": "1920x1080_30fps",
+          "firmware": null,
+          "os": null,
+          "camera_app_and_version": null,
+          "native_eis_off_on_verified": false,
+          "fixed_ois_policy": null
+        },
+        {
+          "capture_unit_id": "I05-C02",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "camera_module": null,
+          "native_mode": "1920x1080_30fps",
+          "firmware": null,
+          "os": null,
+          "camera_app_and_version": null,
+          "native_eis_off_on_verified": false,
+          "fixed_ois_policy": null
+        }
+      ],
+      "displays": [
+        {
+          "display_id": "I05-DP01",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "panel_technology": null,
+          "physical_width_mm": null,
+          "physical_height_mm": null,
+          "native_resolution": null,
+          "refresh_rate_hz": null,
+          "color_mode": null,
+          "brightness_setting_percent": null,
+          "playback_app_and_version": null,
+          "white_luminance_target_cdm2": 150,
+          "scale_percent": 100,
+          "native_resolution_verified": false,
+          "frame_interpolation_disabled": false,
+          "dynamic_contrast_disabled": false,
+          "automatic_brightness_disabled": false
+        },
+        {
+          "display_id": "I05-DP02",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "panel_technology": null,
+          "physical_width_mm": null,
+          "physical_height_mm": null,
+          "native_resolution": null,
+          "refresh_rate_hz": null,
+          "color_mode": null,
+          "brightness_setting_percent": null,
+          "playback_app_and_version": null,
+          "white_luminance_target_cdm2": 150,
+          "scale_percent": 100,
+          "native_resolution_verified": false,
+          "frame_interpolation_disabled": false,
+          "dynamic_contrast_disabled": false,
+          "automatic_brightness_disabled": false
+        }
+      ],
+      "source_unit": {
+        "source_unit_id": "I05-SRC01",
+        "manufacturer": null,
+        "model": null,
+        "serial": null,
+        "capture_policy_sha256": null
+      },
+      "subject_ids": [
+        "I05-P01",
+        "I05-P02",
+        "I05-P03",
+        "I05-P04",
+        "I05-P05"
+      ],
+      "operators": [
+        {
+          "operator_id": "I05-O01",
+          "pseudonym": null
+        },
+        {
+          "operator_id": "I05-O02",
+          "pseudonym": null
+        }
+      ],
+      "room_id": "I05-ROOM01",
+      "room_or_bay_description": null,
+      "exclusive_platform_account_id": null,
+      "exclusive_mounting_kit_id": null,
+      "exclusive_media_store_id": null,
+      "lux_meter": {
+        "manufacturer": null,
+        "model": null,
+        "serial": null,
+        "calibration_certificate_sha256": null,
+        "calibration_date": null,
+        "calibration_due_date": null
+      },
+      "capture_geometry": {
+        "camera_face_distance_cm": null,
+        "camera_height_cm": null,
+        "camera_yaw_pitch_roll_tolerance_deg": null,
+        "display_camera_distance_cm": null,
+        "display_viewing_angle_deg": null,
+        "replay_scaling_letterbox_policy": null,
+        "face_framing_target_sha256": null,
+        "motion_metronome_spec_sha256": null
+      }
+    },
+    {
+      "island_id": "I06",
+      "capture_units": [
+        {
+          "capture_unit_id": "I06-C01",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "camera_module": null,
+          "native_mode": "1920x1080_30fps",
+          "firmware": null,
+          "os": null,
+          "camera_app_and_version": null,
+          "native_eis_off_on_verified": false,
+          "fixed_ois_policy": null
+        },
+        {
+          "capture_unit_id": "I06-C02",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "camera_module": null,
+          "native_mode": "1920x1080_30fps",
+          "firmware": null,
+          "os": null,
+          "camera_app_and_version": null,
+          "native_eis_off_on_verified": false,
+          "fixed_ois_policy": null
+        }
+      ],
+      "displays": [
+        {
+          "display_id": "I06-DP01",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "panel_technology": null,
+          "physical_width_mm": null,
+          "physical_height_mm": null,
+          "native_resolution": null,
+          "refresh_rate_hz": null,
+          "color_mode": null,
+          "brightness_setting_percent": null,
+          "playback_app_and_version": null,
+          "white_luminance_target_cdm2": 150,
+          "scale_percent": 100,
+          "native_resolution_verified": false,
+          "frame_interpolation_disabled": false,
+          "dynamic_contrast_disabled": false,
+          "automatic_brightness_disabled": false
+        },
+        {
+          "display_id": "I06-DP02",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "panel_technology": null,
+          "physical_width_mm": null,
+          "physical_height_mm": null,
+          "native_resolution": null,
+          "refresh_rate_hz": null,
+          "color_mode": null,
+          "brightness_setting_percent": null,
+          "playback_app_and_version": null,
+          "white_luminance_target_cdm2": 150,
+          "scale_percent": 100,
+          "native_resolution_verified": false,
+          "frame_interpolation_disabled": false,
+          "dynamic_contrast_disabled": false,
+          "automatic_brightness_disabled": false
+        }
+      ],
+      "source_unit": {
+        "source_unit_id": "I06-SRC01",
+        "manufacturer": null,
+        "model": null,
+        "serial": null,
+        "capture_policy_sha256": null
+      },
+      "subject_ids": [
+        "I06-P01",
+        "I06-P02",
+        "I06-P03",
+        "I06-P04",
+        "I06-P05"
+      ],
+      "operators": [
+        {
+          "operator_id": "I06-O01",
+          "pseudonym": null
+        },
+        {
+          "operator_id": "I06-O02",
+          "pseudonym": null
+        }
+      ],
+      "room_id": "I06-ROOM01",
+      "room_or_bay_description": null,
+      "exclusive_platform_account_id": null,
+      "exclusive_mounting_kit_id": null,
+      "exclusive_media_store_id": null,
+      "lux_meter": {
+        "manufacturer": null,
+        "model": null,
+        "serial": null,
+        "calibration_certificate_sha256": null,
+        "calibration_date": null,
+        "calibration_due_date": null
+      },
+      "capture_geometry": {
+        "camera_face_distance_cm": null,
+        "camera_height_cm": null,
+        "camera_yaw_pitch_roll_tolerance_deg": null,
+        "display_camera_distance_cm": null,
+        "display_viewing_angle_deg": null,
+        "replay_scaling_letterbox_policy": null,
+        "face_framing_target_sha256": null,
+        "motion_metronome_spec_sha256": null
+      }
+    },
+    {
+      "island_id": "I07",
+      "capture_units": [
+        {
+          "capture_unit_id": "I07-C01",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "camera_module": null,
+          "native_mode": "1920x1080_30fps",
+          "firmware": null,
+          "os": null,
+          "camera_app_and_version": null,
+          "native_eis_off_on_verified": false,
+          "fixed_ois_policy": null
+        },
+        {
+          "capture_unit_id": "I07-C02",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "camera_module": null,
+          "native_mode": "1920x1080_30fps",
+          "firmware": null,
+          "os": null,
+          "camera_app_and_version": null,
+          "native_eis_off_on_verified": false,
+          "fixed_ois_policy": null
+        }
+      ],
+      "displays": [
+        {
+          "display_id": "I07-DP01",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "panel_technology": null,
+          "physical_width_mm": null,
+          "physical_height_mm": null,
+          "native_resolution": null,
+          "refresh_rate_hz": null,
+          "color_mode": null,
+          "brightness_setting_percent": null,
+          "playback_app_and_version": null,
+          "white_luminance_target_cdm2": 150,
+          "scale_percent": 100,
+          "native_resolution_verified": false,
+          "frame_interpolation_disabled": false,
+          "dynamic_contrast_disabled": false,
+          "automatic_brightness_disabled": false
+        },
+        {
+          "display_id": "I07-DP02",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "panel_technology": null,
+          "physical_width_mm": null,
+          "physical_height_mm": null,
+          "native_resolution": null,
+          "refresh_rate_hz": null,
+          "color_mode": null,
+          "brightness_setting_percent": null,
+          "playback_app_and_version": null,
+          "white_luminance_target_cdm2": 150,
+          "scale_percent": 100,
+          "native_resolution_verified": false,
+          "frame_interpolation_disabled": false,
+          "dynamic_contrast_disabled": false,
+          "automatic_brightness_disabled": false
+        }
+      ],
+      "source_unit": {
+        "source_unit_id": "I07-SRC01",
+        "manufacturer": null,
+        "model": null,
+        "serial": null,
+        "capture_policy_sha256": null
+      },
+      "subject_ids": [
+        "I07-P01",
+        "I07-P02",
+        "I07-P03",
+        "I07-P04",
+        "I07-P05"
+      ],
+      "operators": [
+        {
+          "operator_id": "I07-O01",
+          "pseudonym": null
+        },
+        {
+          "operator_id": "I07-O02",
+          "pseudonym": null
+        }
+      ],
+      "room_id": "I07-ROOM01",
+      "room_or_bay_description": null,
+      "exclusive_platform_account_id": null,
+      "exclusive_mounting_kit_id": null,
+      "exclusive_media_store_id": null,
+      "lux_meter": {
+        "manufacturer": null,
+        "model": null,
+        "serial": null,
+        "calibration_certificate_sha256": null,
+        "calibration_date": null,
+        "calibration_due_date": null
+      },
+      "capture_geometry": {
+        "camera_face_distance_cm": null,
+        "camera_height_cm": null,
+        "camera_yaw_pitch_roll_tolerance_deg": null,
+        "display_camera_distance_cm": null,
+        "display_viewing_angle_deg": null,
+        "replay_scaling_letterbox_policy": null,
+        "face_framing_target_sha256": null,
+        "motion_metronome_spec_sha256": null
+      }
+    },
+    {
+      "island_id": "I08",
+      "capture_units": [
+        {
+          "capture_unit_id": "I08-C01",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "camera_module": null,
+          "native_mode": "1920x1080_30fps",
+          "firmware": null,
+          "os": null,
+          "camera_app_and_version": null,
+          "native_eis_off_on_verified": false,
+          "fixed_ois_policy": null
+        },
+        {
+          "capture_unit_id": "I08-C02",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "camera_module": null,
+          "native_mode": "1920x1080_30fps",
+          "firmware": null,
+          "os": null,
+          "camera_app_and_version": null,
+          "native_eis_off_on_verified": false,
+          "fixed_ois_policy": null
+        }
+      ],
+      "displays": [
+        {
+          "display_id": "I08-DP01",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "panel_technology": null,
+          "physical_width_mm": null,
+          "physical_height_mm": null,
+          "native_resolution": null,
+          "refresh_rate_hz": null,
+          "color_mode": null,
+          "brightness_setting_percent": null,
+          "playback_app_and_version": null,
+          "white_luminance_target_cdm2": 150,
+          "scale_percent": 100,
+          "native_resolution_verified": false,
+          "frame_interpolation_disabled": false,
+          "dynamic_contrast_disabled": false,
+          "automatic_brightness_disabled": false
+        },
+        {
+          "display_id": "I08-DP02",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "panel_technology": null,
+          "physical_width_mm": null,
+          "physical_height_mm": null,
+          "native_resolution": null,
+          "refresh_rate_hz": null,
+          "color_mode": null,
+          "brightness_setting_percent": null,
+          "playback_app_and_version": null,
+          "white_luminance_target_cdm2": 150,
+          "scale_percent": 100,
+          "native_resolution_verified": false,
+          "frame_interpolation_disabled": false,
+          "dynamic_contrast_disabled": false,
+          "automatic_brightness_disabled": false
+        }
+      ],
+      "source_unit": {
+        "source_unit_id": "I08-SRC01",
+        "manufacturer": null,
+        "model": null,
+        "serial": null,
+        "capture_policy_sha256": null
+      },
+      "subject_ids": [
+        "I08-P01",
+        "I08-P02",
+        "I08-P03",
+        "I08-P04",
+        "I08-P05"
+      ],
+      "operators": [
+        {
+          "operator_id": "I08-O01",
+          "pseudonym": null
+        },
+        {
+          "operator_id": "I08-O02",
+          "pseudonym": null
+        }
+      ],
+      "room_id": "I08-ROOM01",
+      "room_or_bay_description": null,
+      "exclusive_platform_account_id": null,
+      "exclusive_mounting_kit_id": null,
+      "exclusive_media_store_id": null,
+      "lux_meter": {
+        "manufacturer": null,
+        "model": null,
+        "serial": null,
+        "calibration_certificate_sha256": null,
+        "calibration_date": null,
+        "calibration_due_date": null
+      },
+      "capture_geometry": {
+        "camera_face_distance_cm": null,
+        "camera_height_cm": null,
+        "camera_yaw_pitch_roll_tolerance_deg": null,
+        "display_camera_distance_cm": null,
+        "display_viewing_angle_deg": null,
+        "replay_scaling_letterbox_policy": null,
+        "face_framing_target_sha256": null,
+        "motion_metronome_spec_sha256": null
+      }
+    },
+    {
+      "island_id": "I09",
+      "capture_units": [
+        {
+          "capture_unit_id": "I09-C01",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "camera_module": null,
+          "native_mode": "1920x1080_30fps",
+          "firmware": null,
+          "os": null,
+          "camera_app_and_version": null,
+          "native_eis_off_on_verified": false,
+          "fixed_ois_policy": null
+        },
+        {
+          "capture_unit_id": "I09-C02",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "camera_module": null,
+          "native_mode": "1920x1080_30fps",
+          "firmware": null,
+          "os": null,
+          "camera_app_and_version": null,
+          "native_eis_off_on_verified": false,
+          "fixed_ois_policy": null
+        }
+      ],
+      "displays": [
+        {
+          "display_id": "I09-DP01",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "panel_technology": null,
+          "physical_width_mm": null,
+          "physical_height_mm": null,
+          "native_resolution": null,
+          "refresh_rate_hz": null,
+          "color_mode": null,
+          "brightness_setting_percent": null,
+          "playback_app_and_version": null,
+          "white_luminance_target_cdm2": 150,
+          "scale_percent": 100,
+          "native_resolution_verified": false,
+          "frame_interpolation_disabled": false,
+          "dynamic_contrast_disabled": false,
+          "automatic_brightness_disabled": false
+        },
+        {
+          "display_id": "I09-DP02",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "panel_technology": null,
+          "physical_width_mm": null,
+          "physical_height_mm": null,
+          "native_resolution": null,
+          "refresh_rate_hz": null,
+          "color_mode": null,
+          "brightness_setting_percent": null,
+          "playback_app_and_version": null,
+          "white_luminance_target_cdm2": 150,
+          "scale_percent": 100,
+          "native_resolution_verified": false,
+          "frame_interpolation_disabled": false,
+          "dynamic_contrast_disabled": false,
+          "automatic_brightness_disabled": false
+        }
+      ],
+      "source_unit": {
+        "source_unit_id": "I09-SRC01",
+        "manufacturer": null,
+        "model": null,
+        "serial": null,
+        "capture_policy_sha256": null
+      },
+      "subject_ids": [
+        "I09-P01",
+        "I09-P02",
+        "I09-P03",
+        "I09-P04",
+        "I09-P05"
+      ],
+      "operators": [
+        {
+          "operator_id": "I09-O01",
+          "pseudonym": null
+        },
+        {
+          "operator_id": "I09-O02",
+          "pseudonym": null
+        }
+      ],
+      "room_id": "I09-ROOM01",
+      "room_or_bay_description": null,
+      "exclusive_platform_account_id": null,
+      "exclusive_mounting_kit_id": null,
+      "exclusive_media_store_id": null,
+      "lux_meter": {
+        "manufacturer": null,
+        "model": null,
+        "serial": null,
+        "calibration_certificate_sha256": null,
+        "calibration_date": null,
+        "calibration_due_date": null
+      },
+      "capture_geometry": {
+        "camera_face_distance_cm": null,
+        "camera_height_cm": null,
+        "camera_yaw_pitch_roll_tolerance_deg": null,
+        "display_camera_distance_cm": null,
+        "display_viewing_angle_deg": null,
+        "replay_scaling_letterbox_policy": null,
+        "face_framing_target_sha256": null,
+        "motion_metronome_spec_sha256": null
+      }
+    },
+    {
+      "island_id": "I10",
+      "capture_units": [
+        {
+          "capture_unit_id": "I10-C01",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "camera_module": null,
+          "native_mode": "1920x1080_30fps",
+          "firmware": null,
+          "os": null,
+          "camera_app_and_version": null,
+          "native_eis_off_on_verified": false,
+          "fixed_ois_policy": null
+        },
+        {
+          "capture_unit_id": "I10-C02",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "camera_module": null,
+          "native_mode": "1920x1080_30fps",
+          "firmware": null,
+          "os": null,
+          "camera_app_and_version": null,
+          "native_eis_off_on_verified": false,
+          "fixed_ois_policy": null
+        }
+      ],
+      "displays": [
+        {
+          "display_id": "I10-DP01",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "panel_technology": null,
+          "physical_width_mm": null,
+          "physical_height_mm": null,
+          "native_resolution": null,
+          "refresh_rate_hz": null,
+          "color_mode": null,
+          "brightness_setting_percent": null,
+          "playback_app_and_version": null,
+          "white_luminance_target_cdm2": 150,
+          "scale_percent": 100,
+          "native_resolution_verified": false,
+          "frame_interpolation_disabled": false,
+          "dynamic_contrast_disabled": false,
+          "automatic_brightness_disabled": false
+        },
+        {
+          "display_id": "I10-DP02",
+          "manufacturer": null,
+          "model": null,
+          "serial": null,
+          "panel_technology": null,
+          "physical_width_mm": null,
+          "physical_height_mm": null,
+          "native_resolution": null,
+          "refresh_rate_hz": null,
+          "color_mode": null,
+          "brightness_setting_percent": null,
+          "playback_app_and_version": null,
+          "white_luminance_target_cdm2": 150,
+          "scale_percent": 100,
+          "native_resolution_verified": false,
+          "frame_interpolation_disabled": false,
+          "dynamic_contrast_disabled": false,
+          "automatic_brightness_disabled": false
+        }
+      ],
+      "source_unit": {
+        "source_unit_id": "I10-SRC01",
+        "manufacturer": null,
+        "model": null,
+        "serial": null,
+        "capture_policy_sha256": null
+      },
+      "subject_ids": [
+        "I10-P01",
+        "I10-P02",
+        "I10-P03",
+        "I10-P04",
+        "I10-P05"
+      ],
+      "operators": [
+        {
+          "operator_id": "I10-O01",
+          "pseudonym": null
+        },
+        {
+          "operator_id": "I10-O02",
+          "pseudonym": null
+        }
+      ],
+      "room_id": "I10-ROOM01",
+      "room_or_bay_description": null,
+      "exclusive_platform_account_id": null,
+      "exclusive_mounting_kit_id": null,
+      "exclusive_media_store_id": null,
+      "lux_meter": {
+        "manufacturer": null,
+        "model": null,
+        "serial": null,
+        "calibration_certificate_sha256": null,
+        "calibration_date": null,
+        "calibration_due_date": null
+      },
+      "capture_geometry": {
+        "camera_face_distance_cm": null,
+        "camera_height_cm": null,
+        "camera_yaw_pitch_roll_tolerance_deg": null,
+        "display_camera_distance_cm": null,
+        "display_viewing_angle_deg": null,
+        "replay_scaling_letterbox_policy": null,
+        "face_framing_target_sha256": null,
+        "motion_metronome_spec_sha256": null
+      }
+    }
+  ]
+}

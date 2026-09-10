@@ -1,0 +1,10 @@
+gate,pass,observed,criterion
+Source-macro BPCER <= 5%,False,0.053030303030303025,<= 0.05
+Conditional source-macro BPCER 95% upper <= 10%,False,0.12878787878787878,<= 0.10
+Worst-family source-macro TPR >= 80%,True,0.8333333333333334,>= 0.80
+Conservative worst-family 95% lower >= 60%,True,0.6527883011658562,>= 0.60
+Worst fold/family TPR >= 60%,False,0.5,>= 0.60
+LOAO worst-family TPR >= 50%,False,0.1,>= 0.50
+Decode coverage >= 95%,True,1.0,>= 0.95
+Metadata-only AUC <= 0.65,False,0.7207977207977209,<= 0.65
+Uniform JPEG TPR loss <= 15 points,True,0.0699300699300699,<= 0.15
